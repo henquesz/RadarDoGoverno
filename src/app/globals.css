@@ -1,26 +1,111 @@
 @import "tailwindcss";
 
+/*
+ * Tokens. Tema claro único: papel levemente quente, tinta azul-marinho e um azul de destaque.
+ * Status de promessa é uma escala divergente (azul → cinza → vermelho) validada para
+ * contraste e daltonismo entre vizinhos; nunca aparece só por cor (sempre glifo + rótulo).
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+  --plane: #f6f6f3;
+  --surface: #ffffff;
+  --surface-2: #efefea;
+  --ink: #0c1322;
+  --ink-2: #4c5363;
+  --muted: #858a95;
+  --grid: #e8e8e2;
+  --axis: #c9c8bf;
+  --border: rgba(12, 19, 34, 0.09);
+  --border-strong: rgba(12, 19, 34, 0.18);
+  --link: #1a45b0;
+  --focus: #3d7fe3;
+
+  --series-1: #2f6fd6;
+  --series-2: #e0622f;
+  --series-muted: #cfcec6;
+  --wash: rgba(26, 69, 176, 0.06);
+
+  --st-cumprida: #1a45b0;
+  --st-parcial: #3d7fe3;
+  --st-andamento: #88b4ef;
+  --st-nao-iniciada: #8f8d83;
+  --st-descumprida: #d23f31;
+  --st-aguardando: #a9a89f;
+
+  /* Texto de variação: mesma lógica do status (azul melhora, vermelho piora). */
+  --delta-good: #1a45b0;
+  --delta-bad: #b8352b;
+
+  /*
+   * Votos: Sim e Não são polos opostos (azul × laranja, validados para daltonismo), sem
+   * conotação de certo ou errado, por isso não usam as cores de status. Outros votos em
+   * cinza médio; ausência no tom mais claro, como espaço vazio. Sempre com legenda e números.
+   */
+  --voto-sim: var(--series-1);
+  --voto-nao: var(--series-2);
+  --voto-outros: #a19f95;
+  --voto-ausente: #e2e1d9;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-plane: var(--plane);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-linha: var(--border);
+  --color-linha-forte: var(--border-strong);
+  --color-link: var(--link);
+  --color-series-1: var(--series-1);
+  --color-delta-good: var(--delta-good);
+  --color-delta-bad: var(--delta-bad);
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, "SFMono-Regular", Consolas, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  body {
+    background: var(--plane);
+    color: var(--ink);
+    font-family: var(--font-jakarta), system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+
+  a {
+    color: var(--link);
+    text-underline-offset: 3px;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  ::selection {
+    background: #cfe0fb;
+  }
+
+  .tabular {
+    font-variant-numeric: tabular-nums;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  /* Link discreto: sublinhado fino que acende no hover. */
+  .link-fino {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--border-strong);
+    text-decoration-thickness: 1px;
+  }
+  .link-fino:hover {
+    text-decoration-color: currentColor;
+  }
+}
+
+/* Recharts desenha o foco do SVG como retângulo preto; o anel acima já cobre o foco. */
+.recharts-wrapper svg:focus,
+.recharts-surface:focus {
+  outline: none;
 }

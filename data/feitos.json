@@ -1,0 +1,502 @@
+[
+  {
+    "id": "intervencao-federal-8-de-janeiro",
+    "data": "2023-01-08",
+    "titulo": "Intervenção federal no DF após os ataques de 8 de janeiro",
+    "resumo": "No dia em que manifestantes invadiram e depredaram as sedes dos Três Poderes, Lula decretou intervenção federal na segurança pública do Distrito Federal, com o secretário-executivo do Ministério da Justiça, Ricardo Cappelli, como interventor até 31 de janeiro. Em outubro de 2023, a CPMI do 8 de Janeiro aprovou, por 20 votos a 11, relatório que pediu o indiciamento de 61 pessoas, entre elas Jair Bolsonaro.",
+    "area": "Segurança",
+    "tipo": "Decreto",
+    "avaliacao": "controverso",
+    "a_favor": "Para o governo, a intervenção, decretada no mesmo dia, era necessária para “pôr termo ao grave comprometimento da ordem pública” e deu ao interventor o controle operacional das forças de segurança do DF; o relatório da senadora Eliziane Gama (PSD-MA), aprovado na CPMI, pediu o indiciamento de Bolsonaro e de militares pelos atos.",
+    "contra": "Parlamentares de oposição na CPMI, como o senador Sergio Moro (União-PR), criticaram o relatório por não apontar omissão do governo federal nem responsabilizar o então ministro da Justiça, Flávio Dino, e o general Gonçalves Dias, chefe do GSI, que deixou o cargo em abril de 2023 depois que a CNN divulgou imagens dele no Planalto durante a invasão.",
+    "fontes": [
+      {
+        "titulo": "Planalto: Lula decreta intervenção federal na segurança pública do Distrito Federal",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2023/01/lula-decreta-intervencao-federal-na-seguranca-publica-do-distrito-federal"
+      },
+      {
+        "titulo": "Rádio Senado: CPMI do 8 de Janeiro aprova relatório com pedido de indiciamento de Bolsonaro e militares",
+        "url": "https://www12.senado.leg.br/radio/1/noticia/2023/10/18/cpmi-do-8-de-janeiro-aprova-relatorio-com-pedido-de-indiciamento-de-bolsonaro-e-militares"
+      },
+      {
+        "titulo": "CNN Brasil: Após vídeos revelados pela CNN, Gonçalves Dias pede demissão do GSI",
+        "url": "https://www.cnnbrasil.com.br/politica/apos-videos-revelados-pela-cnn-goncalves-dias-pede-afastamento-do-gsi/"
+      }
+    ]
+  },
+  {
+    "id": "arcabouco-fiscal",
+    "data": "2023-08-31",
+    "titulo": "Sanção do novo arcabouço fiscal",
+    "resumo": "A Lei Complementar 200/2023 substituiu o teto de gastos por uma regra que limita o crescimento real da despesa a 70% do crescimento real da receita, dentro de uma banda de 0,6% a 2,5% ao ano, combinada com metas de resultado primário com margem de tolerância.",
+    "area": "Economia",
+    "tipo": "Lei",
+    "avaliacao": "controverso",
+    "a_favor": "Para o Planalto e o Ministério da Fazenda, a regra torna o regime fiscal mais flexível para absorver choques econômicos sem comprometer a consistência das contas no médio e longo prazo, conciliando responsabilidade fiscal com espaço para gastos sociais e investimentos.",
+    "contra": "A Instituição Fiscal Independente (IFI), do Senado, avalia que o regime atual é insustentável: projeta dívida bruta de 124,9% do PIB em 2035, considera “inatingíveis” as metas de superávit até 2029 e critica a retirada de despesas, como precatórios, do cálculo da meta.",
+    "fontes": [
+      {
+        "titulo": "Planalto: Presidente Lula sanciona a lei do novo arcabouço fiscal",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2023/08/presidente-lula-sanciona-a-lei-do-novo-arcabouco-fiscal"
+      },
+      {
+        "titulo": "Planalto: Lei Complementar nº 200/2023 (texto integral)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"
+      },
+      {
+        "titulo": "CNN Brasil: Arcabouço é insustentável e dívida chega a 125% do PIB em 2035, diz IFI",
+        "url": "https://www.cnnbrasil.com.br/economia/macroeconomia/arcabouco-e-insustentavel-e-divida-chega-a-125-do-pib-em-2035-diz-ifi/"
+      }
+    ]
+  },
+  {
+    "id": "reforma-tributaria",
+    "data": "2023-12-20",
+    "titulo": "Promulgação da reforma tributária do consumo",
+    "resumo": "O Congresso promulgou a Emenda Constitucional 132, primeira reforma ampla do sistema tributário sob a Constituição de 1988, que unifica PIS, Cofins, IPI, ICMS e ISS em um IVA dual: a CBS, federal, e o IBS, de estados e municípios. A regulamentação foi sancionada em janeiro de 2025, e a substituição dos tributos ocorre de forma gradual.",
+    "area": "Impostos",
+    "tipo": "Emenda constitucional",
+    "avaliacao": "controverso",
+    "a_favor": "Para o governo e os relatores no Congresso, a reforma simplifica a tributação do consumo; o relator no Senado, Eduardo Braga, disse que ela “coloca um ponto final no manicômio tributário”, e Lula destacou que foi a primeira reforma tributária entregue ao país em regime democrático.",
+    "contra": "Críticos das exceções e dos regimes especiais, como o senador Jorge Kajuru, afirmam que a Câmara cedeu a grupos econômicos; segundo estimativa do próprio secretário extraordinário da reforma, Bernard Appy, essas exceções elevaram a alíquota média para cerca de 28%, acima dos 27% da Hungria, o que poria o Brasil no topo do ranking mundial de IVA (a lei prevê trava de 26,5%).",
+    "fontes": [
+      {
+        "titulo": "Senado Notícias: Congresso promulga reforma tributária",
+        "url": "https://www12.senado.leg.br/noticias/materias/2023/12/20/congresso-promulga-reforma-tributaria"
+      },
+      {
+        "titulo": "CNN Brasil: Brasil terá maior imposto do mundo com IVA estimado em 28%",
+        "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brasil-tera-maior-imposto-do-mundo-com-iva-estimado-em-28/"
+      },
+      {
+        "titulo": "Senado Notícias: Kajuru alerta para risco de o Brasil ter o maior IVA do mundo após reforma",
+        "url": "https://www12.senado.leg.br/noticias/materias/2024/08/27/kajuru-alerta-para-risco-de-o-brasil-ter-o-maior-iva-do-mundo-apos-reforma"
+      }
+    ]
+  },
+  {
+    "id": "enchentes-rio-grande-do-sul",
+    "data": "2024-05-15",
+    "titulo": "Resposta federal às enchentes no Rio Grande do Sul",
+    "resumo": "As chuvas que começaram no fim de abril de 2024 atingiram mais de 470 municípios gaúchos, desalojaram centenas de milhares de pessoas e deixaram 183 mortos. Em maio, o governo criou uma secretaria extraordinária para a reconstrução, pagou Auxílio Reconstrução de R$ 5,1 mil por família, suspendeu por três anos a dívida do estado com a União e abriu linhas de crédito de R$ 15 bilhões para empresas.",
+    "area": "Infraestrutura",
+    "tipo": "Acontecimento",
+    "avaliacao": "controverso",
+    "a_favor": "Segundo o governo federal, as medidas somaram R$ 85,7 bilhões já no primeiro mês, envolvendo 17 ministérios; a suspensão da dívida gaúcha liberou R$ 11 bilhões para um fundo de reconstrução e representou perdão de R$ 12 bilhões em juros.",
+    "contra": "Prefeitos e entidades municipalistas, como a Famurs e a Confederação Nacional de Municípios, reclamaram da burocracia para acessar os recursos — com pedidos separados a vários ministérios e formulários “extensos” e “complexos” — e da ausência de repasses diretos às prefeituras nos primeiros anúncios.",
+    "fontes": [
+      {
+        "titulo": "Agência Brasil: Mais de R$ 85 bilhões foram investidos no RS desde início de enchentes",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2024-06/mais-de-rs-85-bilhoes-foram-investidos-no-rs-desde-inicio-de-enchentes"
+      },
+      {
+        "titulo": "CNN Brasil: Burocracia atrapalha acesso de municípios do RS a recursos do governo federal, dizem entidades",
+        "url": "https://www.cnnbrasil.com.br/politica/burocracia-atrapalha-acesso-de-municipios-do-rs-a-recursos-do-governo-federal-dizem-entidades/"
+      },
+      {
+        "titulo": "CNN Brasil: Alagamentos, destruição e 183 mortes: relembre a tragédia das chuvas no RS",
+        "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/alagamentos-destruicao-e-183-mortes-relembre-a-tragedia-das-chuvas-no-rs-que-marcou-2024/"
+      }
+    ]
+  },
+  {
+    "id": "taxa-das-blusinhas",
+    "data": "2024-06-27",
+    "titulo": "“Taxa das blusinhas” sobre compras internacionais de até US$ 50",
+    "resumo": "A lei do programa Mover, sancionada em junho de 2024, incluiu imposto de importação de 20% sobre compras internacionais de até US$ 50, até então isentas no programa Remessa Conforme. O governo revogou a cobrança por medida provisória em maio de 2026, e a lei que a extinguiu definitivamente foi sancionada em 10 de setembro de 2026.",
+    "area": "Impostos",
+    "tipo": "Lei",
+    "avaliacao": "controverso",
+    "a_favor": "Empresários da indústria e do varejo nacional defendem a cobrança como forma de reduzir a concorrência desleal de plataformas estrangeiras, sobretudo chinesas, e proteger empregos no país — argumento usado pelo próprio governo em 2024, quando aceitou o trecho incluído pela Câmara no projeto do Mover.",
+    "contra": "Lula se disse pessoalmente contrário à taxa desde a sanção e, ao extingui-la, perguntou “qual é o ganho que o Estado tem cobrando imposto de quem compra US$ 50?”; pesquisa AtlasIntel de março de 2026 apontou que 62% a consideravam o maior erro do governo. O Poder360 apontou busca por “pautas positivas” no recuo, sancionado a menos de um mês do primeiro turno.",
+    "fontes": [
+      {
+        "titulo": "CNN Brasil: Lula sanciona Mover; lei inclui “taxa das blusinhas”",
+        "url": "https://www.cnnbrasil.com.br/politica/lula-sanciona-mover-lei-inclui-taxa-das-blusinhas/"
+      },
+      {
+        "titulo": "Agência Brasil: Isenção da “taxa das blusinhas” em compras até US$ 50 é sancionada",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/isencao-da-taxa-das-blusinhas-em-compras-ate-us-50-e-sancionada"
+      },
+      {
+        "titulo": "Poder360: Buscando pautas positivas, Lula sanciona fim da taxa das blusinhas",
+        "url": "https://www.poder360.com.br/poder-governo/buscando-pautas-positivas-lula-sanciona-fim-da-taxa-das-blusinhas/"
+      }
+    ]
+  },
+  {
+    "id": "queimadas-2024",
+    "data": "2024-09-11",
+    "titulo": "Queimadas recordes de 2024",
+    "resumo": "O Brasil registrou 278.229 focos de incêndio em 2024, segundo o Inpe, alta de 46% sobre 2023 e o maior número desde 2010. Na Amazônia, foram 140.328 focos, o maior total anual desde 2007.",
+    "area": "Meio ambiente",
+    "tipo": "Acontecimento",
+    "avaliacao": "negativo",
+    "a_favor": "O Ministério do Meio Ambiente atribuiu o fogo à seca mais severa em 74 anos, agravada pela mudança do clima, e a incêndios de origem criminosa; afirma ter ampliado o orçamento de prevenção e combate (de R$ 60 milhões em 2022 para R$ 111,3 milhões em 2024) e o número de brigadistas (de 1.788 para 2.255), além de implantar a Política Nacional de Manejo Integrado do Fogo.",
+    "contra": "O governo foi acusado de inação e falta de planejamento no combate ao fogo; segundo o Poder360, um dirigente do próprio ministério reconheceu a falta de capacidade para conter os incêndios, e os picos de fogo na Amazônia em 2024 só ficaram abaixo dos de 2004 a 2007.",
+    "fontes": [
+      {
+        "titulo": "Poder360: Sob Marina Silva, Amazônia teve os maiores picos de fogo do século",
+        "url": "https://www.poder360.com.br/poder-sustentavel/sob-marina-silva-amazonia-teve-os-maiores-picos-de-fogo-do-seculo/"
+      },
+      {
+        "titulo": "CNN Brasil: Governo publica dados para reagir às críticas por falta de ação sobre queimadas",
+        "url": "https://www.cnnbrasil.com.br/blogs/caio-junqueira/nacional/governo-publica-dados-para-reagir-as-criticas-por-falta-de-acao-sobre-queimadas/"
+      },
+      {
+        "titulo": "CNN Brasil: Inpe: queimadas aumentaram 78% em 2024 no Brasil",
+        "url": "https://www.cnnbrasil.com.br/nacional/inpe-queimadas-aumentaram-78-em-2024-no-brasil/"
+      }
+    ]
+  },
+  {
+    "id": "dolar-recorde-2024",
+    "data": "2024-12-18",
+    "titulo": "Dólar bate recorde nominal após pacote fiscal",
+    "resumo": "O dólar fechou perto de R$ 6, recorde nominal, em 28 de novembro de 2024, após o anúncio de um pacote de contenção de gastos (economia estimada em R$ 70 bilhões em dois anos) junto com a proposta de isenção do IR até R$ 5 mil. Em 18 de dezembro, a moeda chegou a R$ 6,30, e o Banco Central vendeu US$ 8 bilhões em leilões num só dia.",
+    "area": "Economia",
+    "tipo": "Acontecimento",
+    "avaliacao": "negativo",
+    "a_favor": "O ministro da Fazenda, Fernando Haddad, afirmou que o câmbio iria “se acomodar”, que o governo fazia sua parte ao enviar ao Congresso as medidas de contenção de despesas e que o mercado havia errado projeções de crescimento e déficit e precisava “fazer uma releitura” do que o governo estava fazendo; também disse que poderia estar havendo especulação.",
+    "contra": "Segundo a cobertura da imprensa, a alta refletiu o ceticismo do mercado financeiro com o pacote fiscal, anunciado junto com a isenção do IR, que o governo dizia ter impacto zero nas contas; o dólar acumulava alta de 23,5% no ano até o fim de novembro.",
+    "fontes": [
+      {
+        "titulo": "Agência Brasil: Dólar fecha perto dos R$ 6 e bate novo recorde após anúncio de pacote",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2024-11/dolar-fecha-perto-dos-r-6-e-bate-novo-recorde-apos-anuncio-de-pacote"
+      },
+      {
+        "titulo": "Poder360: Dólar atinge R$ 6,30 e recua após novo leilão do BC",
+        "url": "https://www.poder360.com.br/poder-economia/dolar-atinge-r-630-mas-cai-depois-de-novo-leilao-do-bc/"
+      },
+      {
+        "titulo": "Poder360: Com dólar acima de R$ 6,20, Haddad diz que câmbio vai “se acomodar”",
+        "url": "https://www.poder360.com.br/poder-economia/com-dolar-em-r-619-haddad-afirma-que-cambio-vai-se-acomodar/"
+      }
+    ]
+  },
+  {
+    "id": "pe-de-meia-tcu",
+    "data": "2025-01-22",
+    "titulo": "Pé-de-Meia e o bloqueio do TCU",
+    "resumo": "Criado pela Lei 14.818/2024, o Pé-de-Meia paga R$ 200 mensais e depósito anual de R$ 1.000 a cerca de 3,9 milhões de estudantes de baixa renda do ensino médio público, a um custo anual de cerca de R$ 12,5 bilhões. Em janeiro de 2025, o plenário do TCU manteve por unanimidade a suspensão de R$ 6 bilhões do programa por operar fora do Orçamento; o governo depois incluiu o programa no Orçamento por medida provisória, em junho de 2025.",
+    "area": "Educação",
+    "tipo": "Programa",
+    "avaliacao": "controverso",
+    "a_favor": "Para o MEC, o programa é um incentivo financeiro contra a evasão escolar no ensino médio e todos os aportes foram aprovados pelo Congresso; a AGU argumentou que não houve ilegalidade na transferência entre fundos e que o bloqueio causaria prejuízos irreparáveis aos estudantes.",
+    "contra": "O Ministério Público junto ao TCU e a área técnica do tribunal apontaram que os pagamentos via fundos (Fgeduc, FGO e Fipem) contornavam o Orçamento e as regras fiscais, inclusive o limite de despesas do arcabouço; deputados de oposição, como o líder Coronel Zucco (PL-RS), chamaram a operação de “pedalada fiscal”.",
+    "fontes": [
+      {
+        "titulo": "Agência Brasil: TCU suspende R$ 6 bilhões do Pé de Meia; MEC nega irregularidades",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2025-01/tcu-suspende-r-6-bilhoes-do-pe-de-meia-mec-nega-irregularidades"
+      },
+      {
+        "titulo": "CNN Brasil: Governo inclui Pé-de-Meia no Orçamento e resolve impasse com o TCU",
+        "url": "https://www.cnnbrasil.com.br/economia/macroeconomia/governo-inclui-pe-de-meia-no-orcamento-e-resolve-impasse-com-o-tcu/"
+      },
+      {
+        "titulo": "CNN Brasil: Em reunião com TCU, oposição diz haver crime fiscal no Pé-de-Meia",
+        "url": "https://www.cnnbrasil.com.br/politica/em-reuniao-com-tcu-oposicao-diz-haver-crime-fiscal-no-pe-de-meia/"
+      }
+    ]
+  },
+  {
+    "id": "fraude-inss",
+    "data": "2025-04-23",
+    "titulo": "Fraude nos descontos de aposentados do INSS",
+    "resumo": "A Operação Sem Desconto, da Polícia Federal e da CGU, revelou um esquema de descontos associativos não autorizados em aposentadorias e pensões que, segundo a CGU, causou prejuízo de mais de R$ 6 bilhões entre 2019 e 2024. O ministro da Previdência, Carlos Lupi, deixou o cargo, e o governo passou a devolver os valores: mais de R$ 3 bilhões a cerca de 4,4 milhões de beneficiários até 2026.",
+    "area": "Previdência",
+    "tipo": "Investigação",
+    "avaliacao": "negativo",
+    "a_favor": "O governo destaca que a fraude, iniciada em 2019, na gestão anterior, foi desbaratada por órgãos do próprio Executivo (CGU e PF); destaca o ressarcimento administrativo, corrigido pelo IPCA e sem necessidade de ação judicial, e medidas como biometria e o bloqueio de descontos pelo aplicativo Meu INSS.",
+    "contra": "Na CPMI do INSS, o relator, deputado Alfredo Gaspar, questionou a demora em cancelar os descontos e o fato de o secretário-executivo do ministério ter recebido, em março de 2023, o lobista conhecido como “Careca do INSS”, apontado pela PF como sócio de empresas usadas na fraude; o próprio Lupi admitiu: “falhamos em [não] ter uma ação mais enérgica do INSS”.",
+    "fontes": [
+      {
+        "titulo": "Polícia Federal: PF e CGU investigam descontos irregulares em benefícios do INSS",
+        "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2025/04/pf-e-cgu-investigam-descontos-irregulares-em-beneficios-do-inss"
+      },
+      {
+        "titulo": "INSS: Governo Federal já devolveu mais de R$ 3 bilhões a beneficiários vítimas de descontos indevidos",
+        "url": "https://www.gov.br/inss/pt-br/assuntos/governo-federal-ja-devolveu-mais-de-r-3-bilhoes-a-beneficiarios-vitimas-de-descontos-indevidos"
+      },
+      {
+        "titulo": "Agência Câmara: Lupi nega omissão e diz à CPMI do INSS que só percebeu “dimensão do problema” após ação da PF",
+        "url": "https://www.camara.leg.br/noticias/1197929-lupi-nega-omissao-e-diz-a-cpmi-do-inss-que-so-percebeu-dimensao-do-problema-apos-acao-da-pf/"
+      }
+    ]
+  },
+  {
+    "id": "crise-do-iof",
+    "data": "2025-05-22",
+    "titulo": "Decreto de aumento do IOF e choque com o Congresso",
+    "resumo": "O Decreto 12.466 elevou alíquotas do IOF sobre crédito a empresas, câmbio e planos de previdência VGBL, com arrecadação estimada pela Fazenda em R$ 20,5 bilhões em 2025; parte dos aumentos foi revogada horas depois. Em 25 de junho, a Câmara (por 383 a 98) e o Senado derrubaram o decreto, mas em 16 de julho o ministro Alexandre de Moraes, do STF, restabeleceu a maior parte dele.",
+    "area": "Impostos",
+    "tipo": "Decreto",
+    "avaliacao": "controverso",
+    "a_favor": "Para o Ministério da Fazenda, o ajuste era necessário para reforçar a arrecadação e cumprir as metas do arcabouço fiscal; ao validar o decreto, Moraes concluiu que não houve desvio de finalidade, mantendo suspensa apenas a cobrança sobre operações de “risco sacado”.",
+    "contra": "Para o presidente da Câmara, Hugo Motta, os deputados, “de esquerda, de direita”, derrubaram “um aumento de imposto que afeta toda cadeia econômica”; ele disse ter avisado o governo de que a medida teria dificuldade no Congresso e defendeu alternativas de receita sem aumento de tributos.",
+    "fontes": [
+      {
+        "titulo": "Agência Brasil: Governo padroniza alíquotas do IOF para arrecadar R$ 20,5 bilhões",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-05/governo-padroniza-aliquotas-do-iof-para-arrecadar-r-205-bilhoes"
+      },
+      {
+        "titulo": "Agência Câmara: Motta defende derrubada do IOF pelo Congresso e critica polarização do “nós contra eles”",
+        "url": "https://www.camara.leg.br/noticias/1174031-motta-defende-derrubada-do-iof-pelo-congresso-e-critica-polarizacao-do-nos-contra-eles/"
+      },
+      {
+        "titulo": "Agência Brasil: STF: Alexandre de Moraes decide validar decreto do IOF",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2025-07/stf-alexandre-de-moraes-decide-validar-decreto-do-iof"
+      }
+    ]
+  },
+  {
+    "id": "saida-mapa-da-fome",
+    "data": "2025-07-28",
+    "titulo": "Saída do Brasil do Mapa da Fome da ONU",
+    "resumo": "O relatório SOFI 2025, da FAO, mostrou que a subalimentação no Brasil ficou abaixo de 2,5% da população na média de 2022 a 2024, critério para sair do Mapa da Fome, ao qual o país havia voltado no triênio 2018–2020. Em julho de 2026, o SOFI 2026 confirmou a permanência fora do mapa, com insegurança alimentar grave de 0,6%, a menor da série.",
+    "area": "Assistência social",
+    "tipo": "Acontecimento",
+    "avaliacao": "positivo",
+    "a_favor": "O governo atribui o resultado ao Plano Brasil Sem Fome — que reúne Bolsa Família, Programa de Aquisição de Alimentos e Pronaf —, ao reforço da alimentação escolar e à geração de empregos; para o ministro do Desenvolvimento Social, Wellington Dias, “essa vitória é fruto de políticas públicas eficazes”.",
+    "contra": "Especialistas ressaltam que sair do mapa não significa o fim da insegurança alimentar: segundo o SOFI 2026, 20,3 milhões de pessoas (9,6%) ainda estavam em insegurança moderada ou grave e 21,1% da população não conseguia pagar uma dieta saudável; o ex-diretor-geral da FAO José Graziano da Silva alertou também para o avanço da obesidade.",
+    "fontes": [
+      {
+        "titulo": "Poder360: Brasil sai do Mapa da Fome da ONU com redução da insegurança alimentar",
+        "url": "https://www.poder360.com.br/poder-governo/brasil-sai-do-mapa-da-fome-da-onu-com-reducao-da-inseguranca-alimentar/"
+      },
+      {
+        "titulo": "Agência Brasil: Brasil continua fora do Mapa da Fome, aponta relatório da ONU",
+        "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-07/brasil-continua-fora-do-mapa-da-fome-aponta-relatorio-da-onu"
+      },
+      {
+        "titulo": "CNN Brasil: Brasil se mantém fora do Mapa da Fome e melhora indicadores, aponta ONU",
+        "url": "https://www.cnnbrasil.com.br/politica/brasil-se-mantem-fora-do-mapa-da-fome-e-melhora-indicadores-aponta-onu/"
+      }
+    ]
+  },
+  {
+    "id": "tarifaco-eua",
+    "data": "2025-08-13",
+    "titulo": "Resposta ao tarifaço de 50% dos Estados Unidos",
+    "resumo": "Em agosto de 2025 entrou em vigor sobretaxa de 40% imposta por Donald Trump a produtos brasileiros, somada a tarifa de 10%, sob a alegação de perseguição a Jair Bolsonaro. O governo lançou em 13 de agosto o Plano Brasil Soberano (MP 1.309), com crédito a exportadores, e negociou: em novembro, os EUA retiraram a sobretaxa de café, carne e frutas, mas em julho de 2026 anunciaram nova tarifa de 25% após investigação comercial.",
+    "area": "Relações exteriores",
+    "tipo": "Política externa",
+    "avaliacao": "controverso",
+    "a_favor": "Para o governo, a resposta conciliou negociação e defesa da soberania — “gostamos de negociar, mas a soberania é intocável”, disse Lula; após conversas diretas com Trump, a fatia das exportações sujeita à sobretaxa caiu de 36% para cerca de 22%, e os EUA retiraram as sanções da Lei Magnitsky ao ministro Alexandre de Moraes em dezembro de 2025.",
+    "contra": "Para a oposição, o governo transformou a política externa em “instrumento de militância ideológica, ignorando as negociações com os Estados Unidos”, nas palavras do senador Rogério Marinho (PL-RN), ao comentar a nova tarifa de 2026; as exportações aos EUA caíram de US$ 10,2 bilhões para US$ 7,7 bilhões entre agosto e outubro de 2025 na comparação anual.",
+    "fontes": [
+      {
+        "titulo": "Planalto: “Gostamos de negociar, mas a soberania é intocável”, diz Lula no lançamento do Plano Brasil Soberano",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2025/08/201cgostamos-de-negociar-mas-a-soberania-e-intocavel201d-diz-lula-no-lancamento-do-plano-brasil-soberano"
+      },
+      {
+        "titulo": "Poder360: Tarifaço completa 5 meses; negociação continua em aberto",
+        "url": "https://www.poder360.com.br/poder-internacional/tarifaco-completa-5-meses-e-negociacao-brasil-eua-continua-em-aberto/"
+      },
+      {
+        "titulo": "Poder360: Governo e oposição trocam críticas após novas tarifas dos EUA",
+        "url": "https://www.poder360.com.br/poder-economia/governo-e-oposicao-trocam-criticas-apos-novas-tarifas-dos-eua/"
+      }
+    ]
+  },
+  {
+    "id": "licenca-foz-do-amazonas",
+    "data": "2025-10-20",
+    "titulo": "Licença para a Petrobras perfurar na Foz do Amazonas",
+    "resumo": "O Ibama autorizou a Petrobras a perfurar poço exploratório no bloco FZA-M-59, na Margem Equatorial, na costa do Amapá, depois de ter negado a licença em maio de 2023. Em 2026, a empresa anunciou descobertas de petróleo na área; em janeiro houve vazamento de fluido de perfuração no mar, e o MPF voltou a pedir à Justiça a suspensão da licença.",
+    "area": "Meio ambiente",
+    "tipo": "Acontecimento",
+    "avaliacao": "controverso",
+    "a_favor": "Para a Petrobras, a licença é “uma vitória da sociedade brasileira”, e o Ibama afirma ter conduzido processo rigoroso, com estudo de impacto ambiental, três audiências públicas e 65 reuniões técnicas; a Federação Única dos Petroleiros fala em “soberania energética”, e a CNI projeta 495 mil empregos formais e R$ 175 bilhões a mais no PIB da região.",
+    "contra": "Oito organizações, entre elas Apib, Observatório do Clima, Greenpeace e WWF-Brasil, foram à Justiça alegando falta de consulta a indígenas e quilombolas, falhas na modelagem de vazamentos e contradição com os compromissos climáticos às vésperas da COP30; o MPF cita o vazamento de mais de 18 mil litros de fluido em janeiro de 2026 como prova de que a atividade não é segura.",
+    "fontes": [
+      {
+        "titulo": "Agência Brasil: Petroleiros e indústria elogiam licença para perfurar Foz do Amazonas",
+        "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2025-10/petroleiros-e-industria-elogiam-licenca-para-perfurar-foz-do-amazonas"
+      },
+      {
+        "titulo": "Agência Brasil: ONGs acionam Justiça para barrar perfuração na Foz do Amazonas",
+        "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2025-10/ongs-acionam-justica-para-barrar-perfuracao-na-foz-do-amazonas"
+      },
+      {
+        "titulo": "Agência Brasil: Nova descoberta aumenta expectativa da Petrobras na Foz do Amazonas",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/nova-descoberta-aumenta-expectativa-da-petrobras-na-foz-do-amazonas"
+      }
+    ]
+  },
+  {
+    "id": "cop30-belem",
+    "data": "2025-11-22",
+    "titulo": "COP30 em Belém",
+    "resumo": "A conferência do clima da ONU, presidida pelo Brasil, terminou com o Pacote de Belém, 29 decisões aprovadas por consenso por 195 países, incluindo o compromisso de triplicar o financiamento para adaptação até 2035. A proposta brasileira de um “mapa do caminho” para abandonar os combustíveis fósseis, apoiada por mais de 80 países, ficou fora do texto final.",
+    "area": "Meio ambiente",
+    "tipo": "Política externa",
+    "avaliacao": "controverso",
+    "a_favor": "Para o governo, a COP30 obteve consenso em temas como transição justa, financiamento da adaptação, comércio e tecnologia, e concluiu os indicadores globais de adaptação aguardados desde o Acordo de Paris; o Brasil se comprometeu a liderar, como iniciativa própria, roteiros para deter o desmatamento e para a transição dos combustíveis fósseis.",
+    "contra": "Governos, cientistas e organizações criticaram o texto final por não mencionar prazo para o fim dos combustíveis fósseis e do desmatamento, após resistência de produtores de petróleo como a Arábia Saudita; a organização também foi alvo de queixas, com hotéis cobrando até dez vezes o preço normal, um incêndio na Zona Azul e falhas de infraestrutura.",
+    "fontes": [
+      {
+        "titulo": "Secom: COP30 é encerrada com o Pacote de Belém aprovado por 195 países",
+        "url": "https://www.gov.br/secom/pt-br/assuntos/noticias/2025/11/cop30-e-encerrada-com-o-pacote-de-belem-aprovado-por-195-paises"
+      },
+      {
+        "titulo": "CNN Brasil: COP30 aprova carta final com acordo e sem roteiro dos fósseis",
+        "url": "https://www.cnnbrasil.com.br/internacional/cop30-aprova-acordo-sem-roteiro-dos-fosseis/"
+      },
+      {
+        "titulo": "Poder360: COP30 colecionou flops que foram além do documento final",
+        "url": "https://www.poder360.com.br/cop30/cop30-colecionou-flops-que-foram-alem-do-documento-final/"
+      }
+    ]
+  },
+  {
+    "id": "isencao-ir-5-mil",
+    "data": "2025-11-26",
+    "titulo": "Isenção do Imposto de Renda até R$ 5 mil",
+    "resumo": "A Lei 15.270/2025, aprovada por unanimidade no Congresso e sancionada sem vetos, isentou do IR, a partir de 2026, quem ganha até R$ 5 mil por mês, com desconto parcial até R$ 7.350. A perda de arrecadação, estimada em cerca de R$ 25,8 bilhões por ano, é compensada por imposto mínimo de até 10% sobre rendas acima de R$ 600 mil anuais, que atinge cerca de 141 mil contribuintes, e por retenção de 10% sobre dividendos acima de R$ 50 mil mensais.",
+    "area": "Impostos",
+    "tipo": "Lei",
+    "avaliacao": "controverso",
+    "a_favor": "Para o Ministério da Fazenda, a medida beneficia cerca de 15 milhões de pessoas — 10 milhões deixam de pagar e 5 milhões têm redução — e é financiada pelos contribuintes de renda mais alta, o que torna o Imposto de Renda mais progressivo sem comprometer as contas públicas.",
+    "contra": "Tributaristas e entidades contábeis criticaram a tributação de dividendos e, sobretudo, a regra de transição para lucros de 2025, classificada como “inexequível” pelo ex-secretário da Receita Federal Everardo Maciel; o Conselho Federal de Contabilidade pediu veto ao trecho, e especialistas apontam risco de questionamentos judiciais.",
+    "fontes": [
+      {
+        "titulo": "Ministério da Fazenda: Presidente sanciona lei que amplia isenção do Imposto de Renda para quem ganha até R$ 5 mil",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2025/novembro/presidente-sanciona-lei-que-amplia-isencao-do-imposto-de-renda-para-quem-ganha-ate-r-5-mil"
+      },
+      {
+        "titulo": "Agência Brasil: Isenção de IR para quem ganha até R$ 5 mil entra em vigor",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-12/isencao-de-ir-para-quem-ganha-ate-r-5-mil-entra-em-vigor"
+      },
+      {
+        "titulo": "Poder360: Lula sanciona isenção de imposto com trecho inexequível",
+        "url": "https://www.poder360.com.br/poder-economia/lula-sanciona-isencao-de-imposto-com-trecho-considerado-inexequivel/"
+      }
+    ]
+  },
+  {
+    "id": "acordo-mercosul-uniao-europeia",
+    "data": "2026-01-17",
+    "titulo": "Assinatura do acordo Mercosul–União Europeia",
+    "resumo": "Após 26 anos de negociação, Mercosul e União Europeia assinaram em Assunção um acordo que cria uma área de livre comércio de cerca de 700 milhões de pessoas. A aplicação provisória começou em 1º de maio de 2026, por decisão da Comissão Europeia, enquanto o Tribunal de Justiça da UE analisa a compatibilidade do texto com as regras do bloco, a pedido do Parlamento Europeu.",
+    "area": "Relações exteriores",
+    "tipo": "Política externa",
+    "avaliacao": "controverso",
+    "a_favor": "Para o governo brasileiro e a indústria, o acordo abre um mercado de grande porte: segundo a CNI, mais de 80% das exportações brasileiras para a Europa passaram a ter tarifa zero de imediato, e a UE eliminará tarifas sobre 95% dos bens do Mercosul em até 12 anos.",
+    "contra": "Agricultores europeus, que temem a concorrência, e ambientalistas, preocupados com impactos climáticos, se opõem ao acordo; o Parlamento Europeu enviou o texto ao Tribunal de Justiça da UE, análise que pode levar até dois anos, e produtos como carne, frango, açúcar e etanol ficaram sujeitos a cotas e salvaguardas.",
+    "fontes": [
+      {
+        "titulo": "Agência Brasil: Entenda em 13 pontos o acordo Mercosul–UE",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/entenda-em-13-pontos-o-acordo-mercosul-ue"
+      },
+      {
+        "titulo": "Agência Brasil: Acordo Mercosul-UE entra em vigor nesta sexta após 26 anos",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-04/acordo-mercosul-ue-entra-em-vigor-nesta-sexta-apos-26-anos"
+      },
+      {
+        "titulo": "Poder360: Acordo comercial UE-Mercosul deve começar a valer em maio",
+        "url": "https://www.poder360.com.br/poder-internacional/acordo-comercial-ue-mercosul-deve-comecar-a-valer-em-maio/"
+      }
+    ]
+  },
+  {
+    "id": "desemprego-minimo-historico",
+    "data": "2026-01-30",
+    "titulo": "Desemprego no menor nível da série histórica",
+    "resumo": "A taxa média de desocupação de 2025 foi de 5,6%, a menor da série da PNAD Contínua do IBGE, iniciada em 2012, ante 6,6% em 2024; no último trimestre do ano, ficou em 5,1%. O nível de ocupação (59,1%) e o número de empregados com carteira assinada no setor privado (38,9 milhões) também foram recordes.",
+    "area": "Trabalho",
+    "tipo": "Acontecimento",
+    "avaliacao": "positivo",
+    "a_favor": "Para o governo, os dados mostram recordes de ocupação, de emprego formal e de massa de rendimentos (R$ 361,7 bilhões, alta de 7,5%); segundo o IBGE, a queda do desemprego foi sustentada pela expansão da ocupação, e a alta do salário mínimo elevou a renda nas atividades menos formais.",
+    "contra": "O IBGE ressalta que a informalidade, de 38,1% em 2025, ainda reflete característica estrutural do mercado de trabalho brasileiro; o Banco Central vê o mercado de trabalho aquecido como uma das pressões sobre a inflação, um dos fatores para manter a Selic em 15% ao ano.",
+    "fontes": [
+      {
+        "titulo": "IBGE: PNAD Contínua: em 2025, taxa anual de desocupação foi de 5,6%",
+        "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/45759-pnad-continua-em-2025-taxa-anual-de-desocupacao-foi-de-5-6-enquanto-taxa-de-subutilizacao-foi-14-5"
+      },
+      {
+        "titulo": "Secom: Desemprego atinge menor nível da série histórica e mercado de trabalho registra recordes em 2025",
+        "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/01/desemprego-atinge-menor-nivel-da-serie-historica-e-mercado-de-trabalho-registra-recordes-em-2025"
+      },
+      {
+        "titulo": "CNN Brasil: BC mantém juros em 15% em primeira reunião do Copom de 2026",
+        "url": "https://www.cnnbrasil.com.br/economia/macroeconomia/copom-janeiro-2026/"
+      }
+    ]
+  },
+  {
+    "id": "proibicao-das-bets",
+    "data": "2026-09-25",
+    "titulo": "Medida provisória que proíbe as bets",
+    "resumo": "A MP 1.394/2026 proibiu a exploração, a oferta e a publicidade de apostas de quota fixa — esportivas e cassinos online — em todo o país, com retirada das plataformas do ar em 6 de outubro e devolução dos saldos aos apostadores. A medida precisa ser aprovada pelo Congresso em até 120 dias e é contestada no STF.",
+    "area": "Economia",
+    "tipo": "Medida provisória",
+    "avaliacao": "controverso",
+    "a_favor": "Para o governo e a AGU, as apostas viraram problema de saúde pública e de endividamento: os atendimentos no SUS por transtorno do jogo subiram 140% entre 2018 e 2025, as famílias perderam R$ 62,5 bilhões em 2025, segundo o Comsefaz, e há indícios de uso das bets por facções para lavar dinheiro; a AGU cita pesquisa Datafolha com 78% de apoio à proibição.",
+    "contra": "Entidades do setor, como o IBJR e a ANJL, que recorreram ao STF, afirmam que a proibição cria insegurança jurídica para empresas que pagaram R$ 30 milhões por licença, pode gerar indenizações bilionárias e empurra apostadores para sites ilegais; clubes de futebol pediram mais prazo de transição, e a imprensa apontou tom eleitoral na medida, anunciada nove dias antes do primeiro turno.",
+    "fontes": [
+      {
+        "titulo": "Poder360: Lula proíbe bets no Brasil",
+        "url": "https://www.poder360.com.br/poder-governo/lula-proibe-bets-no-brasil/"
+      },
+      {
+        "titulo": "Agência Brasil: MP das Bets: veja o que muda e saiba datas para devolução de valores",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/mp-das-bets-veja-o-que-muda-e-saiba-datas-para-devolucao-de-valores"
+      },
+      {
+        "titulo": "Poder360: AGU pede a Fux que mantenha proibição das bets",
+        "url": "https://www.poder360.com.br/poder-justica/agu-pede-a-fux-que-mantenha-proibicao-das-bets/"
+      }
+    ]
+  },
+  {
+    "id": "fim-da-escala-6x1",
+    "data": "2026-10-16",
+    "titulo": "Fim da escala 6x1 e jornada máxima de 40 horas",
+    "resumo": "O Congresso promulgou a Emenda Constitucional 141/2026, que reduz a jornada máxima de 44 para 40 horas semanais, sem redução salarial, e garante dois dias de descanso por semana. A jornada cai para 42 horas em dois meses e chega a 40 horas um ano depois.",
+    "area": "Trabalho",
+    "tipo": "Emenda constitucional",
+    "avaliacao": "controverso",
+    "a_favor": "Para Lula, que fez da proposta prioridade do governo, trata-se do “maior avanço para o trabalhador desde a CLT”; nota técnica do Ipea indicou impactos semelhantes aos de aumentos históricos do salário mínimo, sugerindo que o mercado de trabalho pode absorver a mudança.",
+    "contra": "A CNI estima aumento de custos de R$ 178 bilhões a R$ 267 bilhões por ano para as empresas, com alta de preços e queda do PIB, e defende que o tema fosse tratado por negociação coletiva; o senador Rogério Marinho (PL-RN), da oposição, chamou a medida de “eleitoreira” e alertou para pressão inflacionária.",
+    "fontes": [
+      {
+        "titulo": "TV Senado: Fim da escala 6x1: emenda é promulgada e prevê jornada de 40 horas sem redução salarial",
+        "url": "https://www12.senado.leg.br/tv/programas/noticias-1/2026/10/fim-da-escala-6x1-emenda-e-promulgada-e-preve-jornada-de-40-horas-sem-reducao-salarial"
+      },
+      {
+        "titulo": "CNN Brasil: Congresso Nacional promulga fim da escala de trabalho 6x1",
+        "url": "https://www.cnnbrasil.com.br/politica/congresso-nacional-promulga-fim-da-escala-de-trabalho-6x1/"
+      },
+      {
+        "titulo": "CNN Brasil: CNI: fim da escala 6x1 pode ter impacto de até R$ 267 bilhões para empresas",
+        "url": "https://www.cnnbrasil.com.br/economia/macroeconomia/cni-fim-da-escala-6x1-pode-ter-impacto-de-ate-r-267-bilhoes-para-empresas/"
+      }
+    ]
+  },
+  {
+    "id": "desmatamento-menor-da-serie",
+    "data": "2026-10-16",
+    "titulo": "Desmatamento na Amazônia no menor nível da série histórica",
+    "resumo": "Segundo estimativa do Prodes/Inpe, a Amazônia perdeu 3.335 km² de vegetação nativa entre agosto de 2025 e julho de 2026, queda de 41,8% e a menor taxa desde o início da série, em 1988; o Cerrado também registrou o menor valor de sua série (5.517 km²). Em 2025, a queda na Amazônia já havia chegado a 50% em relação a 2022.",
+    "area": "Meio ambiente",
+    "tipo": "Acontecimento",
+    "avaliacao": "positivo",
+    "a_favor": "O governo atribui a queda à retomada do plano de combate ao desmatamento na Amazônia (PPCDAm), ao aumento de 148% nas ações de fiscalização e ao programa União com Municípios, cujos municípios prioritários reduziram o desmatamento em 65,5% entre 2022 e 2025.",
+    "contra": "O Prodes mede apenas o corte raso: dados do Imazon indicaram que a degradação florestal na Amazônia, causada sobretudo pelos incêndios de 2024 e pela extração de madeira, bateu recorde no ciclo 2024–2025 (33.807 km² até fevereiro, alta de 482%), número contestado pelo ministério; além disso, a taxa de 2026 ainda é preliminar.",
+    "fontes": [
+      {
+        "titulo": "Poder360: Desmatamento cai na Amazônia e no Cerrado em 2026",
+        "url": "https://www.poder360.com.br/poder-sustentavel/desmatamento-cai-na-amazonia-e-no-cerrado-em-2026/"
+      },
+      {
+        "titulo": "CNN Brasil: Desmatamento na Amazônia cai 11,08% em 2025, menor taxa em 11 anos",
+        "url": "https://www.cnnbrasil.com.br/nacional/centro-oeste/df/desmatamento-na-amazonia-cai-1108-em-2025-menor-taxa-em-11-anos/"
+      },
+      {
+        "titulo": "Poder360: Degradação na Amazônia Legal cresce 482% em 2025",
+        "url": "https://www.poder360.com.br/poder-sustentavel/degradacao-na-amazonia-legal-bate-recorde-e-cresce-482-em-2025/"
+      }
+    ]
+  }
+]

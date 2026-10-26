@@ -1,0 +1,1178 @@
+[
+  {
+    "id": "ir-ate-5-mil",
+    "mandato": "2023-2026",
+    "titulo": "Isenção do Imposto de Renda para quem ganha até R$ 5 mil",
+    "area": "Impostos",
+    "descricao": "Lula prometeu zerar o Imposto de Renda de quem ganha até R$ 5 mil por mês. Em inserção do horário eleitoral de 10/10/2022, falou em “Imposto de Renda zero para quem ganha até R$ 5 mil e desconto para classe média”; a “Carta para o Brasil do Amanhã”, de 27/10/2022, repetiu o compromisso.",
+    "origem": {
+      "titulo": "InfoMoney: Lula promete IR zero para quem ganha até R$ 5 mil por mês (11/10/2022)",
+      "url": "https://www.infomoney.com.br/politica/lula-promete-ir-zero-para-quem-ganha-ate-r-5-mil-por-mes/"
+    },
+    "status": "cumprida",
+    "evidencia": "A Lei 15.270, sancionada em 26/11/2025, zera o imposto devido sobre rendimentos mensais de até R$ 5 mil e dá desconto decrescente até R$ 7.350, com vigência desde 1º/1/2026. A perda de arrecadação é compensada por um imposto mínimo de até 10% sobre rendas acima de R$ 600 mil por ano; o governo estima cerca de 15 milhões de beneficiados.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Planalto: Lei nº 15.270/2025",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm"
+      },
+      {
+        "titulo": "Agência Brasil: Isenção de IR para quem ganha até R$ 5 mil entra em vigor",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-12/isencao-de-ir-para-quem-ganha-ate-r-5-mil-entra-em-vigor"
+      }
+    ]
+  },
+  {
+    "id": "salario-minimo-ganho-real",
+    "mandato": "2023-2026",
+    "titulo": "Salário mínimo com aumento acima da inflação todos os anos",
+    "area": "Trabalho",
+    "descricao": "O plano de governo dizia: “Retomaremos a política de valorização do salário mínimo visando à recuperação do poder de compra”. A Carta de 27/10/2022 prometeu “um Salário-Mínimo Forte, com crescimento todo ano acima da inflação”.",
+    "origem": {
+      "titulo": "Diretrizes do programa de governo Lula-Alckmin, 2022 (acervo Fundação Perseu Abramo)",
+      "url": "https://siac.fpabramo.org.br/uploads/acervo/2022_DEL_ExecutivoFederal_PPG_001_4EjKRd7.pdf"
+    },
+    "status": "cumprida",
+    "evidencia": "A Lei 14.663/2023 restabeleceu a regra de reajuste pela inflação (INPC) mais o crescimento do PIB de dois anos antes. Em 2026, o piso subiu 6,79%, para R$ 1.621, com INPC de 4,18% e ganho real de 2,5%, o máximo permitido desde que a Lei 15.077/2024 passou a limitar o aumento real aos parâmetros do arcabouço fiscal; sem a trava, seria R$ 1.636.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Planalto: Lei nº 14.663/2023",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14663.htm"
+      },
+      {
+        "titulo": "Planalto: Lei nº 15.077/2024",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L15077.htm"
+      },
+      {
+        "titulo": "TNH1: Decreto fixando novo valor do salário mínimo de 2026 é publicado",
+        "url": "https://www.tnh1.com.br/noticia/nid/decreto-fixando-novo-valor-do-salario-minimo-de-2026-e-publicado-no-diario-oficial/"
+      }
+    ]
+  },
+  {
+    "id": "bolsa-familia-600",
+    "mandato": "2023-2026",
+    "titulo": "Bolsa Família de R$ 600 com adicional de R$ 150 por criança",
+    "area": "Assistência social",
+    "descricao": "A “Carta para o Brasil do Amanhã” (27/10/2022) prometeu “um Novo Bolsa Família, que garantirá R$ 600,00 como valor permanente mais R$ 150,00 para cada criança”; o adicional foi anunciado pela campanha para crianças de até 6 anos.",
+    "origem": {
+      "titulo": "Money Times: íntegra da “Carta para o Brasil do Amanhã”, de Lula (27/10/2022)",
+      "url": "https://www.moneytimes.com.br/lula-divulga-carta-para-o-brasil-do-amanha-leia-a-integra-do-texto-a-tres-dias-do-segundo-turno-das-eleicoes/"
+    },
+    "status": "cumprida",
+    "evidencia": "A Lei 14.601, de 19/6/2023, recriou o Bolsa Família com piso de R$ 600 por família, R$ 150 por criança com menos de 7 anos (Benefício Primeira Infância) e R$ 50 por gestante, nutriz ou integrante de 7 a 17 anos.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Planalto: Lei nº 14.601/2023",
+        "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2023/Lei/L14601.htm"
+      },
+      {
+        "titulo": "Agência Câmara: Sancionada lei que recria o programa Bolsa Família",
+        "url": "https://www.camara.leg.br/noticias/973711-SANCIONADA-LEI-QUE-RECRIA-O-PROGRAMA-BOLSA-FAMILIA"
+      }
+    ]
+  },
+  {
+    "id": "mapa-da-fome",
+    "mandato": "2023-2026",
+    "titulo": "Tirar o Brasil do Mapa da Fome da ONU",
+    "area": "Assistência social",
+    "descricao": "A Carta de 27/10/2022 afirmava: “As primeiras medidas de nosso governo serão para resgatar da fome 33 milhões de pessoas”. No discurso da vitória, em 30/10/2022, Lula disse: “Nosso compromisso mais urgente é acabar outra vez com a fome”.",
+    "origem": {
+      "titulo": "Money Times: íntegra da “Carta para o Brasil do Amanhã”, de Lula (27/10/2022)",
+      "url": "https://www.moneytimes.com.br/lula-divulga-carta-para-o-brasil-do-amanha-leia-a-integra-do-texto-a-tres-dias-do-segundo-turno-das-eleicoes/"
+    },
+    "status": "cumprida",
+    "evidencia": "O relatório SOFI 2025 da FAO/ONU, divulgado em 28/7/2025, apontou menos de 2,5% da população brasileira em risco de subnutrição no triênio 2022–2024, patamar que tira o país do Mapa da Fome. O SOFI 2026, de 21/7/2026, confirmou o Brasil fora do mapa no triênio 2023–2025, com insegurança alimentar grave de 0,6%.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Jornal do Brasil (Agência Brasil): Brasil sai do Mapa da Fome, indica relatório da ONU",
+        "url": "https://www.jb.com.br/brasil/direitos-humanos/2025/07/1056350-brasil-sai-do-mapa-da-fome-indica-relatorio-da-onu.html"
+      },
+      {
+        "titulo": "MDS: Relatório da ONU confirma que Brasil permanece fora do Mapa da Fome",
+        "url": "https://www.gov.br/mds/pt-br/noticias/relatorio-da-onu-confirma-que-brasil-permanece-fora-do-mapa-da-fome-e-aponta-melhora-em-indicadores"
+      }
+    ]
+  },
+  {
+    "id": "teto-de-gastos",
+    "mandato": "2023-2026",
+    "titulo": "Revogar o teto de gastos e criar um novo regime fiscal",
+    "area": "Economia",
+    "descricao": "O plano de governo afirmava que “é preciso revogar o teto de gastos e rever o atual regime fiscal brasileiro” e prometia “um novo regime fiscal, que disponha de credibilidade, previsibilidade e sustentabilidade”.",
+    "origem": {
+      "titulo": "Diretrizes do programa de governo Lula-Alckmin, 2022 (acervo Fundação Perseu Abramo)",
+      "url": "https://siac.fpabramo.org.br/uploads/acervo/2022_DEL_ExecutivoFederal_PPG_001_4EjKRd7.pdf"
+    },
+    "status": "cumprida",
+    "evidencia": "A Lei Complementar 200, de 30/8/2023, editada com base na Emenda Constitucional 126/2022, instituiu o “regime fiscal sustentável” (arcabouço fiscal), que substituiu o teto de gastos. A nova regra também limita despesas: o gasto pode crescer de 0,6% a 2,5% acima da inflação por ano, conforme a evolução da receita.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Planalto: Lei Complementar nº 200/2023",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"
+      },
+      {
+        "titulo": "Senado Federal: Lei Complementar nº 200/2023 (Novo Arcabouço Fiscal)",
+        "url": "https://legis.senado.leg.br/norma/37553820"
+      },
+      {
+        "titulo": "Portal Contábil: Lei do arcabouço fiscal é sancionada; novo regime substitui o teto",
+        "url": "https://www.portalcontnews.com.br/lei-do-arcabouco-fiscal-e-sancionada-novo-regime-substitui-o-teto-de-gastos-publicos/"
+      }
+    ]
+  },
+  {
+    "id": "reforma-tributaria",
+    "mandato": "2023-2026",
+    "titulo": "Reforma tributária que simplifique e reduza impostos sobre o consumo",
+    "area": "Impostos",
+    "descricao": "O plano prometia “uma reforma tributária solidária, justa e sustentável, que simplifique tributos e em que os pobres paguem menos e os ricos paguem mais”, “simplificando” e reduzindo a tributação do consumo.",
+    "origem": {
+      "titulo": "Diretrizes do programa de governo Lula-Alckmin, 2022 (acervo Fundação Perseu Abramo)",
+      "url": "https://siac.fpabramo.org.br/uploads/acervo/2022_DEL_ExecutivoFederal_PPG_001_4EjKRd7.pdf"
+    },
+    "status": "cumprida",
+    "evidencia": "O Congresso promulgou em 20/12/2023 a Emenda Constitucional 132, que unifica ICMS, ISS, IPI, PIS e Cofins em uma cobrança dividida entre CBS (federal) e IBS (estados e municípios), com transição até 2033. A regulamentação veio com a Lei Complementar 214, de 16/1/2025; a tributação da renda foi tratada à parte, na Lei 15.270/2025.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Planalto: Emenda Constitucional nº 132/2023",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"
+      },
+      {
+        "titulo": "Planalto: Lei Complementar nº 214/2025",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+      },
+      {
+        "titulo": "Senado Notícias: Congresso promulga reforma tributária",
+        "url": "https://www12.senado.leg.br/noticias/materias/2023/12/20/congresso-promulga-reforma-tributaria"
+      }
+    ]
+  },
+  {
+    "id": "desmatamento-zero",
+    "mandato": "2023-2026",
+    "titulo": "Desmatamento zero na Amazônia até 2030",
+    "area": "Meio ambiente",
+    "descricao": "A Carta de 27/10/2022 dizia: “Nosso compromisso estratégico é buscar o desmatamento zero na Amazônia”. Na COP27, em 16/11/2022, já eleito, Lula fixou 2030 como prazo para zerar o desmatamento e a degradação dos biomas.",
+    "origem": {
+      "titulo": "Money Times: íntegra da “Carta para o Brasil do Amanhã”, de Lula (27/10/2022)",
+      "url": "https://www.moneytimes.com.br/lula-divulga-carta-para-o-brasil-do-amanha-leia-a-integra-do-texto-a-tres-dias-do-segundo-turno-das-eleicoes/"
+    },
+    "status": "em-andamento",
+    "evidencia": "Pelo Prodes/Inpe, o desmatamento na Amazônia foi de 5.796 km² entre agosto de 2024 e julho de 2025, menor taxa em 11 anos e cerca de metade dos 11.568 km² de 2022. Os alertas do Deter de agosto de 2025 a julho de 2026 somaram 2.874 km², queda de 36,9% e menor valor da série iniciada em 2016; o prazo da meta é 2030.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Inpe: Dados do Prodes apontam redução no desmatamento na Amazônia e no Cerrado",
+        "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/dados-do-prodes-apontam-reducao-no-desmatamento-na-amazonia-e-no-cerrado-brasileiros-1"
+      },
+      {
+        "titulo": "Agência Brasil: Desmatamento na Amazônia cai 36,87% no último ano",
+        "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-08/desmatamento-na-amazonia-cai-3687-no-ultimo-ano"
+      },
+      {
+        "titulo": "Inpe (via O Eco): Nota técnica da estimativa Prodes 2022",
+        "url": "https://www.oeco.org.br/wp-content/uploads/2022/11/NotaTecnica_Estimativa_PRODES2022_2022_1103-2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fila-inss",
+    "mandato": "2023-2026",
+    "titulo": "Zerar a fila de pedidos de benefícios do INSS",
+    "area": "Previdência",
+    "descricao": "Em campanha em Porto Alegre, em setembro de 2022, Lula disse sobre acabar com a fila do INSS: “É possível fazer. Se nós voltarmos, vamos fazer isso”. No discurso de posse, em 1º/1/2023, prometeu “acabar, mais uma vez, com a vergonhosa fila do INSS”.",
+    "origem": {
+      "titulo": "Folha de Pernambuco: Lula repete promessa de 2022 e fala em zerar fila do INSS até setembro",
+      "url": "https://www.folhape.com.br/economia/lula-repete-promessa-de-2022-e-fala-em-zerar-fila-do-inss-ate-setembro/493453/"
+    },
+    "status": "parcial",
+    "evidencia": "A fila chegou ao recorde de 3,12 milhões de requerimentos em fevereiro de 2026. Em 3/9/2026, o ministro da Previdência, Wolney Queiroz, anunciou a fila “zerada” pelo critério de haver menos pedidos à espera do que os que entraram no mês anterior, mas reconheceu cerca de 224 mil pessoas aguardando perícia havia mais de 45 dias, prazo que até junho definia a fila no site do INSS.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Diario de Pernambuco (Estadão Conteúdo): Ministro confirma que governo zerou fila do INSS",
+        "url": "https://www.diariodepernambuco.com.br/economia/2026/09/11723045-ministro-confirma-que-governo-conseguiu-zerar-fila-de-pedidos-por-beneficios-do-inss.html"
+      },
+      {
+        "titulo": "Gazeta do Povo: Governo muda critério e alega ter zerado a fila do INSS",
+        "url": "https://www.gazetadopovo.com.br/economia/governo-muda-criterio-e-aalega-ter-zerado-a-fila-do-inss-a-um-mes-das-eleicoes/"
+      },
+      {
+        "titulo": "Poder360: Fila do INSS cresce com Lula apesar de promessas",
+        "url": "https://www.poder360.com.br/poder-governo/fila-do-inss-cresce-com-lula-apesar-de-promessas/"
+      }
+    ]
+  },
+  {
+    "id": "desenrola",
+    "mandato": "2023-2026",
+    "titulo": "Desenrola: renegociar dívidas de famílias inadimplentes",
+    "area": "Economia",
+    "descricao": "A Carta de 27/10/2022 prometeu “o programa Desenrola Brasil, para renegociar as dívidas de milhões famílias que estão inadimplentes”; o plano de governo previa a renegociação “por meio dos bancos públicos e incentivos aos bancos privados”.",
+    "origem": {
+      "titulo": "Money Times: íntegra da “Carta para o Brasil do Amanhã”, de Lula (27/10/2022)",
+      "url": "https://www.moneytimes.com.br/lula-divulga-carta-para-o-brasil-do-amanha-leia-a-integra-do-texto-a-tres-dias-do-segundo-turno-das-eleicoes/"
+    },
+    "status": "cumprida",
+    "evidencia": "Em dez meses, até 20/5/2024, o Desenrola Brasil renegociou R$ 53,07 bilhões em dívidas de 15,06 milhões de pessoas, segundo o Ministério da Fazenda. Uma segunda fase atendeu mais 10 milhões de pessoas, e em 25/9/2026 o governo criou por medida provisória o Desenrola 3.0, com compra de dívidas pela União.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Agência Brasil: Desenrola Brasil beneficiou 15 milhões de pessoas, informa Fazenda",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2024-05/desenrola-brasil-beneficiou-15-milhoes-de-pessoas-informa-fazenda"
+      },
+      {
+        "titulo": "Agência Brasil: Governo cria 3ª fase do Desenrola com compra de dívidas pela União",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/governo-cria-terceira-fase-do-desenrola-com-compra-de-dividas-pela-uni"
+      }
+    ]
+  },
+  {
+    "id": "minha-casa-minha-vida",
+    "mandato": "2023-2026",
+    "titulo": "Retomar o programa Minha Casa, Minha Vida",
+    "area": "Moradia",
+    "descricao": "A Carta de 27/10/2022 dizia: “Vamos retomar o Minha Casa Minha Vida para garantir emprego e moradia para milhões de brasileiros.”",
+    "origem": {
+      "titulo": "Money Times: íntegra da “Carta para o Brasil do Amanhã”, de Lula (27/10/2022)",
+      "url": "https://www.moneytimes.com.br/lula-divulga-carta-para-o-brasil-do-amanha-leia-a-integra-do-texto-a-tres-dias-do-segundo-turno-das-eleicoes/"
+    },
+    "status": "cumprida",
+    "evidencia": "O programa foi recriado pela Lei 14.620, de 13/7/2023. Segundo balanço da Casa Civil de março de 2026, a meta de 2 milhões de moradias contratadas no mandato foi atingida com um ano de antecedência, e a nova meta é chegar a 3 milhões até o fim de 2026; os números são do governo e se referem a contratações, não a entregas.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Planalto: Lei nº 14.620/2023",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14620.htm"
+      },
+      {
+        "titulo": "Casa Civil: Minha Casa, Minha Vida atinge metas antecipadas e projeta 3 milhões",
+        "url": "https://www.gov.br/casacivil/pt-br/assuntos/noticias/2026/marco/minha-casa-minha-vida-atinge-metas-antecipadas-e-projeta-3-milhoes-de-moradias-ate-2026"
+      }
+    ]
+  },
+  {
+    "id": "farmacia-popular",
+    "mandato": "2023-2026",
+    "titulo": "Retomar e fortalecer o Farmácia Popular",
+    "area": "Saúde",
+    "descricao": "A Carta de 27/10/2022 prometia “fortalecer o SUS, retomar o Farmácia Popular”; o plano de governo citava “a retomada de políticas como o Mais Médicos e o Farmácia Popular”.",
+    "origem": {
+      "titulo": "Money Times: íntegra da “Carta para o Brasil do Amanhã”, de Lula (27/10/2022)",
+      "url": "https://www.moneytimes.com.br/lula-divulga-carta-para-o-brasil-do-amanha-leia-a-integra-do-texto-a-tres-dias-do-segundo-turno-das-eleicoes/"
+    },
+    "status": "cumprida",
+    "evidencia": "Desde 14/2/2025, os 41 itens do programa, incluindo fraldas geriátricas, são distribuídos de graça nas farmácias credenciadas, e o credenciamento foi aberto a 758 municípios sem cobertura. Segundo o governo, os beneficiários passaram de 20,7 milhões em 2022 para 24,7 milhões em 2024.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Secom: Todos os medicamentos do Farmácia Popular serão gratuitos a toda a população",
+        "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2025/02/todos-os-medicamentos-do-farmacia-popular-serao-gratuitos-a-toda-a-populacao"
+      },
+      {
+        "titulo": "Planalto: Lula: os 41 itens do Farmácia Popular serão oferecidos de graça",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2025/02/lula-os-41-itens-do-farmacia-popular-serao-oferecidos-gratuitamente"
+      }
+    ]
+  },
+  {
+    "id": "mais-medicos",
+    "mandato": "2023-2026",
+    "titulo": "Retomar o programa Mais Médicos",
+    "area": "Saúde",
+    "descricao": "O plano de governo reafirmava o compromisso com “a retomada de políticas como o Mais Médicos e o Farmácia Popular”.",
+    "origem": {
+      "titulo": "Diretrizes do programa de governo Lula-Alckmin, 2022 (acervo Fundação Perseu Abramo)",
+      "url": "https://siac.fpabramo.org.br/uploads/acervo/2022_DEL_ExecutivoFederal_PPG_001_4EjKRd7.pdf"
+    },
+    "status": "cumprida",
+    "evidencia": "O programa foi retomado em 2023 e reformulado pela Lei 14.621, de 14/7/2023, que também criou uma vertente de formação de especialistas. Segundo o Ministério da Saúde, em junho de 2026 mais de 27 mil médicos atuavam na atenção primária pelo programa, com meta de 28 mil até 2027.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Planalto: Lei nº 14.621/2023",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14621.htm"
+      },
+      {
+        "titulo": "Ministério da Saúde: Mais Médicos completa 13 anos levando assistência a 67 milhões",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/junho/mais-medicos-completa-13-anos-levando-assistencia-a-67-milhoes-de-brasileiros-e-fortalecendo-o-sus-em-todo-o-pais"
+      }
+    ]
+  },
+  {
+    "id": "decretos-armas",
+    "mandato": "2023-2026",
+    "titulo": "Revogar decretos que ampliaram o acesso a armas",
+    "area": "Segurança",
+    "descricao": "A Carta de 27/10/2022 dizia: “Vamos revogar decretos e portarias que permitiram o acesso irrestrito às armas”.",
+    "origem": {
+      "titulo": "Money Times: íntegra da “Carta para o Brasil do Amanhã”, de Lula (27/10/2022)",
+      "url": "https://www.moneytimes.com.br/lula-divulga-carta-para-o-brasil-do-amanha-leia-a-integra-do-texto-a-tres-dias-do-segundo-turno-das-eleicoes/"
+    },
+    "status": "cumprida",
+    "evidencia": "No dia da posse, o Decreto 11.366/2023 suspendeu novos registros de armas de uso restrito e de clubes de tiro e revogou decretos editados de 2019 a 2021. Em 21/7/2023, o Decreto 11.615 fixou nova regulamentação do Estatuto do Desarmamento, com limites de armas e munições para CACs; o STF validou os dois decretos por unanimidade em 24/6/2025.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Planalto: Decreto nº 11.366/2023",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/D11366.htm"
+      },
+      {
+        "titulo": "Planalto: Decreto nº 11.615/2023",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/D11615.htm"
+      },
+      {
+        "titulo": "Diario de Pernambuco (Estadão Conteúdo): STF valida decretos de Lula que limitam posse de armas",
+        "url": "https://www.diariodepernambuco.com.br/brasil/2025/06/7792757-stf-valida-decretos-de-lula-que-limitam-posse-de-armas.html"
+      }
+    ]
+  },
+  {
+    "id": "sigilo-100-anos",
+    "mandato": "2023-2026",
+    "titulo": "Derrubar os sigilos de 100 anos",
+    "area": "Transparência",
+    "descricao": "Na campanha, Lula prometeu derrubar os sigilos de 100 anos impostos no governo Bolsonaro, inclusive por decreto, como disse no debate da TV Globo de 29/9/2022. O plano de governo afirmava: “Vamos reabrir o governo, resgatar a transparência e garantir o cumprimento da Lei de Acesso à Informação”.",
+    "origem": {
+      "titulo": "Metrópoles: Lula manda CGU reavaliar sigilos de 100 anos impostos por Bolsonaro (1º/1/2023)",
+      "url": "https://www.metropoles.com/brasil/lula-manda-cgu-reavaliar-sigilos-de-100-anos-impostos-por-bolsonaro"
+    },
+    "status": "parcial",
+    "evidencia": "Em 1º/1/2023, Lula determinou que a CGU reavaliasse em 30 dias os sigilos de 100 anos do governo anterior. O dispositivo da Lei de Acesso à Informação que permite esse prazo segue em vigor e foi usado pela atual gestão: levantamento do Estadão apontou 1.339 pedidos negados com sigilo de 100 anos em 2023, entre eles a agenda da primeira-dama, e em outubro de 2026 a FAB aplicou sigilo de até 100 anos à lista de passageiros do jato de Daniel Vorcaro.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "O Tempo: Governo Lula impõe sigilo de 100 anos a 1.339 pedidos de informação",
+        "url": "https://www.otempo.com.br/politica/governo/governo-lula-impoe-sigilo-de-100-anos-a-1-339-pedidos-de-acesso-a-informacao-1.3352612"
+      },
+      {
+        "titulo": "Metrópoles: FAB põe até 100 anos de sigilo em lista de passageiros de jato de Vorcaro",
+        "url": "https://www.metropoles.com/colunas/tacio-lorran/sigilo-100-anos-fab-vorcaro"
+      }
+    ]
+  },
+  {
+    "id": "ministerios",
+    "mandato": "2023-2026",
+    "titulo": "Recriar ministérios e criar o Ministério dos Povos Indígenas",
+    "area": "Direitos",
+    "descricao": "A Carta de 27/10/2022 prometia: “Vamos recriar o Ministério da Cultura”, “recriar o Ministério da Mulher” e “recriar o Ministério da Igualdade Racial”, além de “criar o Ministério dos Povos Originários”.",
+    "origem": {
+      "titulo": "Money Times: íntegra da “Carta para o Brasil do Amanhã”, de Lula (27/10/2022)",
+      "url": "https://www.moneytimes.com.br/lula-divulga-carta-para-o-brasil-do-amanha-leia-a-integra-do-texto-a-tres-dias-do-segundo-turno-das-eleicoes/"
+    },
+    "status": "cumprida",
+    "evidencia": "Os ministérios da Cultura, das Mulheres, da Igualdade Racial e dos Povos Indígenas foram instalados no início do mandato e confirmados pela Lei 14.600, de 19/6/2023, que organiza a Presidência e os ministérios.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Planalto: Lei nº 14.600/2023",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14600.htm"
+      }
+    ]
+  },
+  {
+    "id": "precos-petrobras",
+    "mandato": "2023-2026",
+    "titulo": "Fim da paridade internacional nos preços da Petrobras",
+    "area": "Economia",
+    "descricao": "O plano dizia: “Os ganhos do pré-sal não podem se esvair por uma política de preços internacionalizada e dolarizada: é preciso abrasileirar o preço dos combustíveis”.",
+    "origem": {
+      "titulo": "Diretrizes do programa de governo Lula-Alckmin, 2022 (acervo Fundação Perseu Abramo)",
+      "url": "https://siac.fpabramo.org.br/uploads/acervo/2022_DEL_ExecutivoFederal_PPG_001_4EjKRd7.pdf"
+    },
+    "status": "cumprida",
+    "evidencia": "Em maio de 2023, a Petrobras encerrou o Preço de Paridade de Importação (PPI), adotado em 2016, e passou a usar como referência o custo alternativo do cliente e o valor marginal para a empresa, critérios que ainda consideram o mercado internacional. No anúncio, a estatal reduziu os preços de diesel, gasolina e gás de cozinha.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Agência Brasil: Entenda o que muda na política de preços dos combustíveis",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2023-05/entenda-o-que-muda-na-politica-de-precos-dos-combustiveis"
+      }
+    ]
+  },
+  {
+    "id": "terras-indigenas",
+    "mandato": "2023-2026",
+    "titulo": "Demarcar terras indígenas",
+    "area": "Direitos",
+    "descricao": "Em encontro com indígenas em Belém, em 2/9/2022, Lula disse: “Eu preciso cuidar melhor dos indígenas, demarcar o território e garantir a demarcação”.",
+    "origem": {
+      "titulo": "Folha de Pernambuco: Lula defende agricultura familiar e demarcação de terras indígenas (2/9/2022)",
+      "url": "https://www.folhape.com.br/politica/lula-defende-agricultura-familiar-e-demarcacao-de-terras-indigenas/239013/"
+    },
+    "status": "parcial",
+    "evidencia": "Segundo a Funai, 20 terras indígenas foram homologadas de 2023 a novembro de 2025, somando cerca de 2,5 milhões de hectares; a média de 7,5 por ano é a menor dos três mandatos de Lula. Pela conta da Apib, 66 terras ainda aguardavam homologação em novembro de 2025.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Funai: Com mais quatro homologações, sobe para 20 o número de terras homologadas",
+        "url": "https://www.gov.br/funai/pt-br/assuntos/noticias/2025/com-mais-quatro-homologacoes-sobe-para-20-o-numero-de-terras-homologadas-pelo-presidente-lula"
+      },
+      {
+        "titulo": "Metrópoles: Lula registra menor média de terras indígenas demarcadas no 3º mandato",
+        "url": "https://www.metropoles.com/brasil/lula-registra-menor-media-de-terras-indigenas-demarcadas-no-3o-mandato"
+      },
+      {
+        "titulo": "Amazônia Real (via Combate Racismo Ambiental): Lula homologa 4 terras, mas faltam 66 pela conta da Apib",
+        "url": "https://racismoambiental.net.br/2025/11/19/lula-homologa-4-terras-indigenas-mas-faltam-66-pela-conta-da-apib/"
+      }
+    ]
+  },
+  {
+    "id": "igualdade-salarial",
+    "mandato": "2023-2026",
+    "titulo": "Igualdade salarial entre homens e mulheres na mesma função",
+    "area": "Trabalho",
+    "descricao": "A Carta de 27/10/2022 prometia a “Igualdade Salarial para Homens e Mulheres que exerçam a mesma função”.",
+    "origem": {
+      "titulo": "Money Times: íntegra da “Carta para o Brasil do Amanhã”, de Lula (27/10/2022)",
+      "url": "https://www.moneytimes.com.br/lula-divulga-carta-para-o-brasil-do-amanha-leia-a-integra-do-texto-a-tres-dias-do-segundo-turno-das-eleicoes/"
+    },
+    "status": "cumprida",
+    "evidencia": "A Lei 14.611, de 3/7/2023, fixou regras de igualdade salarial e de critérios remuneratórios entre mulheres e homens e criou relatórios semestrais de transparência salarial para empresas com 100 ou mais empregados. A lei não eliminou a diferença média: o 5º relatório do Ministério do Trabalho, de abril de 2026, mostra mulheres recebendo 21,3% menos que homens, ante 20,7% no relatório de 2023.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Planalto: Lei nº 14.611/2023",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14611.htm"
+      },
+      {
+        "titulo": "Agência Brasil: Emprego feminino aumenta 11%, mas desigualdade salarial persiste",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-04/emprego-feminino-aumenta-11-mas-desigualdade-salarial-persiste"
+      }
+    ]
+  },
+  {
+    "id": "reforma-trabalhista",
+    "mandato": "2023-2026",
+    "titulo": "Nova legislação trabalhista e revogação de pontos da reforma de 2017",
+    "area": "Trabalho",
+    "descricao": "O plano prometia propor “uma nova legislação trabalhista de extensa proteção social”, inclusive para trabalhadores “mediados por aplicativos e plataformas”, “revogando os marcos regressivos da atual legislação trabalhista, agravados pela última reforma”.",
+    "origem": {
+      "titulo": "Diretrizes do programa de governo Lula-Alckmin, 2022 (acervo Fundação Perseu Abramo)",
+      "url": "https://siac.fpabramo.org.br/uploads/acervo/2022_DEL_ExecutivoFederal_PPG_001_4EjKRd7.pdf"
+    },
+    "status": "descumprida",
+    "evidencia": "Em 16/1/2023, o vice-presidente Geraldo Alckmin afirmou que o governo não pretendia revogar as reformas trabalhista e previdenciária; em agosto de 2025, cerca de mil sindicalistas entregaram ao Planalto manifesto dizendo que o governo “não apresentou nenhuma iniciativa” para revogar esses pontos. A regulamentação do trabalho por aplicativo também não foi aprovada: em 14/4/2026, a comissão especial da Câmara cancelou a votação do parecer, sem nova data.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Itatiaia: Alckmin diz que governo Lula não pretende revogar reformas trabalhista e previdenciária",
+        "url": "https://www.itatiaia.com.br/politica/alckmin-diz-que-governo-lula-nao-pretende-revogar-reformas-trabalhista-e-previdenciaria/"
+      },
+      {
+        "titulo": "Brasil de Fato: Sindicalistas pressionam Lula por revogaço de reformas trabalhistas",
+        "url": "https://www.brasildefato.com.br/2025/08/15/sindicalistas-pressionam-lula-por-revogaco-de-reformas-que-flexibilizam-direitos-trabalhistas/"
+      },
+      {
+        "titulo": "Agência Câmara: Cancelada reunião para votar regulamentação do trabalho por aplicativo",
+        "url": "https://www.camara.leg.br/noticias/1261809-comissao-pode-votar-regulamentacao-do-trabalho-por-aplicativo-conheca-a-proposta/"
+      }
+    ]
+  },
+  {
+    "id": "ministerio-seguranca",
+    "mandato": "2023-2026",
+    "titulo": "Criar o Ministério da Segurança Pública",
+    "area": "Segurança",
+    "descricao": "A Carta de 27/10/2022 dizia: “Vamos criar o Ministério da Segurança Pública para implementar o Sistema Único de Segurança Pública”. Em encontro com apoiadores em 25/10/2022, Lula repetiu: “Nós vamos criar o Ministério da Segurança Pública”.",
+    "origem": {
+      "titulo": "Congresso em Foco: Lula reforça recriação de Ministério da Segurança Pública (25/10/2022)",
+      "url": "https://www.congressoemfoco.com.br/area/pais/lula-reforca-recriacao-de-ministerio-da-seguranca-publica/"
+    },
+    "status": "em-andamento",
+    "evidencia": "O ministério não foi criado. Em dezembro de 2025, Lula condicionou a criação à aprovação da PEC da Segurança Pública (PEC 18/2025), enviada pelo Executivo e já aprovada pela Câmara; a CCJ do Senado concluiu a votação em 14/10/2026, mas o presidente do Senado, Davi Alcolumbre, retirou a proposta da pauta do plenário em 15/10/2026.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Jornal de Brasília: Lula diz que vai criar Ministério da Segurança se Congresso aprovar PEC",
+        "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/lula-diz-que-vai-criar-ministerio-da-seguranca-publica-se-congresso-aprovar-pec-sobre-o-tema/"
+      },
+      {
+        "titulo": "Agência Brasil: CCJ do Senado conclui votação da PEC da Segurança Pública",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-10/ccj-do-senado-conclui-votacao-da-pec-da-seguranca-publica"
+      },
+      {
+        "titulo": "TV Senado: PEC da Segurança Pública é retirada de pauta por Alcolumbre",
+        "url": "https://www12.senado.leg.br/tv/programas/senado-noticias/2026/10/edicao-da-tarde-pec-da-seguranca-publica-e-retirada-de-pauta-por-alcolumbre"
+      }
+    ]
+  },
+  {
+    "id": "escola-tempo-integral",
+    "mandato": "2023-2026",
+    "titulo": "Escola em tempo integral para todas as crianças",
+    "area": "Educação",
+    "descricao": "Em comício em Nova Iguaçu (RJ), em 8/9/2022, Lula disse: “Nós vamos fazer um sistema de educação de escola integral para toda criança ficar na escola o dia inteiro”. A Carta de 27/10/2022 prometia “implantar o Ensino em Tempo Integral”.",
+    "origem": {
+      "titulo": "Poder360: Lula diz que, se ganhar, criança ficará o dia todo na escola (8/9/2022)",
+      "url": "https://www.poder360.com.br/eleicoes/lula-diz-que-se-ganhar-crianca-ficara-o-dia-todo-na-escola/"
+    },
+    "status": "parcial",
+    "evidencia": "A Lei 14.640, de 31/7/2023, criou o Programa Escola em Tempo Integral, com apoio federal às redes que ampliam a jornada para ao menos 7 horas diárias. Segundo o MEC, com dados do Censo Escolar, a fatia de matrículas em tempo integral na rede pública subiu de 15,1% em 2021 para 25,8% em 2025, atingindo a meta de 25% do Plano Nacional de Educação, mas cerca de três em cada quatro alunos seguem em jornada parcial.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Planalto: Lei nº 14.640/2023",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14640.htm"
+      },
+      {
+        "titulo": "MEC: Brasil atingiu maior percentual de estudantes em tempo integral",
+        "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/fevereiro/brasil-atingiu-maior-percentual-de-estudantes-em-tempo-integral"
+      },
+      {
+        "titulo": "Agência Brasil: MEC pretende chegar a 100% do país com escolas integrais em 2026",
+        "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2025-12/mec-pretende-chegar-100-do-pais-com-escolas-integrais-em-2026"
+      }
+    ]
+  },
+  {
+    "id": "obras-paradas",
+    "mandato": "2023-2026",
+    "titulo": "Retomar obras paradas, como escolas e creches",
+    "area": "Educação",
+    "descricao": "A Carta de 27/10/2022 prometia “um planejamento para retomar obras paradas e definir obras prioritárias” e “voltar a construir e apoiar as creches”.",
+    "origem": {
+      "titulo": "Money Times: íntegra da “Carta para o Brasil do Amanhã”, de Lula (27/10/2022)",
+      "url": "https://www.moneytimes.com.br/lula-divulga-carta-para-o-brasil-do-amanha-leia-a-integra-do-texto-a-tres-dias-do-segundo-turno-das-eleicoes/"
+    },
+    "status": "parcial",
+    "evidencia": "A Lei 14.719, de 1º/11/2023, criou o pacto nacional para retomar obras paralisadas ou inacabadas de educação básica, educação profissional e saúde. Segundo o FNDE, 2.583 obras de educação foram retomadas e 615 entregues até 2025; as obras paradas ou inacabadas na educação caíram de 5.642 em janeiro de 2023 para 2.701 no fim de 2024.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Planalto: Lei nº 14.719/2023",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14719.htm"
+      },
+      {
+        "titulo": "FNDE: FNDE apresenta balanço de investimentos e ações de 2023 a 2025",
+        "url": "https://www.gov.br/fnde/pt-br/assuntos/noticias/fnde-apresenta-balanco-de-investimentos-e-acoes-de-2023-a-2025"
+      },
+      {
+        "titulo": "FNDE: Retomada de Obras reduz em 52% as obras inacabadas e paralisadas da educação",
+        "url": "https://www.gov.br/fnde/pt-br/assuntos/noticias/retomada-de-obras-um-ano-apos-lancamento-dados-mostram-reducao-de-52-nas-obras-inacabadas-e-paralisadas-da-educacao"
+      }
+    ]
+  },
+  {
+    "id": "eletrobras",
+    "mandato": "2023-2026",
+    "titulo": "Rever a privatização da Eletrobras",
+    "area": "Infraestrutura",
+    "descricao": "O plano de governo dizia: “Opomo-nos à privatização da Eletrobras” e “Precisamos recuperar seu papel como patrimônio do povo”.",
+    "origem": {
+      "titulo": "Diretrizes do programa de governo Lula-Alckmin, 2022 (acervo Fundação Perseu Abramo)",
+      "url": "https://siac.fpabramo.org.br/uploads/acervo/2022_DEL_ExecutivoFederal_PPG_001_4EjKRd7.pdf"
+    },
+    "status": "parcial",
+    "evidencia": "Em 2023, o governo questionou no STF (ADI 7385) a regra da privatização que limitou seu voto a 10%, embora a União detivesse cerca de 42% das ações ordinárias. O acordo de conciliação homologado pelo STF em 11/12/2025, por 6 votos a 4, deu à União 3 das 10 vagas no conselho de administração, sem reverter a privatização.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "CNN Brasil: STF homologa acordo entre União e Eletrobras",
+        "url": "https://www.cnnbrasil.com.br/politica/stf-homologa-acordo-entre-governo-e-eletrobras/"
+      },
+      {
+        "titulo": "STF: STF discute homologação de acordo que redefine participação da União na Eletrobras",
+        "url": "https://noticias.stf.jus.br/postsnoticias/stf-discute-homologacao-de-acordo-que-redefine-participacao-da-uniao-na-eletrobras/"
+      }
+    ]
+  },
+  {
+    "id": "reeleicao",
+    "mandato": "2023-2026",
+    "titulo": "Não disputar a reeleição em 2026",
+    "area": "Transparência",
+    "descricao": "Às vésperas do segundo turno, em 25/10/2022, Lula publicou nas redes sociais: “Eu se eleito serei um presidente de um mandato só”. Em julho de 2022, à Rádio Metrópole, já dizia: “Eu não vou ser um presidente da República que está pensando na sua reeleição”.",
+    "origem": {
+      "titulo": "Gazeta do Povo: Lula afirma que será “presidente de um mandato só” (25/10/2022)",
+      "url": "https://www.gazetadopovo.com.br/eleicoes/2022/lula-afirma-que-sera-presidente-de-um-mandato-so/"
+    },
+    "status": "descumprida",
+    "evidencia": "Lula disputou a eleição de 2026 e foi reeleito no segundo turno, em 25/10/2026, com 51,79% dos votos válidos, contra 48,21% de Flávio Bolsonaro (PL). Segundo a Agência Brasil, ele afirma que este será seu último mandato.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Senado Notícias: Lula é reeleito para quarto mandato de presidente",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/10/25/lula-2018vira2019-e-e-reeleito-para-quarto-mandato-de-presidente"
+      },
+      {
+        "titulo": "Agência Brasil: Lula é reeleito presidente do Brasil em virada histórica",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/lula-e-reeleito-presidente-do-brasil-em-virada-historica"
+      },
+      {
+        "titulo": "CNN Brasil: Lula indica que não tentaria reeleição em 2026 (1º/7/2022)",
+        "url": "https://www.cnnbrasil.com.br/politica/lula-indica-que-nao-tentaria-eventual-reeleicao-em-2026/"
+      }
+    ]
+  },
+  {
+    "id": "gas-de-cozinha",
+    "mandato": "2023-2026",
+    "titulo": "Botijão de gás de cozinha mais barato",
+    "area": "Economia",
+    "descricao": "Em julho de 2022, o senador Jean Paul Prates (PT-RN), que ajudava a redigir o programa de governo, disse que a meta de Lula era baixar o botijão de 13 kg: “Em no máximo 6 meses, o botijão terá de recuar para R$ 65, R$ 70”. O plano previa “uma nova política de preços dos combustíveis e do gás, que considere os custos nacionais”.",
+    "origem": {
+      "titulo": "Poder360: Lula quer botijão de gás abaixo dos R$ 70, diz senador petista (26/7/2022)",
+      "url": "https://www.poder360.com.br/eleicoes/lula-quer-botijao-de-gas-abaixo-dos-r-70-diz-senador-petista/"
+    },
+    "status": "parcial",
+    "evidencia": "O preço médio do botijão não caiu ao patamar citado: era R$ 112,90 em julho de 2022 e R$ 114,66 na primeira semana de julho de 2026, segundo a ANP. Em vez de reduzir o preço para todos, o governo criou o Gás do Povo, com recargas gratuitas para famílias de baixa renda do CadÚnico, que alcançava cerca de 15 milhões de famílias em março de 2026.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Acessa.com: ANP: preço médio do gás de cozinha sobe 0,5%, para R$ 114,66",
+        "url": "https://www.acessa.com/economia/2026/07/333314-anp-preco-medio-do-gas-de-cozinha-sobe-05-para-rs-11466-mas-chega-a-rs-161-no-rs.html"
+      },
+      {
+        "titulo": "MME: Gás do Povo já alcança quase 15 milhões de famílias em todos os municípios",
+        "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/com-nova-expansao-gas-do-povo-ja-alcanca-quase-15-milhoes-de-familias-em-todos-os-municipios-do-brasil"
+      }
+    ]
+  },
+  {
+    "id": "fila-sus",
+    "mandato": "2023-2026",
+    "titulo": "Zerar filas de consultas, exames e cirurgias do SUS",
+    "area": "Saúde",
+    "descricao": "A Carta de 27/10/2022 prometia “mutirões emergenciais em todo o país para zerar as filas de consultas, exames e cirurgias que não foram realizados na pandemia”.",
+    "origem": {
+      "titulo": "Money Times: íntegra da “Carta para o Brasil do Amanhã”, de Lula (27/10/2022)",
+      "url": "https://www.moneytimes.com.br/lula-divulga-carta-para-o-brasil-do-amanha-leia-a-integra-do-texto-a-tres-dias-do-segundo-turno-das-eleicoes/"
+    },
+    "status": "parcial",
+    "evidencia": "Com mutirões e o programa Agora Tem Especialistas, o SUS fez o recorde de 14,7 milhões de procedimentos eletivos em 2025, 42% acima de 2022, segundo o Ministério da Saúde. As filas não foram zeradas: dados do Sisreg obtidos pelo jornal O Globo mostram tempo médio de espera em patamar recorde em 2024 e 5,7 milhões de pessoas aguardando consulta em janeiro de 2025.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Ministério da Saúde: Com mais de 360 mil leitos, SUS alcança maior crescimento sustentado da década",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/marco/com-mais-de-360-mil-leitos-em-funcionamento-sus-alcanca-maior-crescimento-sustentado-da-decada"
+      },
+      {
+        "titulo": "Folha de Pernambuco (O Globo): Fila do SUS para cirurgia no quadril leva 344 dias em média",
+        "url": "https://www.folhape.com.br/noticias/fila-do-sus-para-cirurgia-no-quadril-feita-por-lula-leva-344-dias-em/398379/"
+      }
+    ]
+  },
+  {
+    "id": "orcamento-secreto",
+    "mandato": "2023-2026",
+    "titulo": "Acabar com o orçamento secreto",
+    "area": "Transparência",
+    "descricao": "Em entrevista ao Jornal Nacional, em 25/8/2022, Lula disse: “Vou acabar com o orçamento secreto conversando com os deputados”.",
+    "origem": {
+      "titulo": "Campo Grande News: Lula fala em pacificar o Brasil e promete acabar com o orçamento secreto (25/8/2022)",
+      "url": "https://www.campograndenews.com.br/politica/lula-fala-em-pacificar-o-brasil-e-promete-acabar-com-o-orcamento-secreto"
+    },
+    "status": "parcial",
+    "evidencia": "As emendas de relator (RP9), base do orçamento secreto, foram declaradas inconstitucionais pelo STF em dezembro de 2022, antes da posse; em dezembro de 2025, o ministro Flávio Dino suspendeu trecho de lei que permitiria pagar restos dessas emendas. Indicações sem autor identificado migraram para emendas de comissão: segundo a Transparência Brasil, a Câmara fez 1.341 indicações desse tipo em 2025, somando R$ 1,3 bilhão, e o valor pago em emendas de comissão cresceu 68 vezes entre 2022 e 2025.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Agência Brasil: Dino suspende trecho de PL que libera emendas do orçamento secreto",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2025-12/dino-suspende-trecho-de-pl-que-libera-emendas-do-orcamento-secreto"
+      },
+      {
+        "titulo": "Diario de Pernambuco (Estadão Conteúdo): Câmara indica R$ 1,3 bi em emendas similares ao orçamento secreto",
+        "url": "https://www.diariodepernambuco.com.br/politica/2026/07/11718694-camara-indica-rs-13-bi-em-emendas-similares-ao-orcamento-secreto.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-pe-de-meia-universitario",
+    "mandato": "2027-2030",
+    "titulo": "Pé-de-Meia para universitários: R$ 700 por mês e poupança anual",
+    "area": "Educação",
+    "descricao": "Estender o Pé-de-Meia ao ensino superior a partir de 2027, com R$ 700 por mês durante dez meses por ano e depósito anual de R$ 2.500 em poupança liberado ao fim do curso (até R$ 10 mil em quatro anos), para alunos de universidades públicas e bolsistas do Prouni. Em vídeo divulgado em 13/10/2026, Lula disse: \"todo jovem estudante das escolas universitárias vão receber R$ 700 de poupança por mês durante dez meses\".",
+    "origem": {
+      "titulo": "InfoMoney: Lula promete ampliar Pé-de-Meia para universitários com bolsa de R$ 700",
+      "url": "https://www.infomoney.com.br/politica/lula-promete-ampliar-pe-de-meia-para-universitarios-com-bolsa-de-r-700-a-estudantes/"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "Não há projeto de lei ou medida provisória apresentada. Segundo o senador Camilo Santana, coordenador da campanha, o custo seria de R$ 4,6 bilhões por ano, com cerca de 1 milhão de estudantes em 2027 e metade dos recursos vinda do Fundo Social do pré-sal; os critérios de acesso ainda não foram definidos.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Exame: Congresso, ajuste fiscal e promessas de campanha: o que muda no 4º mandato de Lula",
+        "url": "https://exame.com/brasil/congresso-ajuste-fiscal-e-promessas-de-campanha-o-que-muda-no-4o-mandato-de-lula"
+      }
+    ]
+  },
+  {
+    "id": "2026-tarifa-zero-fim-de-semana",
+    "mandato": "2027-2030",
+    "titulo": "Tarifa zero no transporte público aos fins de semana e feriados",
+    "area": "Infraestrutura",
+    "descricao": "Garantir transporte público coletivo gratuito aos sábados, domingos e feriados, financiado com parte das emendas parlamentares de execução obrigatória. Em vídeo de 15/10/2026, Lula afirmou: \"eu vou mandar uma PEC também para o Congresso Nacional, garantindo passe livre no final de semana\".",
+    "origem": {
+      "titulo": "Poder360: Lula envia PEC para transporte gratuito ao Congresso",
+      "url": "https://www.poder360.com.br/poder-governo/lula-envia-pec-para-transporte-gratuito-ao-congresso/"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "A PEC foi enviada ao Congresso em 21/10/2026 e reserva 26,8% das emendas obrigatórias (cerca de R$ 12 bilhões em 2027, segundo o governo); a implantação seria gradual, começando pelos ônibus municipais e dependendo da adesão das prefeituras. Para ser aprovada, precisa de 308 votos na Câmara e 49 no Senado, em dois turnos em cada Casa.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Congresso em Foco: Lula envia ao Congresso PEC da tarifa zero em fins de semana",
+        "url": "https://www.congressoemfoco.com.br/noticia/123460/lula-envia-ao-congresso-pec-da-tarifa-zero-em-fins-de-semana"
+      },
+      {
+        "titulo": "O Tempo: Lula conta com emendas 'até da oposição' para bancar transporte grátis aos fins de semana",
+        "url": "https://www.otempo.com.br/politica/governo/2026/10/21/lula-conta-com-emendas-ate-da-oposicao-para-bancar-transporte-publico-gratis-aos-fins-de-semana"
+      },
+      {
+        "titulo": "CNN Brasil: Lula reeleito terá de remanejar R$ 20 bi do Orçamento para pagar 'bondades'",
+        "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-reeleito-tera-de-remanejar-r-20-bi-do-orcamento-para-pagar-bondades/"
+      }
+    ]
+  },
+  {
+    "id": "2026-cancer-tratamento-30-dias",
+    "mandato": "2027-2030",
+    "titulo": "Diagnóstico e início do tratamento de câncer no SUS em até 30 dias",
+    "area": "Saúde",
+    "descricao": "Reduzir para até 30 dias o prazo entre o diagnóstico e o início do tratamento de câncer no SUS. No debate da Band (18/10/2026), Lula disse: \"nós estamos trabalhando para em 30 dias a gente fazer o diagnóstico e começar o tratamento de câncer\". O programa de governo prevê consolidar o Supercentro Brasil de telediagnóstico do câncer e ampliar os centros de tratamento (Unacons e Cacons).",
+    "origem": {
+      "titulo": "Aos Fatos: Checamos Lula e Flávio Bolsonaro no debate da Band (18/10/2026)",
+      "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "A Lei 12.732/2012 garante ao paciente o primeiro tratamento no SUS em até 60 dias após o diagnóstico, e a Lei 13.896/2019 fixa até 30 dias para os exames que confirmam a suspeita de câncer; a promessa reduz à metade o primeiro prazo legal.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Canal MyNews: No SBT, Lula fala sobre propostas para tratamento de câncer",
+        "url": "https://canalmynews.com.br/eleicoes-2026/no-sbt-lula-fala-sobre-propostas-para-tratamento-de-cancer/"
+      },
+      {
+        "titulo": "Jornal de Brasília: Veja as principais promessas de campanha de Lula, reeleito presidente",
+        "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/veja-as-principais-promessas-de-campanha-de-lula-pt-reeleito-presidente/"
+      },
+      {
+        "titulo": "Planalto: Lei 12.732/2012 (prazo de 60 dias para o primeiro tratamento)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/L12732.htm"
+      },
+      {
+        "titulo": "Diário do Nordeste: Nova lei prevê exame de câncer em até 30 dias",
+        "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/nova-lei-preve-exame-de-cancer-em-ate-30-dias-1.2169683"
+      }
+    ]
+  },
+  {
+    "id": "2026-ministerio-seguranca-publica",
+    "mandato": "2027-2030",
+    "titulo": "Criar o Ministério da Segurança Pública após aprovação da PEC da Segurança",
+    "area": "Segurança",
+    "descricao": "Criar um Ministério da Segurança Pública, condicionado à aprovação da PEC da Segurança Pública enviada pelo governo. No debate da Band (18/10/2026), Lula disse: \"se o Senado votar a PEC da Segurança, eu criarei imediatamente o Ministério da Segurança Pública\"; o compromisso também consta do programa de governo registrado no TSE.",
+    "origem": {
+      "titulo": "Aos Fatos: Checamos Lula e Flávio Bolsonaro no debate da Band (18/10/2026)",
+      "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "A PEC concluiu a análise na CCJ do Senado em 14/10/2026, mas foi retirada da pauta do plenário no dia seguinte pelo presidente do Senado, Davi Alcolumbre, após impasse sobre emendas que reduzem a maioridade penal; não há nova data de votação.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Poder360: Alcolumbre retira PEC da Segurança da pauta",
+        "url": "https://www.poder360.com.br/poder-congresso/alcolumbre-retira-pec-da-seguranca-publica-da-pauta/"
+      },
+      {
+        "titulo": "Exame: Debate da Globo: com menos ataques, Lula e Flávio Bolsonaro discutem propostas",
+        "url": "https://exame.com/brasil/debate-da-globo-com-menos-ataques-lula-e-flavio-discutem-propostas-e-disputam-legado/"
+      },
+      {
+        "titulo": "Programa de governo Lula-Alckmin 2026 (íntegra via Poder360)",
+        "url": "https://static.poder360.com.br/uploads/2026/08/Programa-Governo-LULA-2026.pdf"
+      }
+    ],
+    "relacionada": "ministerio-seguranca"
+  },
+  {
+    "id": "2026-desmatamento-liquido-zero-2030",
+    "mandato": "2027-2030",
+    "titulo": "Desmatamento líquido zero até 2030",
+    "area": "Meio ambiente",
+    "descricao": "O programa de governo reafirma a meta de 2030: \"No próximo mandato, continuaremos trabalhando para alcançar o desmatamento líquido zero até 2030, meta que reafirmamos\" (Programa de governo, eixo 11). O texto fala em desmatamento \"líquido\" zero.",
+    "origem": {
+      "titulo": "Programa de governo Lula-Alckmin registrado no TSE, 2026 (íntegra via Poder360)",
+      "url": "https://static.poder360.com.br/uploads/2026/08/Programa-Governo-LULA-2026.pdf"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "Pelo Prodes/Inpe, a Amazônia perdeu 5.796 km² de floresta entre agosto de 2024 e julho de 2025, queda de 11,08% ante o período anterior e quarta redução anual seguida. Os alertas do Deter de agosto de 2025 a julho de 2026 somaram 2.874 km², menor área da série iniciada em 2016.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "O Liberal: Desmatamento na Amazônia em 2025 caiu 11,08% em relação a 2024, afirma Prodes/Inpe",
+        "url": "https://www.oliberal.com/variedades/desmatamento-na-amazonia-em-2025-caiu-11-08-em-relacao-a-2024-afirma-prodes-inpe-1.1084212"
+      },
+      {
+        "titulo": "JB: Desmatamento na Amazônia cai 36,87% e atinge menor nível desde 2016",
+        "url": "https://www.jb.com.br/brasil/meio-ambiente/2026/08/amp/1060529-desmatamento-na-amazonia-cai-3687-e-atinge-menor-nivel-desde-2016.html"
+      }
+    ],
+    "relacionada": "desmatamento-zero"
+  },
+  {
+    "id": "2026-salario-minimo-ganho-real",
+    "mandato": "2027-2030",
+    "titulo": "Manter aumentos reais do salário mínimo",
+    "area": "Trabalho",
+    "descricao": "Dar continuidade à política de valorização do salário mínimo, com reajustes acima da inflação. No debate da Band (18/10/2026), Lula disse: \"eu vou continuar aumentando o salário mínimo, porque é uma perspectiva de gerar maior poder de compra\", e citou como objetivo que o piso compre \"2,5, 3 cesta básica\".",
+    "origem": {
+      "titulo": "Aos Fatos: Checamos Lula e Flávio Bolsonaro no debate da Band (18/10/2026)",
+      "url": "https://www.aosfatos.org/noticias/checamos-lula-flavio-bolsonaro-debate-band/"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "O projeto da LDO de 2027 propõe salário mínimo de R$ 1.717, alta nominal de 5,92% sobre os R$ 1.621 de 2026. Pela regra em vigor, o ganho real acompanha o crescimento do PIB de dois anos antes, limitado à faixa de 0,6% a 2,5% do arcabouço fiscal.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Portal de Prefeitura: Governo Lula propõe salário mínimo de R$ 1.717 para 2027",
+        "url": "https://portaldeprefeitura.com.br/brasil/governo-lula-propoe-salario-minimo/619160/"
+      },
+      {
+        "titulo": "Programa de governo Lula-Alckmin 2026 (íntegra via Poder360)",
+        "url": "https://static.poder360.com.br/uploads/2026/08/Programa-Governo-LULA-2026.pdf"
+      }
+    ],
+    "relacionada": "salario-minimo-ganho-real"
+  },
+  {
+    "id": "2026-pix-mei",
+    "mandato": "2027-2030",
+    "titulo": "Pix MEI: até R$ 5 mil, sem devolução, para microempreendedores",
+    "area": "Economia",
+    "descricao": "Transferir até R$ 5 mil, sem necessidade de devolução, a microempreendedores individuais para investimento no próprio negócio, com apoio técnico e prioridade para mulheres, entre 2027 e 2030. Ao anunciar o pacote Prospera MEI, em 13/10/2026, Lula disse: \"Não é empréstimo. É um depósito de confiança que a gente vai mandar para o Congresso Nacional\".",
+    "origem": {
+      "titulo": "CNN Brasil: Governo propõe que cada MEI receba R$ 5 mil para negócio próprio",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-que-cada-mei-receba-r-5-mil-para-negocio-proprio/"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "O governo diz que o programa está em fase de desenho e não detalhou regras; especialistas apontam que a lei eleitoral impede o pagamento em 2026. O custo estimado é de até R$ 5 bilhões em quatro anos, para cerca de 1 milhão dos 17,6 milhões de MEIs cadastrados. Outras partes do pacote, como o perdão de dívidas com a União e o teto de faturamento de R$ 110 mil em 2027, foram sancionadas em 21/10/2026.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "PlatôBR: As brechas legais usadas por Lula para prometer Pix de R$ 5 mil a microempreendedores",
+        "url": "https://platobr.com.br/lula-usa-brechas-legais-para-prometer-pix-de-r-5-mil-a-meis-mas-so-1-em-17-recebera"
+      },
+      {
+        "titulo": "Diário do Nordeste: Lula sanciona lei que prevê perdão de dívidas dos MEIs e aumenta teto de faturamento",
+        "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/lula-sanciona-lei-que-preve-perdao-de-dividas-dos-meis-e-aumenta-teto-de-faturamento-1.3800081"
+      }
+    ]
+  },
+  {
+    "id": "2026-desenrola-3",
+    "mandato": "2027-2030",
+    "titulo": "Desenrola 3.0: renegociar até R$ 150 bilhões em dívidas de famílias",
+    "area": "Economia",
+    "descricao": "Comprar em leilões, com deságio mínimo de 90%, dívidas em atraso de famílias (cartão de crédito e crédito pessoal sem consignação, vencidas há 2 a 4,5 anos) e repassar o desconto aos devedores. No debate da Globo (23/10/2026), Lula disse: \"Nós vamos fazer um leilão que pode chegar a R$ 150 bilhões\".",
+    "origem": {
+      "titulo": "Exame: Debate da Globo: com menos ataques, Lula e Flávio Bolsonaro discutem propostas",
+      "url": "https://exame.com/brasil/debate-da-globo-com-menos-ataques-lula-e-flavio-discutem-propostas-e-disputam-legado/"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "O programa foi lançado em 25/09/2026 por medida provisória (MP 1.393/2026), que ainda precisa ser votada pelo Congresso. O cronograma prevê edital em novembro de 2026, homologação em janeiro e repasse dos descontos a partir de fevereiro de 2027, com custo fiscal máximo de R$ 15 bilhões; a Fazenda estima R$ 75 bilhões efetivamente renegociados.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "CNN Brasil: Governo anuncia Desenrola 3.0 e espera desconto de 90% em dívidas",
+        "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-anuncia-desenrola-3-0-e-espera-desconto-de-90-em-dividas/"
+      }
+    ],
+    "relacionada": "desenrola"
+  },
+  {
+    "id": "2026-tempo-integral-universal",
+    "mandato": "2027-2030",
+    "titulo": "Universalizar a escola em tempo integral até o ensino médio",
+    "area": "Educação",
+    "descricao": "Ampliar a educação em tempo integral, que segundo o programa de governo \"terá absoluta prioridade no novo mandato\". No discurso após a vitória (25/10/2026), Lula afirmou: \"Nós queremos universalizar a escola de tempo integral neste país até o ensino médio\".",
+    "origem": {
+      "titulo": "Gazeta do Povo: Lula reforça intenção de regular redes sociais e critica big techs após vitória (discurso de 25/10/2026)",
+      "url": "https://www.gazetadopovo.com.br/eleicoes/2026/lula-reforca-intencao-de-regular-redes-sociais-e-critica-big-techs-apos-vitoria/"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "Pelo Censo Escolar 2025, 25,8% das matrículas da rede pública eram em tempo integral (15,1% em 2021); no ensino médio, 26,8% (16,7% em 2022). O programa de governo afirma que, desde 2026, o Fundeb passou a financiar especificamente a ampliação dessa modalidade.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Conexão Tocantins: Um em cada quatro alunos da rede pública estuda em tempo integral",
+        "url": "https://conexaoto.com.br/2026/02/26/um-em-cada-quatro-alunos-da-rede-publica-estuda-em-tempo-integral"
+      },
+      {
+        "titulo": "Programa de governo Lula-Alckmin 2026 (íntegra via Poder360)",
+        "url": "https://static.poder360.com.br/uploads/2026/08/Programa-Governo-LULA-2026.pdf"
+      }
+    ],
+    "relacionada": "escola-tempo-integral"
+  },
+  {
+    "id": "2026-alfabetizacao-80",
+    "mandato": "2027-2030",
+    "titulo": "80% das crianças alfabetizadas na idade certa",
+    "area": "Educação",
+    "descricao": "Atingir a meta de 80% das crianças alfabetizadas na idade certa por meio do Compromisso Nacional Criança Alfabetizada: \"Seguiremos com as ações e políticas já pactuadas com os estados e municípios brasileiros para chegarmos à meta de 80% das nossas crianças alfabetizadas na idade certa\" (Programa de governo, eixo 4).",
+    "origem": {
+      "titulo": "Programa de governo Lula-Alckmin registrado no TSE, 2026 (íntegra via Poder360)",
+      "url": "https://static.poder360.com.br/uploads/2026/08/Programa-Governo-LULA-2026.pdf"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "O Indicador Criança Alfabetizada, do Inep, ficou em 66% em 2025, acima da meta de 64% para o ano e dos 59% de 2024; o compromisso federal mira mais de 80% até o fim da década. O programa de governo não fixa prazo próprio para a meta.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Diário de Pernambuco: Pernambuco atinge meta do MEC e acompanha média brasileira em alfabetização",
+        "url": "https://www.diariodepernambuco.com.br/vida-urbana/2026/03/11710692-pernambuco-atinge-meta-do-mec-e-acompanha-media-brasileira-em-alfabetizacao.html"
+      },
+      {
+        "titulo": "Todos Pela Educação: nota técnica sobre o Indicador Criança Alfabetizada 2025",
+        "url": "https://todospelaeducacao.org.br/wordpress/wp-content/uploads/2026/03/nota-tecnica-indicador-crianca-alfabetizada-2025-todos-pela-educacao.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2026-farmacia-popular-exames",
+    "mandato": "2027-2030",
+    "titulo": "Farmácia Popular 100% gratuito e com exames laboratoriais",
+    "area": "Saúde",
+    "descricao": "Manter o Farmácia Popular \"100% gratuito\" e incluir no programa \"exames laboratoriais, de diagnóstico e de monitoramento de condições crônicas de saúde\", como hipertensão arterial e diabetes, além de ampliar locais de retirada nas periferias das grandes cidades (Programa de governo, eixo 5).",
+    "origem": {
+      "titulo": "Programa de governo Lula-Alckmin registrado no TSE, 2026 (íntegra via Poder360)",
+      "url": "https://static.poder360.com.br/uploads/2026/08/Programa-Governo-LULA-2026.pdf"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "O programa oferece 41 itens gratuitos. Uma regulamentação publicada em agosto de 2026 criou grupo de trabalho no Ministério da Saúde para avaliar a oferta de exames de sangue e urina, testes rápidos e teleatendimento, ainda sem data para começar.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Diário de Pernambuco: Farmácia Popular estuda oferecer exames e testes rápidos",
+        "url": "https://www.diariodepernambuco.com.br/brasil/2026/08/11721109-farmacia-popular-estuda-oferecer-exames-e-testes-rapidos.html"
+      }
+    ],
+    "relacionada": "farmacia-popular"
+  },
+  {
+    "id": "2026-casas-da-mulher-brasileira",
+    "mandato": "2027-2030",
+    "titulo": "Concluir 30 Casas da Mulher Brasileira e 15 centros de referência",
+    "area": "Direitos",
+    "descricao": "Ampliar a rede de proteção às mulheres no âmbito do Pacto de Enfrentamento ao Feminicídio: \"concluiremos as 30 Casas da Mulher Brasileira e os 15 Centros de Referência da Mulher Brasileira. Ampliaremos as Salas Lilás e vamos adquirir e distribuir aos Estados kits para aprimorar o monitoramento de agressores\" (Programa de governo, eixo 2).",
+    "origem": {
+      "titulo": "Programa de governo Lula-Alckmin registrado no TSE, 2026 (íntegra via Poder360)",
+      "url": "https://static.poder360.com.br/uploads/2026/08/Programa-Governo-LULA-2026.pdf"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "Em fevereiro de 2026, havia 11 Casas da Mulher Brasileira em funcionamento no país, e o governo previa outras seis inaugurações até o fim do ano. Em 2023, o governo havia anunciado acordo para construir 40 unidades até 2026.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Jornal de Brasília: Governo inaugura duas novas Casas da Mulher Brasileira em março",
+        "url": "https://jornaldebrasilia.com.br/noticias/brasil/governo-inaugura-duas-novas-casas-da-mulher-brasileira-em-marco/"
+      },
+      {
+        "titulo": "O Hoje: Acordo viabiliza construção de 40 Casas da Mulher Brasileira até 2026",
+        "url": "https://ohoje.com/2023/05/30/acordo-viabiliza-construcao-de-40-casas-da-mulher-brasileira-ate-2026/"
+      }
+    ]
+  },
+  {
+    "id": "2026-regulamentar-trabalho-aplicativos",
+    "mandato": "2027-2030",
+    "titulo": "Regulamentar o trabalho por aplicativos, com cobertura previdenciária",
+    "area": "Trabalho",
+    "descricao": "Criar um sistema de proteção para trabalhadores de plataformas digitais que defina relação de trabalho, remuneração, direitos e transparência algorítmica, e \"inserir na regulação do trabalho mediado por plataforma o financiamento da previdência social e a cobertura adequada para aposentadoria, incapacidade temporária, acidentes, maternidade\" (Programa de governo, eixo 12).",
+    "origem": {
+      "titulo": "Programa de governo Lula-Alckmin registrado no TSE, 2026 (íntegra via Poder360)",
+      "url": "https://static.poder360.com.br/uploads/2026/08/Programa-Governo-LULA-2026.pdf"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "O PLP 12/2024, enviado pelo governo, não avançou; em agosto de 2025, a Câmara instalou comissão especial que adotou o PLP 152/2025 como texto de referência. O ministro do Trabalho previa votação no 1º semestre de 2026, mas em abril o texto ainda aguardava deliberação do plenário da Câmara.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Mobile Time: Regulação do trabalho por app pode ser aprovada no primeiro semestre, diz Luiz Marinho",
+        "url": "https://www.mobiletime.com.br/noticias/07/01/2026/lei-trabalho-app-1s26/"
+      },
+      {
+        "titulo": "Contec: nota técnica sobre o PLP do trabalho por aplicativo (abr/2026)",
+        "url": "https://contec.org.br/wp-content/uploads/2026/04/24042026_NOTA-TECNICA-PLP-TRABALHO-POR-APLICATIVO.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2026-igualdade-salarial-planos-obrigatorios",
+    "mandato": "2027-2030",
+    "titulo": "Tornar obrigatórios os planos de ação da Lei de Igualdade Salarial",
+    "area": "Trabalho",
+    "descricao": "Reforçar a Lei de Igualdade Salarial: \"A execução dos Planos de Ação nas empresas com desigualdades identificadas será tornada obrigatória, com metas progressivas de redução das disparidades salariais e ampliação da presença de mulheres, especialmente negras e pessoas com deficiência\" (Programa de governo, eixo 12).",
+    "origem": {
+      "titulo": "Programa de governo Lula-Alckmin registrado no TSE, 2026 (íntegra via Poder360)",
+      "url": "https://static.poder360.com.br/uploads/2026/08/Programa-Governo-LULA-2026.pdf"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "A Lei 14.611/2023 obriga empresas com 100 ou mais empregados a publicar relatórios semestrais de transparência salarial. O 4º relatório, referente ao 2º semestre de 2025, apontou que as mulheres recebiam em média 21,2% menos que os homens.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Legisweb: Empresas devem enviar dados do Relatório de Transparência Salarial até 28 de fevereiro",
+        "url": "https://www.legisweb.com.br/noticia/?id=32588"
+      }
+    ],
+    "relacionada": "igualdade-salarial"
+  },
+  {
+    "id": "2026-regulacao-plataformas-digitais",
+    "mandato": "2027-2030",
+    "titulo": "Regular as redes sociais e as big techs",
+    "area": "Direitos",
+    "descricao": "Avançar na \"regulação democrática das redes sociais e das plataformas digitais, de modo a impedir que elas difundam desinformação, acolham campanhas de ódio\" (Programa de governo, eixo 1). No discurso após a vitória (25/10/2026), Lula disse sobre as plataformas: \"nós vamos ter que regular\".",
+    "origem": {
+      "titulo": "Gazeta do Povo: Lula reforça intenção de regular redes sociais e critica big techs após vitória",
+      "url": "https://www.gazetadopovo.com.br/eleicoes/2026/lula-reforca-intencao-de-regular-redes-sociais-e-critica-big-techs-apos-vitoria/"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "Em maio de 2026, Lula editou dois decretos que deram à ANPD a fiscalização das big techs e previram a remoção de alguns conteúdos após notificação; a oposição apresentou ao menos 24 projetos de decreto legislativo para derrubá-los. Em 2025, o STF havia ampliado a responsabilidade das plataformas ao declarar parcialmente inconstitucional o artigo 19 do Marco Civil da Internet.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "CNN Brasil: Oposição tenta derrubar decretos de Lula para regular big techs",
+        "url": "https://www.cnnbrasil.com.br/politica/oposicao-tenta-derrubar-decretos-de-lula-para-regular-big-techs/"
+      },
+      {
+        "titulo": "Olhar Digital: STF e big techs: responsabilização de redes entra em semana decisiva",
+        "url": "https://olhardigital.com.br/2026/06/08/pro/stf-marca-julgamento-de-recursos-de-big-techs-contra-responsabilizacao-de-redes/"
+      },
+      {
+        "titulo": "Programa de governo Lula-Alckmin 2026 (íntegra via Poder360)",
+        "url": "https://static.poder360.com.br/uploads/2026/08/Programa-Governo-LULA-2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2026-transnordestina-2027",
+    "mandato": "2027-2030",
+    "titulo": "Concluir a Transnordestina entre o Piauí e o Porto do Pecém em 2027",
+    "area": "Infraestrutura",
+    "descricao": "Concluir a primeira fase da Ferrovia Transnordestina, de Paes Landim (PI) ao Porto do Pecém (CE). Em entrevista ao Diário do Nordeste (2/7/2026), Lula afirmou que os 998 km do trecho devem ficar prontos em julho de 2027 e o trecho até Eliseu Martins (PI) cerca de um ano depois; no debate da Globo (23/10/2026), disse que pretende concluir obras em andamento como a ferrovia.",
+    "origem": {
+      "titulo": "Diário do Nordeste: Lula defende combate ao 'andar de cima do crime' e reafirma Transnordestina em 2027",
+      "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/lula-defende-combate-ao-andar-de-cima-do-crime-e-reafirma-transnordestina-em-2027-veja-entrevista-1.3774406"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "Em julho de 2026, a fase 1 tinha 82% de execução física, segundo o governo; a fase 2, até Eliseu Martins, estava em etapa inicial. Em abril de 2024, Lula já havia prometido a conclusão da ferrovia até 2027.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Diário de Pernambuco: Ferrovia Transnordestina, entre CE e PI, atinge 82% de obra concluída",
+        "url": "https://www.diariodepernambuco.com.br/economia/2026/07/11718007-ferrovia-transnordestina-entre-ce-e-pi-atinge-82-de-obra-concluida.html"
+      },
+      {
+        "titulo": "Correio Braziliense: Transnordestina será concluída até 2027, promete Lula no Ceará (abr/2024)",
+        "url": "https://www.correiobraziliense.com.br/politica/2024/04/6832260-transnordestina-sera-concluida-ate-2027-promete-lula-no-ceara.html"
+      },
+      {
+        "titulo": "Exame: Debate da Globo: com menos ataques, Lula e Flávio Bolsonaro discutem propostas",
+        "url": "https://exame.com/brasil/debate-da-globo-com-menos-ataques-lula-e-flavio-discutem-propostas-e-disputam-legado/"
+      }
+    ]
+  },
+  {
+    "id": "2026-manter-arcabouco-fiscal",
+    "mandato": "2027-2030",
+    "titulo": "Manter o arcabouço fiscal",
+    "area": "Economia",
+    "descricao": "Manter as regras fiscais aprovadas em 2023: \"manteremos o novo arcabouço fiscal, que controlou o crescimento das despesas sem prejudicar as políticas sociais e permitiu uma redução significativa do déficit primário\" (Programa de governo, eixo 8). O programa não fixa metas numéricas de resultado primário ou de dívida.",
+    "origem": {
+      "titulo": "Programa de governo Lula-Alckmin registrado no TSE, 2026 (íntegra via Poder360)",
+      "url": "https://static.poder360.com.br/uploads/2026/08/Programa-Governo-LULA-2026.pdf"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "O projeto de Orçamento de 2027 prevê meta de superávit primário de 0,5% do PIB (R$ 73,2 bilhões). Segundo o Ministério do Planejamento, será preciso remanejar cerca de R$ 20 bilhões no Orçamento de 2027 para acomodar medidas anunciadas durante a campanha.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "CNN Brasil: Lula reeleito terá de remanejar R$ 20 bi do Orçamento para pagar 'bondades'",
+        "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-reeleito-tera-de-remanejar-r-20-bi-do-orcamento-para-pagar-bondades/"
+      },
+      {
+        "titulo": "Exame: Plano de governo de Lula: o que o presidente propõe para um 4º mandato",
+        "url": "https://exame.com/brasil/plano-de-governo-de-lula-o-que-o-petista-propoe-para-um-4o-mandato/"
+      }
+    ],
+    "relacionada": "teto-de-gastos"
+  },
+  {
+    "id": "2026-internet-todas-escolas",
+    "mandato": "2027-2030",
+    "titulo": "Universalizar internet de qualidade nas escolas públicas",
+    "area": "Educação",
+    "descricao": "Levar conectividade adequada a todas as escolas públicas com recursos do Novo PAC: \"já tendo alcançado 75% delas com conectividade nos parâmetros adequados. Vamos universalizar este serviço no próximo mandato\" (Programa de governo, eixo 4).",
+    "origem": {
+      "titulo": "Programa de governo Lula-Alckmin registrado no TSE, 2026 (íntegra via Poder360)",
+      "url": "https://static.poder360.com.br/uploads/2026/08/Programa-Governo-LULA-2026.pdf"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "Segundo o painel de monitoramento do MEC, com dados até julho de 2026, 108.658 das 138.086 escolas públicas monitoradas (78,7%) estavam conectadas dentro dos parâmetros considerados adequados.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Agência Gov: Painel do MEC mostra dados de conectividade de 138 mil escolas públicas",
+        "url": "https://agenciagov.ebc.com.br/noticias/202609/painel-do-mec-mostra-dados-de-conectividade-de-138-mil-escolas-publicas"
+      }
+    ]
+  },
+  {
+    "id": "2026-petrobras-distribuicao-combustiveis",
+    "mandato": "2027-2030",
+    "titulo": "Petrobras de volta à distribuição de combustíveis",
+    "area": "Economia",
+    "descricao": "\"A Petrobras deverá retornar ao segmento de distribuição de combustíveis, expandindo sua capacidade de refino e ampliando a atuação da Transpetro para logística de GNL\" (Programa de governo, eixo 10).",
+    "origem": {
+      "titulo": "Programa de governo Lula-Alckmin registrado no TSE, 2026 (íntegra via Poder360)",
+      "url": "https://static.poder360.com.br/uploads/2026/08/Programa-Governo-LULA-2026.pdf"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "A venda da BR Distribuidora (hoje Vibra), concluída em 2021, incluiu cláusula que impede a Petrobras de voltar à distribuição de combustíveis líquidos até 2029; a restrição não vale para o GLP. Um projeto da bancada do PT na Câmara (PL 1.853/2026) permitiria à União atuar no setor por meio de uma nova estatal.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "Agência iNFRA: PT propõe projeto para a União voltar à distribuição de combustíveis",
+        "url": "https://agenciainfra.com/blog/?p=39736"
+      }
+    ]
+  },
+  {
+    "id": "2026-mandato-ministros-stf",
+    "mandato": "2027-2030",
+    "titulo": "Propor mandato fixo para ministros do STF e conselho para indicações",
+    "area": "Transparência",
+    "descricao": "Lula defendeu mandato fixo para ministros do STF, citando 10 ou 12 anos, e disse que pretende propor um conselho com participação da sociedade civil para definir critérios de indicação. Em entrevista a podcasts (30/9/2026), afirmou: \"Tem que ter um mandato, ninguém pode ficar 40 anos, 50 anos, governando na mesma função\"; à BandNews (27/9), disse: \"Não pode ser só o presidente que indica. Temos que criar um critério\".",
+    "origem": {
+      "titulo": "CartaCapital: Lula propõe mandatos no Judiciário e conselho para escolha de ministros do STF",
+      "url": "https://www.cartacapital.com.br/politica/lula-propoe-mandatos-no-judiciario-e-conselho-para-escolha-de-ministros-do-stf/"
+    },
+    "status": "aguardando-posse",
+    "evidencia": "Hoje os ministros do STF podem ficar no cargo até a aposentadoria compulsória, aos 75 anos, e a mudança exigiria emenda constitucional. Em 11/9/2026, o líder do governo no Congresso, Randolfe Rodrigues (PT-AP), apresentou PEC com código de ética, quarentena e novas regras de indicação, sem mandato fixo, e colhia assinaturas para iniciar a tramitação.",
+    "atualizado_em": "2026-10-26",
+    "fontes": [
+      {
+        "titulo": "O Tempo: Com crise no STF, Lula sugere conselho para indicação de nomes e defende mandato para ministros",
+        "url": "https://www.otempo.com.br/eleicoes/2026/presidentes/2026/9/27/com-crise-no-stf-lula-sugere-conselho-para-indicacao-de-nomes-e-defende-mandato-para-ministros"
+      },
+      {
+        "titulo": "Diário do Grande ABC: Líder do governo Lula apresenta PEC com código de ética e quarentena para ministros do STF",
+        "url": "https://www.dgabc.com.br/Noticia/4346376/lider-do-governo-lula-apresenta-pec-com-codigo-de-etica-e-quarentena-para-ministros-do-stf"
+      }
+    ]
+  }
+]

@@ -1,17 +1,20 @@
 {
-  "name": "radar-tmp",
+  "name": "radar-do-governo",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "dados": "node scripts/atualizar-indicadores.mjs",
+    "votacoes": "node scripts/atualizar-votacoes.mjs"
   },
   "dependencies": {
     "next": "16.4.3",
     "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react-dom": "19.3.0",
+    "recharts": "^3.10.1"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "^4",

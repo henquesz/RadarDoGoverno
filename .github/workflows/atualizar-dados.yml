@@ -1,0 +1,44 @@
+# Atualiza os indicadores do Banco Central/IBGE e as votações da Câmara e do Senado
+# todo dia e faz commit se algo mudou. Se o site estiver na Vercel ligado a este
+# repositório, o commit dispara um novo deploy.
+name: Atualizar dados
+
+on:
+  schedule:
+    - cron: "0 11 * * *" # 08h de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Cada script mantém a versão anterior do que falhar; um não impede o outro.
+      - id: indicadores
+        run: node scripts/atualizar-indicadores.mjs
+        continue-on-error: true
+      - id: votacoes
+        run: node scripts/atualizar-votacoes.mjs
+        continue-on-error: true
+      - name: Commit se houver dados novos
+        run: |
+          # Ignora mudanças só no horário de download
+          if git diff --quiet -I '"atualizado_em"' -I '"baixado_em"' -- data/indicadores.json data/votacoes.json; then
+            echo "Sem dados novos."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/indicadores.json data/votacoes.json
+          git commit -m "dados: atualiza indicadores e votações"
+          git push
+      # Depois de gravar o que deu certo, deixa a falha visível na aba Actions.
+      - name: Falhar se um dos downloads falhou por completo
+        if: steps.indicadores.outcome == 'failure' || steps.votacoes.outcome == 'failure'
+        run: exit 1
