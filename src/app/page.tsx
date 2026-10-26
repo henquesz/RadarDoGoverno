@@ -7,7 +7,7 @@ import { Promessas } from "@/components/Promessas";
 import { GradeNumeros, Secao } from "@/components/Secao";
 import { GlifoStatus } from "@/components/Selo";
 import { DiasAte } from "@/components/Tempo";
-import { BASE_3_MANDATO, CONFIG, pontoAte, promessasDo, serie, ultimo } from "@/lib/dados";
+import { CONFIG, pontoBase, promessasDo, serie, ultimo } from "@/lib/dados";
 import { dataCurta, dataLonga } from "@/lib/formato";
 import { MANDATOS, PRESIDENTE, caminhoMandato } from "@/lib/mandatos";
 import { STATUS } from "@/lib/status";
@@ -124,8 +124,7 @@ export default function Home() {
                 key={id}
                 cfg={CONFIG[id]}
                 atual={ultimo(serie(id))}
-                base={pontoAte(serie(id), BASE_3_MANDATO)}
-                rotuloBase="em dez/2022"
+                base={pontoBase(serie(id))}
               />
             ))}
           </GradeNumeros>

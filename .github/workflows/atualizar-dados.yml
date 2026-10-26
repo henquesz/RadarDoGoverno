@@ -1,5 +1,5 @@
-# Atualiza os indicadores do Banco Central/IBGE e as votações da Câmara e do Senado
-# todo dia e faz commit se algo mudou. Se o site estiver na Vercel ligado a este
+# Atualiza os indicadores do Banco Central/IBGE, as votações da Câmara e do Senado e os
+# dados do Portal da Transparência e do Tesouro (página "Dinheiro público") todo dia e faz commit se algo mudou. Se o site estiver na Vercel ligado a este
 # repositório, o commit dispara um novo deploy.
 name: Atualizar dados
 
@@ -26,19 +26,32 @@ jobs:
       - id: votacoes
         run: node scripts/atualizar-votacoes.mjs
         continue-on-error: true
+      - id: transparencia
+        run: node scripts/atualizar-transparencia.mjs
+        continue-on-error: true
+      # Confere o que foi baixado (inclusive Banco Central x IBGE) antes de publicar.
+      - id: verificacao
+        run: npm run verificar -- --online
+        continue-on-error: true
+      - name: Descartar dados reprovados na verificação
+        if: steps.verificacao.outcome == 'failure'
+        run: git checkout -- data && git clean -fdq data
       - name: Commit se houver dados novos
+        if: steps.verificacao.outcome == 'success'
         run: |
           # Ignora mudanças só no horário de download
-          if git diff --quiet -I '"atualizado_em"' -I '"baixado_em"' -- data/indicadores.json data/votacoes.json; then
+          # (o cache de repasses mensais é novo na primeira execução, por isso o git status)
+          if git diff --quiet -I '"atualizado_em"' -I '"baixado_em"' -I '"conferido_em"' -- data/indicadores.json data/votacoes.json data/transparencia.json data/conferencia.json \
+            && [ -z "$(git status --porcelain -- data/cache)" ]; then
             echo "Sem dados novos."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/indicadores.json data/votacoes.json
-          git commit -m "dados: atualiza indicadores e votações"
+          git add data/indicadores.json data/votacoes.json data/transparencia.json data/conferencia.json data/cache
+          git commit -m "dados: atualiza indicadores, votações e dinheiro público"
           git push
       # Depois de gravar o que deu certo, deixa a falha visível na aba Actions.
-      - name: Falhar se um dos downloads falhou por completo
-        if: steps.indicadores.outcome == 'failure' || steps.votacoes.outcome == 'failure'
+      - name: Falhar se um dos downloads falhou por completo ou a verificação reprovou
+        if: steps.indicadores.outcome == 'failure' || steps.votacoes.outcome == 'failure' || steps.transparencia.outcome == 'failure' || steps.verificacao.outcome == 'failure'
         run: exit 1

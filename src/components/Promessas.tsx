@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { BarraStatus, type ContagemStatus } from "./BarraStatus";
 import { ListaFontes } from "./ListaFontes";
-import { GlifoStatus, Selo } from "./Selo";
+import { GlifoStatus, Selo, TagVerificada } from "./Selo";
 import { dataCurta } from "@/lib/formato";
 import { ORDEM_STATUS, STATUS, contarStatus } from "@/lib/status";
 import type { Promessa, StatusPromessa } from "@/lib/tipos";
@@ -179,6 +179,11 @@ function LinhaPromessa({
       className="grid scroll-mt-24 gap-x-12 gap-y-5 border-b border-linha py-8 target:bg-[var(--wash)] md:grid-cols-2"
     >
       <div>
+        {p.verificada && (
+          <div className="mb-3">
+            <TagVerificada />
+          </div>
+        )}
         <p className="text-[13px] text-muted md:hidden">Prometido · {p.area}</p>
         <p className="hidden text-[13px] text-muted md:block">{p.area}</p>
         <h3 className="mt-1.5 text-[19px] leading-snug font-semibold tracking-[-0.015em] text-ink">{p.titulo}</h3>

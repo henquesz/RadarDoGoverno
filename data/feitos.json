@@ -153,7 +153,7 @@
     "id": "dolar-recorde-2024",
     "data": "2024-12-18",
     "titulo": "Dólar bate recorde nominal após pacote fiscal",
-    "resumo": "O dólar fechou perto de R$ 6, recorde nominal, em 28 de novembro de 2024, após o anúncio de um pacote de contenção de gastos (economia estimada em R$ 70 bilhões em dois anos) junto com a proposta de isenção do IR até R$ 5 mil. Em 18 de dezembro, a moeda chegou a R$ 6,30, e o Banco Central vendeu US$ 8 bilhões em leilões num só dia.",
+    "resumo": "O dólar fechou perto de R$ 6, recorde nominal, em 28 de novembro de 2024, após o anúncio de um pacote de contenção de gastos (economia estimada em R$ 70 bilhões em dois anos) junto com a proposta de isenção do IR até R$ 5 mil. Em 18 de dezembro, fechou no recorde de R$ 6,27; no dia seguinte, chegou a R$ 6,30, e o Banco Central vendeu US$ 8 bilhões em dois leilões.",
     "area": "Economia",
     "tipo": "Acontecimento",
     "avaliacao": "negativo",
@@ -171,6 +171,14 @@
       {
         "titulo": "Poder360: Com dólar acima de R$ 6,20, Haddad diz que câmbio vai “se acomodar”",
         "url": "https://www.poder360.com.br/poder-economia/com-dolar-em-r-619-haddad-afirma-que-cambio-vai-se-acomodar/"
+      },
+      {
+        "titulo": "CNN Brasil: Dólar renova máxima histórica e fecha a R$ 5,99 após pacote fiscal e isenção do IR",
+        "url": "https://www.cnnbrasil.com.br/economia/mercado/mercado-hoje-ibovespa-dolar-28-novembro-2024/"
+      },
+      {
+        "titulo": "SBT News: Com leilões do BC, dólar recua mais de 2% e fecha em R$ 6,12",
+        "url": "https://sbtnews.sbt.com.br/noticia/economia/com-leiloes-do-bc-dolar-recua-mais-de-2-e-fecha-em-r-6-12"
       }
     ]
   },
@@ -321,6 +329,14 @@
       {
         "titulo": "Agência Brasil: Nova descoberta aumenta expectativa da Petrobras na Foz do Amazonas",
         "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/nova-descoberta-aumenta-expectativa-da-petrobras-na-foz-do-amazonas"
+      },
+      {
+        "titulo": "SBT News (Reuters): Petrobras recebe licença do Ibama para perfurar na Bacia da Foz do Amazonas",
+        "url": "https://sbtnews.sbt.com.br/noticia/brasil/petrobras-recebe-licenca-do-ibama-para-perfurar-na-bacia-da-foz-do-amazonas"
+      },
+      {
+        "titulo": "MPF: MPF volta a recorrer a tribunal para suspender perfuração de petróleo na Foz do Amazonas",
+        "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-pa/noticias/mpf-volta-a-recorrer-a-tribunal-para-suspender-perfuracao-de-petroleo-na-foz-do-amazonas"
       }
     ]
   },

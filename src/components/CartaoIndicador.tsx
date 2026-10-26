@@ -1,5 +1,5 @@
-import { type ConfigIndicador, tom, variacao } from "@/lib/dados";
-import { mesAno, partesValor, sinal, valorFormatado } from "@/lib/formato";
+import { type ConfigIndicador, tom, variacao, variacaoReal } from "@/lib/dados";
+import { mesAno, numero, partesValor, sinal, valorFormatado } from "@/lib/formato";
 import type { Ponto } from "@/lib/tipos";
 
 type Props = {
@@ -7,6 +7,7 @@ type Props = {
   atual?: Ponto;
   /** Valor de referência (ex.: dez/2022, antes da posse). Sem ele, mostra só o valor atual. */
   base?: Ponto;
+  /** Padrão: o mês do próprio ponto-base, para o rótulo nunca divergir do dado. */
   rotuloBase?: string;
   /** Linha extra de contexto, ex.: ganho real do salário mínimo. */
   nota?: string;
@@ -18,7 +19,7 @@ const COR_TOM = { bom: "text-delta-good", ruim: "text-delta-bad", neutro: "text-
 const DESCR_TOM = { bom: "melhora", ruim: "piora", neutro: "" };
 
 /** Célula de número. Sem borda própria: fica dentro de uma GradeNumeros. */
-export function CartaoIndicador({ cfg, atual, base, rotuloBase = "ao assumir", nota, periodo }: Props) {
+export function CartaoIndicador({ cfg, atual, base, rotuloBase, nota, periodo }: Props) {
   if (!atual) {
     return (
       <div className="bg-surface p-5">
@@ -30,6 +31,13 @@ export function CartaoIndicador({ cfg, atual, base, rotuloBase = "ao assumir", n
 
   const delta = base ? variacao(cfg, base.valor, atual.valor) : undefined;
   const { principal, unidade } = partesValor(atual.valor, cfg.formato);
+  // Reajuste em reais sem descontar a inflação engana; para esses valores, o ganho real vem junto.
+  const real = cfg.deflacionar && base ? variacaoReal(base, atual) : undefined;
+  const notas = [
+    real &&
+      `Ganho real de ${sinal(real.real, 1)}% descontada a inflação (IPCA de ${mesAno(real.de)} a ${mesAno(real.ate)}: ${numero(real.inflacao, 1)}%).`,
+    nota,
+  ].filter((n): n is string => Boolean(n));
 
   return (
     <div className="flex flex-col bg-surface p-5">
@@ -39,8 +47,14 @@ export function CartaoIndicador({ cfg, atual, base, rotuloBase = "ao assumir", n
         {unidade && <span className="text-sm text-ink-2">{unidade}</span>}
       </p>
       <p className="mt-2 text-xs text-muted">{periodo ?? mesAno(atual.data)}</p>
-      {base && delta !== undefined && <Variacao cfg={cfg} delta={delta} base={base} rotuloBase={rotuloBase} />}
-      {nota && <p className="mt-2 text-xs leading-relaxed text-ink-2">{nota}</p>}
+      {base && delta !== undefined && (
+        <Variacao cfg={cfg} delta={delta} base={base} rotuloBase={rotuloBase ?? `em ${mesAno(base.data)}`} />
+      )}
+      {notas.map((n) => (
+        <p key={n} className="mt-2 text-xs leading-relaxed text-ink-2">
+          {n}
+        </p>
+      ))}
     </div>
   );
 }

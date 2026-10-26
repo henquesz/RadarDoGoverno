@@ -1,15 +1,31 @@
 import indicadoresJson from "@data/indicadores.json";
 import promessasJson from "@data/promessas.json";
 import feitosJson from "@data/feitos.json";
+import conferenciaJson from "@data/conferencia.json";
 import type { FormatoValor } from "./formato";
+import { BASE_3_MANDATO, LISTA_MANDATOS } from "./mandatos";
 import type { Feito, Indicadores, Mandato, MandatoId, Ponto, Promessa, Serie } from "./tipos";
+import fontesJson from "@data/fontes.json";
+import { type Conferencias, type RegistroFonte, itensVerificados, pontoNoMes } from "./verificacao";
+
+export { BASE_3_MANDATO };
 
 export const indicadores = indicadoresJson as Indicadores;
 export const promessas = promessasJson as Promessa[];
 export const feitos = feitosJson as Feito[];
+/** Séries conferidas com o IBGE pelo robô diário (scripts/verificar.mjs --online). */
+export const conferencias = conferenciaJson as Conferencias;
+/** Domínios citados como fonte, cada um com seu tipo (oficial, governo, imprensa…). */
+export const registroFontes = fontesJson as RegistroFonte[];
 
-/** Último mês antes da posse de 01/01/2023: a "linha de base" do 3º mandato. */
-export const BASE_3_MANDATO = "2022-12-01";
+// As mesmas checagens do prebuild, na data do último download: o prerender não pode ler o relógio.
+const verificados = itensVerificados(
+  promessas,
+  feitos,
+  LISTA_MANDATOS,
+  registroFontes,
+  indicadores.atualizado_em.slice(0, 10),
+);
 
 export type ConfigIndicador = {
   id: string;
@@ -20,6 +36,8 @@ export type ConfigIndicador = {
   variacao: "pp" | "pct";
   /** Só colorimos a variação quando há consenso sobre o que é melhora. */
   direcao: "menor-melhor" | "maior-melhor" | "neutro";
+  /** Valor em reais: a comparação entre anos sempre traz também a variação descontada a inflação. */
+  deflacionar?: boolean;
 };
 
 export const CONFIG: Record<string, ConfigIndicador> = {
@@ -89,6 +107,7 @@ export const CONFIG: Record<string, ConfigIndicador> = {
     formato: { prefixo: "R$ ", casas: 0 },
     variacao: "pct",
     direcao: "neutro",
+    deflacionar: true,
   },
   ibc_br: {
     id: "ibc_br",
@@ -116,15 +135,12 @@ export function ultimo(s: Serie | undefined): Ponto | undefined {
   return s?.dados.at(-1);
 }
 
-/** Último ponto com data até `iso` (inclusive). */
-export function pontoAte(s: Serie | undefined, iso: string): Ponto | undefined {
-  if (!s) return undefined;
-  let achado: Ponto | undefined;
-  for (const p of s.dados) {
-    if (p.data <= iso) achado = p;
-    else break;
-  }
-  return achado;
+/**
+ * Ponto de dez/2022, base das comparações do 3º mandato. Se o mês faltar, não há comparação:
+ * cair para o mês mais próximo mostraria um número com o rótulo errado.
+ */
+export function pontoBase(s: Serie | undefined): Ponto | undefined {
+  return pontoNoMes(s, BASE_3_MANDATO);
 }
 
 /** IPCA acumulado entre dois meses: exclui `de`, inclui `ate`. Em %. */
@@ -136,6 +152,19 @@ export function inflacaoAcumulada(de: string, ate: string): number | undefined {
   return (meses.reduce((acc, p) => acc * (1 + p.valor / 100), 1) - 1) * 100;
 }
 
+/** Variação de um valor em reais descontado o IPCA dos meses seguintes à base, até o último publicado. */
+export function variacaoReal(base: Ponto, atual: Ponto) {
+  const meses = serie("ipca_mensal")?.dados.filter((p) => p.data > base.data && p.data <= atual.data) ?? [];
+  if (meses.length === 0) return undefined;
+  const inflacao = inflacaoAcumulada(base.data, meses.at(-1)!.data)!;
+  return {
+    real: (atual.valor / base.valor / (1 + inflacao / 100) - 1) * 100,
+    inflacao,
+    de: meses[0].data,
+    ate: meses.at(-1)!.data,
+  };
+}
+
 /** Média geométrica de taxas anuais de crescimento, em %. */
 export function crescimentoMedio(anos: Ponto[]): number | undefined {
   if (anos.length === 0) return undefined;
@@ -143,14 +172,17 @@ export function crescimentoMedio(anos: Ponto[]): number | undefined {
   return (Math.pow(fator, 1 / anos.length) - 1) * 100;
 }
 
-export function promessasDo(mandato: MandatoId) {
-  return promessas.filter((p) => p.mandato === mandato);
+export function promessasDo(mandato: MandatoId): Promessa[] {
+  return promessas
+    .filter((p) => p.mandato === mandato)
+    .map((p) => ({ ...p, verificada: verificados.promessas.has(p.id) }));
 }
 
-export function feitosDo(m: Mandato) {
+export function feitosDo(m: Mandato): Feito[] {
   return feitos
     .filter((f) => f.data >= m.inicio && f.data < m.fim)
-    .sort((a, b) => b.data.localeCompare(a.data));
+    .sort((a, b) => b.data.localeCompare(a.data))
+    .map((f) => ({ ...f, verificada: verificados.feitos.has(f.id) }));
 }
 
 export function promessaPorId(id: string) {

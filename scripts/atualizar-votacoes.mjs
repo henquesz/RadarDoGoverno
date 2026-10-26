@@ -107,9 +107,9 @@ const PROPOSICOES = [
   },
 ];
 
-// Quem preside a sessão não vota (art. 17 do Regimento Interno). Nas votações recentes a Câmara registra
-// isso como voto "Artigo 17"; nas mais antigas não registra ninguém, e supomos que presidia o presidente
-// da Casa, que de outro modo apareceria como ausente.
+// Quem preside a sessão não vota (art. 17 do Regimento Interno). A Câmara costuma registrar isso como voto
+// "Artigo 17"; quando não registra ninguém e o presidente da Casa não votou, supomos que era ele quem
+// presidia, para que não apareça como ausente.
 const PRESIDENTES_CAMARA = [
   { id: 160541, de: "2021-02-01", ate: "2025-02-01" }, // Arthur Lira
   { id: 160674, de: "2025-02-01", ate: "2027-02-01" }, // Hugo Motta
