@@ -4,11 +4,14 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "npm run verificar",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
     "dados": "node scripts/atualizar-indicadores.mjs",
-    "votacoes": "node scripts/atualizar-votacoes.mjs"
+    "votacoes": "node scripts/atualizar-votacoes.mjs",
+    "transparencia": "node scripts/atualizar-transparencia.mjs",
+    "verificar": "node --experimental-strip-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/verificar.mjs"
   },
   "dependencies": {
     "next": "16.4.3",

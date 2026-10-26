@@ -9,6 +9,7 @@ const ABAS = [
   { href: caminhoMandato("2023-2026"), rotulo: "Mandato 2023–2026" },
   { href: caminhoMandato("2027-2030"), rotulo: "2027–2030" },
   { href: "/votacoes", rotulo: "Votações" },
+  { href: "/dinheiro-publico", rotulo: "Dinheiro público" },
   { href: "/metodologia", rotulo: "Metodologia" },
 ];
 
@@ -16,8 +17,8 @@ export function Abas() {
   const atual = usePathname();
 
   return (
-    <nav aria-label="Seções" className="overflow-x-auto px-5 md:px-0">
-      <ul className="flex min-w-max gap-7 md:gap-8">
+    <nav aria-label="Seções" className="overflow-x-auto px-5 xl:px-0">
+      <ul className="flex min-w-max gap-7 xl:gap-8">
         {ABAS.map((aba) => {
           const ativa = aba.href === "/" ? atual === "/" : atual.startsWith(aba.href);
           return (
@@ -25,12 +26,13 @@ export function Abas() {
               <Link
                 href={aba.href}
                 aria-current={ativa ? "page" : undefined}
-                className={`relative block py-3 text-[15px] no-underline transition-colors md:py-1 ${
+                className={`relative block py-3 text-[15px] no-underline transition-colors xl:py-2.5 ${
                   ativa ? "font-medium text-ink" : "text-ink-2 hover:text-ink"
                 }`}
               >
                 {aba.rotulo}
-                {ativa && <span aria-hidden className="absolute inset-x-0 -bottom-px h-px bg-ink md:-bottom-1.5" />}
+                {/* Dentro da caixa do link: fora dela, o menu (que rola na horizontal) ganharia rolagem vertical. */}
+                {ativa && <span aria-hidden className="absolute inset-x-0 bottom-0 h-px bg-ink" />}
               </Link>
             </li>
           );

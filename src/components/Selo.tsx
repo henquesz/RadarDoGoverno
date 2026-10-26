@@ -1,17 +1,55 @@
+import { Dica } from "./Dica";
 import type { EstiloSelo, Glifo } from "@/lib/status";
 
+type Props = {
+  estilo: EstiloSelo;
+  tamanho?: "sm" | "md";
+  /** Explica o selo ao passar o mouse. Desligue onde a descrição já aparece escrita ao lado. */
+  dica?: boolean;
+};
+
 /** Selo de status: glifo (forma + cor) e rótulo, para nunca depender só da cor. */
-export function Selo({ estilo, tamanho = "md" }: { estilo: EstiloSelo; tamanho?: "sm" | "md" }) {
+export function Selo({ estilo, tamanho = "md", dica = true }: Props) {
   const pequeno = tamanho === "sm";
-  return (
+  const selo = (
     <span
       className={`inline-flex shrink-0 items-center gap-1.5 font-medium whitespace-nowrap text-ink ${
         pequeno ? "text-xs" : "text-[13px]"
       }`}
     >
       <GlifoStatus glifo={estilo.glifo} cor={estilo.cor} tamanho={pequeno ? 10 : 12} />
-      {estilo.rotulo}
+      <span
+        className={
+          dica ? "underline decoration-[var(--border-strong)] decoration-dotted underline-offset-[3px]" : undefined
+        }
+      >
+        {estilo.rotulo}
+      </span>
     </span>
+  );
+  return dica ? (
+    <Dica titulo={estilo.rotulo} texto={estilo.descricao}>
+      {selo}
+    </Dica>
+  ) : (
+    selo
+  );
+}
+
+/** Marca de promessa ou feito que passou em todas as checagens do motor de verificação. */
+export function TagVerificada() {
+  return (
+    <Dica
+      titulo="Verificada"
+      texto="Passou em todas as checagens automáticas: fontes cadastradas, ao menos uma independente do governo e, para os rótulos mais fortes, ato oficial ou dois veículos diferentes. Detalhes na metodologia."
+    >
+      <span className="inline-flex items-center gap-1 rounded-md bg-[var(--verificada-fundo)] px-2 py-[3px] text-xs leading-none font-semibold text-[var(--verificada)]">
+        <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden className="shrink-0">
+          <path d="M2.5 6.25L5 8.75L9.5 3.5" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+        Verificada
+      </span>
+    </Dica>
   );
 }
 

@@ -96,6 +96,14 @@
       {
         "titulo": "MDS: Relatório da ONU confirma que Brasil permanece fora do Mapa da Fome",
         "url": "https://www.gov.br/mds/pt-br/noticias/relatorio-da-onu-confirma-que-brasil-permanece-fora-do-mapa-da-fome-e-aponta-melhora-em-indicadores"
+      },
+      {
+        "titulo": "Senado Federal: O Brasil saiu (novamente) do Mapa da Fome da ONU (Texto para Discussão nº 351)",
+        "url": "https://www12.senado.leg.br/publicacoes/estudos-legislativos/tipos-de-estudos/textos-para-discussao/td351"
+      },
+      {
+        "titulo": "Correio Braziliense: Brasil tem menor índice de fome já registrado, aponta ONU",
+        "url": "https://www.correiobraziliense.com.br/brasil/2026/07/7465297-brasil-registra-melhora-em-indicadores-de-seguranca-alimentar-aponta-onu.html"
       }
     ]
   },
@@ -222,7 +230,7 @@
       "url": "https://www.moneytimes.com.br/lula-divulga-carta-para-o-brasil-do-amanha-leia-a-integra-do-texto-a-tres-dias-do-segundo-turno-das-eleicoes/"
     },
     "status": "cumprida",
-    "evidencia": "Em dez meses, até 20/5/2024, o Desenrola Brasil renegociou R$ 53,07 bilhões em dívidas de 15,06 milhões de pessoas, segundo o Ministério da Fazenda. Uma segunda fase atendeu mais 10 milhões de pessoas, e em 25/9/2026 o governo criou por medida provisória o Desenrola 3.0, com compra de dívidas pela União.",
+    "evidencia": "Em dez meses, até 20/5/2024, o Desenrola Brasil renegociou R$ 53,07 bilhões em dívidas de 15,06 milhões de pessoas, segundo o Ministério da Fazenda. Uma segunda fase atendeu mais 10 milhões de pessoas e famílias, segundo o governo, e em 25/9/2026 o governo criou por medida provisória o Desenrola 3.0, com compra de dívidas pela União.",
     "atualizado_em": "2026-10-26",
     "fontes": [
       {
@@ -232,6 +240,14 @@
       {
         "titulo": "Agência Brasil: Governo cria 3ª fase do Desenrola com compra de dívidas pela União",
         "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/governo-cria-terceira-fase-do-desenrola-com-compra-de-dividas-pela-uni"
+      },
+      {
+        "titulo": "CNN Brasil: Mais de 15 milhões de pessoas negociaram R$ 53 bi em dívidas pelo Desenrola, diz governo",
+        "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/mais-de-15-milhoes-de-pessoas-negociaram-r-53-bi-em-dividas-pelo-desenrola-diz-governo/"
+      },
+      {
+        "titulo": "Planalto: Medida Provisória nº 1.393/2026 (Desenrola Brasil 3.0)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1393.htm"
       }
     ]
   },
@@ -270,7 +286,7 @@
       "url": "https://www.moneytimes.com.br/lula-divulga-carta-para-o-brasil-do-amanha-leia-a-integra-do-texto-a-tres-dias-do-segundo-turno-das-eleicoes/"
     },
     "status": "cumprida",
-    "evidencia": "Desde 14/2/2025, os 41 itens do programa, incluindo fraldas geriátricas, são distribuídos de graça nas farmácias credenciadas, e o credenciamento foi aberto a 758 municípios sem cobertura. Segundo o governo, os beneficiários passaram de 20,7 milhões em 2022 para 24,7 milhões em 2024.",
+    "evidencia": "Desde fevereiro de 2025, os 41 itens do programa, incluindo fraldas geriátricas, são distribuídos de graça nas farmácias credenciadas, e o credenciamento foi aberto a 758 municípios sem cobertura. Segundo o governo, os beneficiários passaram de 20,7 milhões em 2022 para 24,7 milhões em 2024.",
     "atualizado_em": "2026-10-26",
     "fontes": [
       {
@@ -280,6 +296,14 @@
       {
         "titulo": "Planalto: Lula: os 41 itens do Farmácia Popular serão oferecidos de graça",
         "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2025/02/lula-os-41-itens-do-farmacia-popular-serao-oferecidos-gratuitamente"
+      },
+      {
+        "titulo": "Poder360: Governo anuncia gratuidade dos 41 medicamentos no Farmácia Popular",
+        "url": "https://www.poder360.com.br/poder-saude/governo-anuncia-gratuidade-dos-41-medicamentos-no-farmacia-popular/"
+      },
+      {
+        "titulo": "CNN Brasil: Saúde anuncia 100% de gratuidade nos 41 remédios da Farmácia Popular",
+        "url": "https://www.cnnbrasil.com.br/politica/saude-anuncia-100-de-gratuidade-nos-41-remedios-da-farmacia-popular/"
       }
     ]
   },
@@ -396,6 +420,14 @@
       {
         "titulo": "Agência Brasil: Entenda o que muda na política de preços dos combustíveis",
         "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2023-05/entenda-o-que-muda-na-politica-de-precos-dos-combustiveis"
+      },
+      {
+        "titulo": "Poder360: Petrobras aprova nova política de preços para combustíveis",
+        "url": "https://www.poder360.com.br/economia/petrobras-aprova-nova-politica-de-precos-para-combustiveis/"
+      },
+      {
+        "titulo": "InfoMoney: Petrobras reduz preços de gasolina, diesel e gás de cozinha em mais de 10% após anúncio de nova política",
+        "url": "https://www.infomoney.com.br/mercados/petrobras-petr4-reduz-precos-de-gasolina-diesel-e-gas-de-cozinha-em-mais-de-10-apos-anuncio-de-nova-politica/"
       }
     ]
   },

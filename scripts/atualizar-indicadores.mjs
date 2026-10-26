@@ -15,7 +15,10 @@ const ARQUIVO = fileURLToPath(new URL("../data/indicadores.json", import.meta.ur
 // Dez/2022 entra como "ponto de partida" do mandato que começou em 01/01/2023.
 const DATA_INICIAL = "01/01/2022";
 
-/** inverter: a série vem na convenção NFSP (positivo = déficit); guardamos positivo = superávit. */
+/**
+ * inverter: a série vem na convenção NFSP (positivo = déficit); guardamos positivo = superávit.
+ * mesFechado: média ou acumulado do mês; o mês corrente é parcial e só entra quando terminar.
+ */
 const SERIES = [
   {
     id: "pib_crescimento",
@@ -97,6 +100,7 @@ const SERIES = [
     unidade: "% ao ano",
     periodicidade: "mensal",
     fonte: "Banco Central (série 4189 do SGS)",
+    mesFechado: true,
   },
   {
     id: "dolar",
@@ -105,6 +109,7 @@ const SERIES = [
     unidade: "R$",
     periodicidade: "mensal",
     fonte: "Banco Central (série 3698 do SGS)",
+    mesFechado: true,
   },
   {
     id: "salario_minimo",
@@ -147,12 +152,13 @@ async function baixar(serie) {
       const linhas = JSON.parse(texto);
       // Algumas séries (ex.: salário mínimo) já trazem meses futuros com o valor decretado.
       const hoje = new Date().toISOString().slice(0, 10);
+      const mesAtual = `${hoje.slice(0, 7)}-01`;
       return linhas
         .map((l) => {
           const valor = Number(l.valor);
           return { data: dataIso(l.data), valor: serie.inverter ? -valor : valor };
         })
-        .filter((p) => p.data <= hoje);
+        .filter((p) => (serie.mesFechado ? p.data < mesAtual : p.data <= hoje));
     } catch (erro) {
       ultimoErro = erro;
       console.warn(`  ${serie.id}: tentativa ${tentativa} falhou (${erro.message})`);
@@ -177,6 +183,7 @@ let falhas = 0;
 for (const serie of SERIES) {
   const meta = { ...serie };
   delete meta.inverter;
+  delete meta.mesFechado;
   try {
     const dados = await baixar(serie);
     saida.series[serie.id] = { ...meta, url: urlDaSerie(serie.codigo), baixado_em: saida.atualizado_em, dados };

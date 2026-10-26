@@ -34,7 +34,9 @@ const ANO_ATUAL = new Date().getUTCFullYear();
 const ANOS = Array.from({ length: ANO_ATUAL - PRIMEIRO_ANO + 1 }, (_, i) => PRIMEIRO_ANO + i);
 
 const PAUSA_MS = 1500;
-const TENTATIVAS = 4;
+const TENTATIVAS = 6;
+// O Tesouro limita a taxa de downloads (HTTP 429 ou conexão derrubada): vamos devagar.
+const PAUSA_TESOURO_MS = 4000;
 const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const UF_POR_CODIGO = {
@@ -63,7 +65,7 @@ async function baixar(url, destino) {
       // 403/404 no servidor da CGU quer dizer "arquivo ainda não publicado": não adianta insistir.
       if (erro.status === 403 || erro.status === 404) break;
       console.warn(`  tentativa ${tentativa} falhou para ${url} (${erro.message})`);
-      await esperar(PAUSA_MS * tentativa * 2);
+      await esperar(erro.status === 429 || erro.message === "fetch failed" ? 15_000 * tentativa : PAUSA_MS * tentativa * 2);
     }
   }
   throw ultimoErro;
@@ -113,9 +115,11 @@ function lerCsv({ zip, membro, arquivo }, separador, aoLer) {
     (proc ?? fluxo).on("error", falha);
     const fim = (codigo = 0) => {
       linha(resto);
-      codigo === 0 ? ok() : falha(new Error(`leitura terminou com código ${codigo}`));
+      if (codigo === 0) ok();
+      else falha(new Error(`leitura terminou com código ${codigo}`));
     };
-    proc ? proc.on("close", fim) : fluxo.on("end", () => fim());
+    if (proc) proc.on("close", fim);
+    else fluxo.on("end", () => fim());
   });
 }
 
@@ -246,15 +250,74 @@ async function emendas(pasta) {
 
 // ---------------------------------------------------------------- repasses a estados e municípios
 
+/** Grava o cache a cada arquivo processado: se a execução cair no meio, o que já veio não se perde. */
+async function salvarCache(cache) {
+  await mkdir(fileURLToPath(new URL("../data/cache/", import.meta.url)), { recursive: true });
+  await writeFile(CACHE, JSON.stringify(cache) + "\n", "utf8");
+}
+
 // Tesouro: só o que tem origem federal. Do Fundeb, entra apenas a complementação da União
 // (VAAF, VAAT, VAAR); o resto do fundo é ICMS, IPVA etc. dos próprios estados e municípios.
-// A LC 176/2020 (Lei Kandir) fica de fora aqui porque já aparece nos dados do Portal.
+// AFM/AFE e as compensações de ICMS (LCs 176, 194 e 201) ficam de fora aqui: são despesas do
+// orçamento e já aparecem nos dados do Portal.
 function grupoDoTesouro(transferencia, item) {
   if (/^FP[EM]/.test(transferencia)) return "fundos";
   if (/FUNDEB/.test(transferencia)) return /VAA[FRT]/.test(item) ? "fundeb" : null;
   if (transferencia === "Royalties" || transferencia.startsWith("IOF")) return "royalties";
-  if (transferencia.startsWith("IPI") || transferencia === "ITR") return "outros_constitucionais";
+  if (transferencia.startsWith("IPI") || transferencia === "ITR" || transferencia.startsWith("CIDE"))
+    return "outros_constitucionais";
   return null;
+}
+
+// Alguns meses não estão em nenhum arquivo mensal (o de novembro é substituído pelo de dezembro).
+// Para esses, usamos a API do Tesouro. Ela detalha os itens dos estados, mas não os dos municípios:
+// nesses meses falta a complementação do Fundeb às prefeituras, e registramos a lacuna.
+const API_TESOURO = "https://apiapex.tesouro.gov.br/aria/v1/transferencias_constitucionais/custom";
+
+async function lacunasDoTesouro(cache) {
+  cache.tesouro.lacunas ??= {};
+  const ultimo = Object.keys(cache.tesouro.meses).sort().at(-1);
+  if (!ultimo) return;
+  for (let a = PRIMEIRO_ANO; a <= Number(ultimo.slice(0, 4)); a++)
+    for (let m = 1; m <= 12; m++) {
+      const mes = `${a}-${String(m).padStart(2, "0")}`;
+      if (mes > ultimo) return;
+      const existente = cache.tesouro.meses[mes] ?? {};
+      if (!existente.estado) {
+        const { registros } = await baixarJson(`${API_TESOURO}/por_estados_detalhe?p_ano=${a}&p_mes=${m}`);
+        const ufs = {};
+        for (const r of registros) {
+          const [transferencia, item = ""] = r.detalhe.split("/");
+          const grupo = grupoDoTesouro(transferencia, item);
+          if (!grupo || !SIGLAS.has(r.uf)) continue;
+          (ufs[r.uf] ??= {})[grupo] = (ufs[r.uf][grupo] ?? 0) + Number(r.total);
+        }
+        if (Object.keys(ufs).length) {
+          (cache.tesouro.meses[mes] ??= {}).estado = arredondarTudo(ufs);
+          console.log(`ok  Tesouro estado     API → ${mes}`);
+        }
+      }
+      if (!existente.municipios) {
+        const ufs = {};
+        let url = `${API_TESOURO}/por_estado_municipio?p_ano=${a}&p_mes=${m}&pageSize=5000`;
+        while (url) {
+          const pagina = await baixarJson(url);
+          for (const r of pagina.registros) {
+            const grupo = grupoDoTesouro(r.TRANSFERENCIA, "");
+            if (!grupo || !SIGLAS.has(r.UF)) continue;
+            (ufs[r.UF] ??= {})[grupo] = (ufs[r.UF][grupo] ?? 0) + Number(r.VALOR);
+          }
+          url = pagina.next ? pagina.next.replace("/aria//v1/", "/aria/v1/") : null;
+          await esperar(PAUSA_MS);
+        }
+        if (Object.keys(ufs).length) {
+          (cache.tesouro.meses[mes] ??= {}).municipios = arredondarTudo(ufs);
+          cache.tesouro.lacunas[mes] = "complementação do Fundeb às prefeituras";
+          console.log(`ok  Tesouro municipios API → ${mes} (sem a complementação do Fundeb)`);
+        }
+      }
+      await salvarCache(cache);
+    }
 }
 
 async function tesouroMensal(cache, pasta) {
@@ -297,11 +360,14 @@ async function tesouroMensal(cache, pasta) {
       // Um mês pode aparecer em mais de um arquivo (republicações): vale o último processado.
       for (const [mes, ufs] of Object.entries(meses)) {
         (cache.tesouro.meses[mes] ??= {})[esfera] = arredondarTudo(ufs);
+        // O arquivo traz o detalhe do Fundeb: some a lacuna que a API tinha deixado.
+        if (esfera === "municipios") delete cache.tesouro.lacunas?.[mes];
       }
       cache.tesouro.processados[chave] = versao;
+      await salvarCache(cache);
       console.log(`ok  Tesouro ${esfera.padEnd(10)} ${r.name} → ${Object.keys(meses).join(", ")}`);
       await rm(arquivo, { force: true });
-      await esperar(300);
+      await esperar(PAUSA_TESOURO_MS);
     }
   }
   const ignorados = [...desconhecidos].filter(([, v]) => Math.abs(v) > 1e8).map(([k]) => k);
@@ -359,6 +425,7 @@ async function portalMensal(cache, pasta) {
       u[g] = (u[g] ?? 0) + reais(f[c["VALOR TRANSFERIDO"]]);
     });
     cache.portal.meses[mes] = arredondarTudo(ufs);
+    await salvarCache(cache);
     console.log(`ok  Portal transferências ${mes}`);
     await rm(zip, { force: true });
     await esperar(300);
@@ -384,7 +451,9 @@ function repassesPorAno(cache) {
         }
     }
   }
-  return { por_ano: arredondarTudo(porAno), ultimo_mes: cobertura };
+  const lacunas = {};
+  for (const [mes, oQue] of Object.entries(cache.tesouro.lacunas ?? {})) (lacunas[mes.slice(0, 4)] ??= []).push({ mes, falta: oQue });
+  return { por_ano: arredondarTudo(porAno), ultimo_mes: cobertura, lacunas };
 }
 
 // O cache do Portal guarda UF → esfera; o do Tesouro, esfera → UF. Normalizamos para esfera → UF.
@@ -456,9 +525,8 @@ try {
   await parte("emendas", async () => arredondarTudo(await emendas(pasta)));
   await parte("repasses", async () => {
     await tesouroMensal(cache, pasta);
+    await lacunasDoTesouro(cache);
     await portalMensal(cache, pasta);
-    await mkdir(fileURLToPath(new URL("../data/cache/", import.meta.url)), { recursive: true });
-    await writeFile(CACHE, JSON.stringify(cache) + "\n", "utf8");
     return repassesPorAno(cache);
   });
   await parte("populacao", populacao);

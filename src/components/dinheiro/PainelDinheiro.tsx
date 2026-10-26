@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { type ReactNode, useState } from "react";
 import { BarrasExecucao, type ItemExecucao } from "./BarrasExecucao";
 import { EstadosEMunicipios } from "./EstadosEMunicipios";
 import { GradeNumeros, Secao } from "../Secao";
@@ -104,9 +104,9 @@ export function PainelDinheiro() {
                 <Nota titulo="Fora desta conta: a rolagem da dívida">
                   O orçamento de {ano} autorizou {reais(rolagem.autorizado)} para trocar títulos da dívida que vencem por
                   títulos novos ({reais(rolagem.pago)} pagos). É dinheiro que entra com a venda de títulos e sai quase ao
-                  mesmo tempo para pagar os antigos; somado aos gastos, faria parecer que a dívida consome metade do
-                  orçamento. Os juros, que são custo de verdade, estão na barra &ldquo;Juros e amortização da
-                  dívida&rdquo;.
+                  mesmo tempo para pagar os antigos. Se entrasse na conta, a rolagem seria{" "}
+                  {pct(rolagem.autorizado, rolagem.autorizado + r.autorizado)} de tudo o que o orçamento autorizou. Os juros e
+                  as amortizações pagas com outras receitas estão na barra &ldquo;Juros e amortização da dívida&rdquo;.
                 </Nota>
               )}
             </>
@@ -260,7 +260,7 @@ function Resumo({ rotulo, valor, detalhe }: { rotulo: string; valor: string; det
   );
 }
 
-function Nota({ titulo, children }: { titulo: string; children: React.ReactNode }) {
+function Nota({ titulo, children }: { titulo: string; children: ReactNode }) {
   return (
     <div className="mt-8 max-w-3xl border-l-2 border-linha-forte pl-5">
       <p className="text-[15px] font-semibold text-ink">{titulo}</p>

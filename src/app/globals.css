@@ -36,6 +36,10 @@
   --delta-good: #1a45b0;
   --delta-bad: #b8352b;
 
+  /* Marca "Verificada": item que passou em todas as checagens do motor. Contraste 5,3:1 sobre o fundo. */
+  --verificada: #14703f;
+  --verificada-fundo: #e4f2e8;
+
   /*
    * Votos: Sim e Não são polos opostos (azul × laranja, validados para daltonismo), sem
    * conotação de certo ou errado, por isso não usam as cores de status. Outros votos em
@@ -45,6 +49,10 @@
   --voto-nao: var(--series-2);
   --voto-outros: #a19f95;
   --voto-ausente: #e2e1d9;
+
+  /* Textura do papel: grade de pontos discreta. Cartões e gráficos (fundo branco) a cobrem. */
+  --pontos: rgba(12, 19, 34, 0.09);
+  --pontos-passo: 22px;
 }
 
 @theme inline {
@@ -66,7 +74,9 @@
 
 @layer base {
   body {
-    background: var(--plane);
+    /* Num só atalho: o otimizador de CSS junta as propriedades separadas e perde as que usam var(). */
+    background: radial-gradient(circle, var(--pontos) 1px, transparent 1.5px) center top / var(--pontos-passo)
+      var(--pontos-passo) var(--plane);
     color: var(--ink);
     font-family: var(--font-jakarta), system-ui, -apple-system, "Segoe UI", sans-serif;
   }

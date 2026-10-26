@@ -41,6 +41,7 @@ export function EstadosEMunicipios({ ano }: { ano: string }) {
 
   const cobertura = transparencia.repasses?.ultimo_mes?.[ano];
   const ultimo = [cobertura?.tesouro, cobertura?.portal].filter(Boolean).sort()[0];
+  const lacunas = transparencia.repasses?.lacunas?.[ano] ?? [];
 
   return (
     <div>
@@ -81,6 +82,7 @@ export function EstadosEMunicipios({ ano }: { ano: string }) {
           metrica={metrica}
           ano={ano}
           ultimoMes={ultimo}
+          lacunas={lacunas}
           aoFechar={() => setSelecionado(null)}
         />
       </div>
@@ -140,6 +142,7 @@ function Painel({
   metrica,
   ano,
   ultimoMes,
+  lacunas,
   aoFechar,
 }: {
   linha?: LinhaUF;
@@ -148,6 +151,7 @@ function Painel({
   metrica: Metrica;
   ano: string;
   ultimoMes?: string;
+  lacunas: { mes: string; falta: string }[];
   aoFechar: () => void;
 }) {
   // Sem estado escolhido, o painel mostra a soma do país.
@@ -222,6 +226,11 @@ function Painel({
       {ultimoMes && (
         <p className="mt-5 text-xs text-muted">Repasses contados até {mesPorExtenso(ultimoMes)}.</p>
       )}
+      {lacunas.map((l) => (
+        <p key={l.mes} className="mt-1 text-xs text-muted">
+          Falta {l.falta} em {mesPorExtenso(l.mes)}: o Tesouro não publicou o arquivo desse mês.
+        </p>
+      ))}
     </aside>
   );
 }

@@ -2,7 +2,7 @@
 
 import { type ReactNode, useMemo, useState } from "react";
 import { ListaFontes } from "./ListaFontes";
-import { GlifoStatus, Selo } from "./Selo";
+import { GlifoStatus, Selo, TagVerificada } from "./Selo";
 import { dataCurta } from "@/lib/formato";
 import { AVALIACAO, ORDEM_AVALIACAO } from "@/lib/status";
 import type { Avaliacao, Feito } from "@/lib/tipos";
@@ -67,6 +67,11 @@ export function Feitos({ feitos }: { feitos: Feito[] }) {
               </p>
             </div>
             <article>
+              {f.verificada && (
+                <div className="mb-3">
+                  <TagVerificada />
+                </div>
+              )}
               <div className="flex flex-wrap items-start justify-between gap-x-6 gap-y-2">
                 <h3 className="max-w-2xl text-[19px] leading-snug font-semibold tracking-[-0.015em] text-ink">
                   {f.titulo}

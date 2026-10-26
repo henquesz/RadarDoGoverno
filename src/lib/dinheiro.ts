@@ -24,6 +24,8 @@ export type Transparencia = {
   repasses: {
     por_ano: Record<string, Record<string, { estado?: Repasse; municipios?: Repasse }>>;
     ultimo_mes: Record<string, { tesouro?: string; portal?: string }>;
+    /** Meses em que parte dos repasses não pôde ser apurada, por ano. */
+    lacunas?: Record<string, { mes: string; falta: string }[]>;
   };
   populacao: { ano: number; ufs: Record<string, number> };
 };
@@ -45,10 +47,10 @@ export const ROTULO_GRUPO: Record<GrupoRepasse, string> = {
   fundos: "Fundos de participação (FPE e FPM)",
   fundeb: "Complementação da União ao Fundeb",
   royalties: "Royalties de petróleo e mineração",
-  outros_constitucionais: "IPI-Exportação e ITR",
+  outros_constitucionais: "IPI-Exportação, ITR e CIDE",
   saude: "Saúde (SUS)",
   educacao: "Educação (merenda, salário-educação, PDDE…)",
-  outros: "Outros programas e convênios",
+  outros: "Outros programas, convênios e compensações",
 };
 export const ORDEM_GRUPOS = Object.keys(ROTULO_GRUPO) as GrupoRepasse[];
 

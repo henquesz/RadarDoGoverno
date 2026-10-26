@@ -53,4 +53,7 @@ export const MANDATOS: Record<MandatoId, Mandato> = {
 
 export const LISTA_MANDATOS = [MANDATOS["2023-2026"], MANDATOS["2027-2030"]];
 
+/** Último mês antes da posse de 01/01/2023: a "linha de base" do 3º mandato. */
+export const BASE_3_MANDATO = "2022-12-01";
+
 export const caminhoMandato = (id: MandatoId) => `/mandato/${id}`;

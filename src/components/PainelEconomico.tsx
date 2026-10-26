@@ -3,16 +3,8 @@ import { CartaoIndicador } from "./CartaoIndicador";
 import { GradeNumeros } from "./Secao";
 import { GraficoBarras } from "./graficos/GraficoBarras";
 import { GraficoLinha, type SerieGrafico } from "./graficos/GraficoLinha";
-import {
-  BASE_3_MANDATO,
-  CONFIG,
-  crescimentoMedio,
-  inflacaoAcumulada,
-  pontoAte,
-  serie,
-  ultimo,
-} from "@/lib/dados";
-import { mesAno, numero, sinal, valorFormatado } from "@/lib/formato";
+import { CONFIG, crescimentoMedio, pontoBase, serie, ultimo } from "@/lib/dados";
+import { mesAno, numero, valorFormatado } from "@/lib/formato";
 import type { Ponto, Serie } from "@/lib/tipos";
 
 const POSSE = [{ data: "2023-01-01", rotulo: "posse" }];
@@ -65,18 +57,8 @@ export function PainelEconomico() {
   const mediaPib = crescimentoMedio(anosMandato);
   const ultimoAnoPib = anosMandato.at(-1)?.data.slice(0, 4);
 
-  const salario = serie("salario_minimo");
-  const salarioBase = pontoAte(salario, BASE_3_MANDATO);
-  const salarioAtual = ultimo(salario);
-  const ipcaMensal = serie("ipca_mensal");
-  const ultimoIpca = ultimo(ipcaMensal);
-  const inflacaoPeriodo = ultimoIpca ? inflacaoAcumulada(BASE_3_MANDATO, ultimoIpca.data) : undefined;
-  const ganhoReal =
-    salarioBase && salarioAtual && inflacaoPeriodo !== undefined
-      ? ((salarioAtual.valor / salarioBase.valor) / (1 + inflacaoPeriodo / 100) - 1) * 100
-      : undefined;
-
-  const cartoes: { id: string; atual?: Ponto; base?: Ponto; nota?: string; periodo?: string; rotuloBase?: string }[] = [
+  // O ganho real do salário mínimo sai do próprio cartão (CONFIG.salario_minimo.deflacionar).
+  const cartoes: { id: string; atual?: Ponto; base?: Ponto; periodo?: string; rotuloBase?: string }[] = [
     {
       id: "pib_crescimento",
       atual: mediaPib !== undefined && ultimoAnoPib ? { data: `${ultimoAnoPib}-01-01`, valor: mediaPib } : undefined,
@@ -84,22 +66,11 @@ export function PainelEconomico() {
       periodo: `média anual de 2023 a ${ultimoAnoPib}`,
       rotuloBase: "em 2022",
     },
-    ...["ipca_12m", "desemprego", "divida_bruta", "resultado_primario", "selic", "dolar"].map((id) => ({
+    ...["ipca_12m", "desemprego", "divida_bruta", "resultado_primario", "selic", "dolar", "salario_minimo"].map((id) => ({
       id,
       atual: ultimo(serie(id)),
-      base: pontoAte(serie(id), BASE_3_MANDATO),
-      rotuloBase: "em dez/2022",
+      base: pontoBase(serie(id)),
     })),
-    {
-      id: "salario_minimo",
-      atual: salarioAtual,
-      base: salarioBase,
-      rotuloBase: "em 2022",
-      nota:
-        ganhoReal !== undefined && ultimoIpca
-          ? `Ganho real de ${sinal(ganhoReal, 1)}% descontada a inflação (IPCA de jan/2023 a ${mesAno(ultimoIpca.data)}: ${numero(inflacaoPeriodo!, 1)}%).`
-          : undefined,
-    },
   ];
 
   const bruta = serie("divida_bruta");

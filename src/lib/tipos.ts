@@ -46,6 +46,8 @@ export type Promessa = {
   fontes: Fonte[];
   /** id de uma promessa equivalente feita em outra campanha (ex.: repetida de 2022). */
   relacionada?: string;
+  /** Calculado no build: passou em todas as checagens do motor de verificação. */
+  verificada?: boolean;
 };
 
 export type Avaliacao = "positivo" | "negativo" | "controverso";
@@ -61,6 +63,8 @@ export type Feito = {
   a_favor: string;
   contra: string;
   fontes: Fonte[];
+  /** Calculado no build: passou em todas as checagens do motor de verificação. */
+  verificada?: boolean;
 };
 
 export type Casa = "camara" | "senado";
