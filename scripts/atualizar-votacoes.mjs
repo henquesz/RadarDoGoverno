@@ -2,15 +2,15 @@
 // no Senado, e grava um retrato em data/votacoes.json, que o site lê no build.
 //
 // Uso: npm run votacoes
+// O painel de admin e o cron semanal chamam baixarVotacoes() direto.
 //
 // Fontes: API de Dados Abertos da Câmara (dadosabertos.camara.leg.br/api/v2) e do
 // Senado (legis.senado.leg.br/dadosabertos). Se uma proposição falhar numa Casa,
 // mantemos a versão anterior dela no arquivo em vez de apagar o dado.
 
 import { readFile, writeFile } from "node:fs/promises";
-import { fileURLToPath } from "node:url";
-
-const ARQUIVO = fileURLToPath(new URL("../data/votacoes.json", import.meta.url));
+import { dirname, join } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 const CAMARA = "https://dadosabertos.camara.leg.br/api/v2";
 const SENADO = "https://legis.senado.leg.br/dadosabertos";
@@ -216,7 +216,7 @@ async function partidoEm(deputado, dataHora) {
 
 const presidenteCamaraEm = (data) => PRESIDENTES_CAMARA.find((p) => data >= p.de && data < p.ate)?.id;
 
-async function baixarCamara(cfg, parlamentares) {
+async function baixarCamara(cfg, parlamentares, antiga, nomesAnteriores = {}) {
   const { dados: encontradas } = await obter(
     `${CAMARA}/proposicoes?siglaTipo=${cfg.sigla}&numero=${cfg.numero}&ano=${cfg.ano}`,
   );
@@ -229,6 +229,19 @@ async function baixarCamara(cfg, parlamentares) {
   for (const id of ids) {
     const { dados } = await obter(`${CAMARA}/proposicoes/${id}/votacoes`);
     for (const v of dados) if (v.siglaOrgao === "PLEN" && v.data >= DATA_INICIAL) lista.set(v.id, v);
+  }
+
+  // Votação encerrada não muda. Se a lista de votações é a mesma da última vez, reaproveitamos
+  // os votos já baixados (o grosso do tempo: votos, ausentes e histórico de partido de cada um).
+  const consultados = [...lista.keys()].sort();
+  if (antiga?.consultados?.join() === consultados.join()) {
+    for (const v of antiga.votacoes) for (const [id] of v.votos) parlamentares[id] ??= nomesAnteriores[id];
+    return {
+      ...antiga,
+      ementa: limpar(ficha.ementa),
+      situacao: ficha.statusProposicao?.descricaoSituacao ?? undefined,
+      reaproveitada: true,
+    };
   }
 
   const votacoes = [];
@@ -291,6 +304,7 @@ async function baixarCamara(cfg, parlamentares) {
     dados: `${CAMARA}/proposicoes/${ids[0]}/votacoes`,
     principal: escolherPrincipal(votacoes, cfg.principal),
     votacoes,
+    consultados,
   };
 }
 
@@ -367,67 +381,78 @@ async function baixarSenado(cfg, parlamentares) {
 
 // ---------------------------------------------------------------- Gravação
 
-async function lerAnterior() {
-  try {
-    return JSON.parse(await readFile(ARQUIVO, "utf8"));
-  } catch {
-    return { proposicoes: [], parlamentares: { camara: {}, senado: {} } };
-  }
-}
+const VAZIO = { proposicoes: [], parlamentares: { camara: {}, senado: {} } };
 
 // Um voto e uma orientação por linha: o arquivo fica legível e o diff do git mostra só o que mudou.
-function serializar(saida) {
+export function serializarVotacoes(saida) {
   const texto = "\"(?:[^\"\\\\]|\\\\.)*\"";
   const tupla = new RegExp(`\\[\\s+(\\d+),\\s+(${texto}),\\s+(${texto})(?:,\\s+(${texto}))?\\s+\\]`, "g");
   const orientacao = new RegExp(`\\{\\s+"lideranca": (${texto}),\\s+"voto": (${texto})\\s+\\}`, "g");
   return JSON.stringify(saida, null, 2)
     .replace(tupla, (_, id, partido, voto, motivo) => `[${id}, ${partido}, ${voto}${motivo ? `, ${motivo}` : ""}]`)
-    .replace(orientacao, (_, lideranca, voto) => `{ "lideranca": ${lideranca}, "voto": ${voto} }`);
+    .replace(orientacao, (_, lideranca, voto) => `{ "lideranca": ${lideranca}, "voto": ${voto} }`)
+    .replace(/"consultados": \[([^\]]*)\]/g, (_, ids) => `"consultados": [${ids.trim().split(/,\s*/).join(", ")}]`);
 }
 
-const anterior = await lerAnterior();
-const saida = {
-  atualizado_em: new Date().toISOString(),
-  proposicoes: [],
-  parlamentares: { camara: {}, senado: {} },
-};
-let tentativas = 0;
-let falhas = 0;
+/**
+ * Baixa as votações de todas as proposições. Uma que falhar fica com a versão de `anterior`.
+ * `log` recebe o andamento (console, por padrão).
+ * @param {any} [anterior]
+ * @param {Pick<Console, "log" | "warn" | "error">} [log]
+ */
+export async function baixarVotacoes(anterior = VAZIO, log = console) {
+  const saida = {
+    atualizado_em: new Date().toISOString(),
+    proposicoes: [],
+    parlamentares: { camara: {}, senado: {} },
+  };
+  let tentativas = 0;
+  let falhas = 0;
 
-for (const p of PROPOSICOES) {
-  const casas = [];
-  for (const [casa, baixar] of [
-    ["camara", baixarCamara],
-    ["senado", baixarSenado],
-  ]) {
-    if (!p[casa]) continue;
-    tentativas++;
-    const rotulo = `${p.id} (${casa})`.padEnd(46);
-    try {
-      const dados = await baixar(p[casa], saida.parlamentares[casa]);
-      casas.push(dados);
-      const principal = dados.votacoes.find((v) => v.id === dados.principal);
-      console.log(`ok  ${rotulo} ${dados.votacoes.length} votações; principal ${principal.id}: ${principal.descricao.slice(0, 70)}`);
-    } catch (erro) {
+  for (const p of PROPOSICOES) {
+    const casas = [];
+    for (const [casa, baixar] of [
+      ["camara", baixarCamara],
+      ["senado", baixarSenado],
+    ]) {
+      if (!p[casa]) continue;
+      tentativas++;
+      const rotulo = `${p.id} (${casa})`.padEnd(46);
       const antiga = anterior.proposicoes.find((x) => x.id === p.id)?.casas.find((c) => c.casa === casa);
-      if (antiga) {
-        falhas++;
-        casas.push(antiga);
-        // Os nomes dos parlamentares dessa versão também precisam continuar no arquivo.
-        for (const v of antiga.votacoes)
-          for (const [id] of v.votos) saida.parlamentares[casa][id] ??= anterior.parlamentares[casa][id];
-        console.error(`ERRO ${rotulo} ${erro.message}. Mantida a versão anterior.`);
-      } else if (/não encontrada|nenhuma votação/.test(erro.message)) {
-        console.warn(`--  ${rotulo} ${erro.message}.`);
-      } else {
-        falhas++;
-        console.error(`ERRO ${rotulo} ${erro.message}. Ficará ausente.`);
+      try {
+        const { reaproveitada, ...dados } = await baixar(p[casa], saida.parlamentares[casa], antiga, anterior.parlamentares[casa]);
+        casas.push(dados);
+        const principal = dados.votacoes.find((v) => v.id === dados.principal);
+        log.log(
+          `ok  ${rotulo} ${dados.votacoes.length} votações${reaproveitada ? " (nenhuma nova)" : ""}; principal ${principal.id}: ${principal.descricao.slice(0, 70)}`,
+        );
+      } catch (erro) {
+        if (antiga) {
+          falhas++;
+          casas.push(antiga);
+          // Os nomes dos parlamentares dessa versão também precisam continuar no arquivo.
+          for (const v of antiga.votacoes)
+            for (const [id] of v.votos) saida.parlamentares[casa][id] ??= anterior.parlamentares[casa][id];
+          log.error(`ERRO ${rotulo} ${erro.message}. Mantida a versão anterior.`);
+        } else if (/não encontrada|nenhuma votação/.test(erro.message)) {
+          log.warn(`--  ${rotulo} ${erro.message}.`);
+        } else {
+          falhas++;
+          log.error(`ERRO ${rotulo} ${erro.message}. Ficará ausente.`);
+        }
       }
     }
+    if (casas.length > 0) saida.proposicoes.push({ id: p.id, titulo: p.titulo, casas });
   }
-  if (casas.length > 0) saida.proposicoes.push({ id: p.id, titulo: p.titulo, casas });
+  return { saida, falhas, tentativas };
 }
 
-await writeFile(ARQUIVO, serializar(saida) + "\n", "utf8");
-console.log(`\nGravado em ${ARQUIVO} (${saida.proposicoes.length} proposições, ${falhas} falhas em ${tentativas} consultas).`);
-if (falhas === tentativas) process.exit(1);
+// Linha de comando: lê e grava data/votacoes.json.
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const arquivo = join(dirname(fileURLToPath(import.meta.url)), "..", "data", "votacoes.json");
+  const anterior = await readFile(arquivo, "utf8").then(JSON.parse, () => VAZIO);
+  const { saida, falhas, tentativas } = await baixarVotacoes(anterior);
+  await writeFile(arquivo, serializarVotacoes(saida) + "\n", "utf8");
+  console.log(`\nGravado em ${arquivo} (${saida.proposicoes.length} proposições, ${falhas} falhas em ${tentativas} consultas).`);
+  if (falhas === tentativas) process.exit(1);
+}

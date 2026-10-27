@@ -8,14 +8,13 @@ import {
   ROTULO_GRUPO,
   faixas,
   linhasPorUF,
-  mesPorExtenso,
   pct,
   reais,
   reaisInteiros,
   totalRepasse,
   transparencia,
 } from "@/lib/dinheiro";
-import { numero } from "@/lib/formato";
+import { mesPorExtenso, numero } from "@/lib/formato";
 
 type Metrica = "repasses" | "emendas";
 type Unidade = "habitante" | "total";

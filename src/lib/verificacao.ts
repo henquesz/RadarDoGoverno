@@ -313,6 +313,46 @@ export function conferirComIbge(c: ConferenciaIbge, s: Serie, ibge: Map<string, 
 
 export type Conferencias = { series: Record<string, { conferido_em: string; fonte: string; url: string; pontos: number }> };
 
+/**
+ * Confere todas as séries de CONFERENCIAS_IBGE. `baixar` lê o Sidra (scripts/sidra.mjs).
+ * Só registra conferência completa e sem divergência; senão fica a anterior, com a data dela.
+ */
+export async function conferirComIbgeTudo(
+  ind: Indicadores,
+  anteriores: Conferencias,
+  baixar: (url: string) => Promise<Map<string, number | null>>,
+) {
+  const conferencias: Conferencias = { series: { ...anteriores.series } };
+  const problemas: Problema[] = [];
+  const linhas: string[] = [];
+  for (const c of CONFERENCIAS_IBGE) {
+    const s = ind.series[c.serie];
+    if (!s) continue;
+    try {
+      const r = conferirComIbge(c, s, await baixar(urlSidra(c, s)));
+      problemas.push(...r.problemas);
+      const ok = !r.problemas.some((p) => p.nivel === "erro") && r.conferidos === s.dados.length;
+      if (ok) {
+        conferencias.series[c.serie] = {
+          conferido_em: new Date().toISOString(),
+          fonte: `IBGE, tabela ${c.tabela} do Sidra`,
+          url: `https://sidra.ibge.gov.br/tabela/${c.tabela}`,
+          pontos: r.conferidos,
+        };
+      }
+      linhas.push(`${ok ? "ok " : "ERRO"} ${c.serie.padEnd(18)} ${r.conferidos}/${s.dados.length} pontos conferidos com a tabela ${c.tabela}`);
+    } catch (erro) {
+      problemas.push({
+        nivel: "aviso",
+        regra: "conferencia-ibge",
+        onde: `série ${c.serie}`,
+        mensagem: `não foi possível consultar o IBGE (${erro instanceof Error ? erro.message : erro}).`,
+      });
+    }
+  }
+  return { conferencias, problemas, linhas };
+}
+
 const CONFERENCIA_MAX_DIAS = 7;
 
 export function verificarConferencias(conf: Conferencias, ind: Indicadores, hoje: string): Problema[] {

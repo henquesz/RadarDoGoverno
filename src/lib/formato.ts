@@ -13,6 +13,10 @@ export function mesAno(iso: string) {
   return `${meses[m - 1]}/${a}`;
 }
 
+const mesesPorExtenso = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+/** "2026-09" (ou uma data ISO) → "setembro de 2026". */
+export const mesPorExtenso = (am: string) => `${mesesPorExtenso[Number(am.slice(5, 7)) - 1]} de ${am.slice(0, 4)}`;
+
 export function mesCurto(iso: string) {
   const { a, m } = partes(iso);
   return `${meses[m - 1]}/${String(a).slice(2)}`;

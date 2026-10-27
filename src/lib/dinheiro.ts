@@ -72,9 +72,6 @@ export function reais(v: number) {
 export const reaisInteiros = (v: number) => `R$ ${numero(v, 0)}`;
 export const pct = (parte: number, todo: number) => (todo > 0 ? `${numero((parte / todo) * 100, 0)}%` : "–");
 
-const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
-/** "2026-09" → "setembro de 2026". */
-export const mesPorExtenso = (am: string) => `${MESES[Number(am.slice(5, 7)) - 1]} de ${am.slice(0, 4)}`;
 
 // ---------------------------------------------------------------- contas
 

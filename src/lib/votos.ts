@@ -47,6 +47,11 @@ export function fotoParlamentar(casa: Casa, id: number) {
     : `https://legis.senado.leg.br/senadores/fotos-oficiais/${id}`;
 }
 
+/** A votação principal fica no endereço da proposição; as demais, num subcaminho. */
+export function caminhoVotacao(p: ProposicaoNaCasa, v: Votacao) {
+  return v.id === p.principal ? `/votacoes/${p.slug}` : `/votacoes/${p.slug}/${v.id}`;
+}
+
 export type Contagem = Record<GrupoVoto, number> & { total: number; presentes: number };
 
 export function contar(votos: Voto[]): Contagem {

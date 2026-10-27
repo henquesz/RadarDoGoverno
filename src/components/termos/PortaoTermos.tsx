@@ -32,7 +32,7 @@ const RESUMO = [
   "Não temos vínculo com partidos, candidatos, governos ou grupos políticos, e não tomamos lado.",
   "Reunimos o que circula na imprensa e nos dados oficiais. Checamos e citamos a fonte de cada informação, mas podemos errar: a fonte original vale mais do que o nosso resumo.",
   "Gastos, repasses e votações vêm direto das bases públicas do governo federal e do Congresso.",
-  "Não pedimos cadastro nem coletamos dados pessoais. Só guardamos a sua resposta a este aviso, neste navegador.",
+  "Não pedimos cadastro. O único dado pessoal que recebemos é o e-mail de quem assina a newsletter; fora isso, só guardamos a sua resposta a este aviso, neste navegador.",
 ];
 
 function AvisoTermos() {

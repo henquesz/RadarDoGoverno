@@ -85,13 +85,19 @@ export default function Termos() {
             </p>
           </Bloco>
 
-          <Bloco n={6} titulo="Privacidade">
+          <Bloco n={6} titulo="Privacidade" id="privacidade">
             <p>
-              O site não tem cadastro e não coleta dados pessoais. A única informação guardada é a sua resposta a estes
-              termos (a versão aceita e a data), no armazenamento do seu próprio navegador; ela não é enviada para nós e
-              pode ser revogada no fim desta página. As fontes e imagens são servidas pelo próprio site, sem rastreadores
-              de terceiros. O serviço de hospedagem pode registrar dados técnicos de acesso, como o endereço IP, conforme
-              a política dele e a lei.
+              Fora a newsletter, o site não tem cadastro e não coleta dados pessoais. A única informação guardada é a sua
+              resposta a estes termos (a versão aceita e a data), no armazenamento do seu próprio navegador; ela não é
+              enviada para nós e pode ser revogada no fim desta página. As fontes e imagens são servidas pelo próprio
+              site, sem rastreadores de terceiros. O serviço de hospedagem pode registrar dados técnicos de acesso, como
+              o endereço IP, conforme a política dele e a lei.
+            </p>
+            <p>
+              Quem assina a newsletter informa um e-mail. Ele fica no Resend, o serviço que faz os envios, e serve só para
+              mandar a newsletter: não é vendido, cedido nem usado para outro fim. A inscrição só vale depois de
+              confirmada pelo link enviado ao próprio endereço, e todo e-mail traz um link para cancelar, que interrompe
+              os envios na hora.
             </p>
           </Bloco>
 
@@ -125,9 +131,9 @@ export default function Termos() {
   );
 }
 
-function Bloco({ n, titulo, children }: { n: number; titulo: string; children: ReactNode }) {
+function Bloco({ n, titulo, id, children }: { n: number; titulo: string; id?: string; children: ReactNode }) {
   return (
-    <section className="grid gap-x-8 gap-y-3 md:grid-cols-[48px_minmax(0,1fr)]">
+    <section id={id} className="grid scroll-mt-24 gap-x-8 gap-y-3 md:grid-cols-[48px_minmax(0,1fr)]">
       <p className="tabular pt-1 font-mono text-sm text-muted">{String(n).padStart(2, "0")}</p>
       <div>
         <h2 className="text-[22px] leading-tight font-medium tracking-[-0.02em] text-ink">{titulo}</h2>

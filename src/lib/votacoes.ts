@@ -3,7 +3,7 @@
 import "server-only";
 import votacoesJson from "@data/votacoes.json";
 import type { BaseVotacoes, ProposicaoNaCasa, TipoVoto, Votacao } from "./tipos";
-import { alinhamento, contar, type Contagem, orientacaoGoverno } from "./votos";
+import { alinhamento, caminhoVotacao, contar, type Contagem, orientacaoGoverno } from "./votos";
 
 export const baseVotacoes = votacoesJson as unknown as BaseVotacoes;
 
@@ -29,11 +29,6 @@ export const listaProposicoes = grupos.flatMap((g) => g.casas);
 
 export function proposicaoPorSlug(slug: string) {
   return listaProposicoes.find((p) => p.slug === slug);
-}
-
-/** A votação principal fica no endereço da proposição; as demais, num subcaminho. */
-export function caminhoVotacao(p: ProposicaoNaCasa, v: Votacao) {
-  return v.id === p.principal ? `/votacoes/${p.slug}` : `/votacoes/${p.slug}/${v.id}`;
 }
 
 export type LinhaParlamentar = {

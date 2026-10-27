@@ -65,7 +65,7 @@ async function baixar(url, destino) {
       // 403/404 no servidor da CGU quer dizer "arquivo ainda não publicado": não adianta insistir.
       if (erro.status === 403 || erro.status === 404) break;
       console.warn(`  tentativa ${tentativa} falhou para ${url} (${erro.message})`);
-      await esperar(erro.status === 429 || erro.message === "fetch failed" ? 15_000 * tentativa : PAUSA_MS * tentativa * 2);
+      await esperar([405, 429].includes(erro.status) || erro.message === "fetch failed" ? 15_000 * tentativa : PAUSA_MS * tentativa * 2);
     }
   }
   throw ultimoErro;
@@ -428,7 +428,8 @@ async function portalMensal(cache, pasta) {
     await salvarCache(cache);
     console.log(`ok  Portal transferências ${mes}`);
     await rm(zip, { force: true });
-    await esperar(300);
+    // A CGU passa a responder 405 quando os downloads vêm em sequência rápida.
+    await esperar(PAUSA_TESOURO_MS);
   }
 }
 

@@ -2,15 +2,15 @@
 // Banco Central) e grava um retrato em data/indicadores.json, que o site lê no build.
 //
 // Uso: npm run dados
+// O painel de admin e o cron semanal chamam baixarIndicadores() direto.
 //
 // A API do BCB bloqueia rajadas de requisições, então as séries são baixadas uma
 // por vez, com pausa e novas tentativas. Se uma série falhar, mantemos a versão
 // anterior dela no arquivo em vez de apagar o dado.
 
 import { readFile, writeFile } from "node:fs/promises";
-import { fileURLToPath } from "node:url";
-
-const ARQUIVO = fileURLToPath(new URL("../data/indicadores.json", import.meta.url));
+import { dirname, join } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 // Dez/2022 entra como "ponto de partida" do mandato que começou em 01/01/2023.
 const DATA_INICIAL = "01/01/2022";
@@ -136,7 +136,7 @@ function dataIso(br) {
   return `${a}-${m}-${d}`;
 }
 
-async function baixar(serie) {
+async function baixar(serie, log) {
   const url = urlDaSerie(serie.codigo);
   let ultimoErro;
   for (let tentativa = 1; tentativa <= TENTATIVAS; tentativa++) {
@@ -161,46 +161,52 @@ async function baixar(serie) {
         .filter((p) => (serie.mesFechado ? p.data < mesAtual : p.data <= hoje));
     } catch (erro) {
       ultimoErro = erro;
-      console.warn(`  ${serie.id}: tentativa ${tentativa} falhou (${erro.message})`);
+      log.warn(`  ${serie.id}: tentativa ${tentativa} falhou (${erro.message})`);
       await esperar(PAUSA_MS * tentativa * 2);
     }
   }
   throw ultimoErro;
 }
 
-async function lerAnterior() {
-  try {
-    return JSON.parse(await readFile(ARQUIVO, "utf8"));
-  } catch {
-    return { series: {} };
-  }
-}
+/**
+ * Baixa todas as séries. Uma série que falhar fica com a versão de `anterior`.
+ * `log` recebe o andamento (console, por padrão).
+ * @param {any} anterior
+ * @param {Pick<Console, "log" | "warn" | "error">} [log]
+ */
+export async function baixarIndicadores(anterior, log = console) {
+  const saida = { atualizado_em: new Date().toISOString(), series: {} };
+  let falhas = 0;
 
-const anterior = await lerAnterior();
-const saida = { atualizado_em: new Date().toISOString(), series: {} };
-let falhas = 0;
-
-for (const serie of SERIES) {
-  const meta = { ...serie };
-  delete meta.inverter;
-  delete meta.mesFechado;
-  try {
-    const dados = await baixar(serie);
-    saida.series[serie.id] = { ...meta, url: urlDaSerie(serie.codigo), baixado_em: saida.atualizado_em, dados };
-    const ultimo = dados.at(-1);
-    console.log(`ok  ${serie.id.padEnd(20)} ${dados.length} pontos, último ${ultimo?.data} = ${ultimo?.valor}`);
-  } catch (erro) {
-    falhas++;
-    if (anterior.series?.[serie.id]) {
-      saida.series[serie.id] = anterior.series[serie.id];
-      console.error(`ERRO ${serie.id}: ${erro.message}. Mantida a versão de ${anterior.series[serie.id].baixado_em}.`);
-    } else {
-      console.error(`ERRO ${serie.id}: ${erro.message}. Série ficará ausente.`);
+  for (const serie of SERIES) {
+    const meta = { ...serie };
+    delete meta.inverter;
+    delete meta.mesFechado;
+    try {
+      const dados = await baixar(serie, log);
+      saida.series[serie.id] = { ...meta, url: urlDaSerie(serie.codigo), baixado_em: saida.atualizado_em, dados };
+      const ultimo = dados.at(-1);
+      log.log(`ok  ${serie.id.padEnd(20)} ${dados.length} pontos, último ${ultimo?.data} = ${ultimo?.valor}`);
+    } catch (erro) {
+      falhas++;
+      if (anterior?.series?.[serie.id]) {
+        saida.series[serie.id] = anterior.series[serie.id];
+        log.error(`ERRO ${serie.id}: ${erro.message}. Mantida a versão de ${anterior.series[serie.id].baixado_em}.`);
+      } else {
+        log.error(`ERRO ${serie.id}: ${erro.message}. Série ficará ausente.`);
+      }
     }
+    await esperar(PAUSA_MS);
   }
-  await esperar(PAUSA_MS);
+  return { saida, falhas, total: SERIES.length };
 }
 
-await writeFile(ARQUIVO, JSON.stringify(saida, null, 2) + "\n", "utf8");
-console.log(`\nGravado em ${ARQUIVO} (${SERIES.length - falhas}/${SERIES.length} séries atualizadas).`);
-if (falhas === SERIES.length) process.exit(1);
+// Linha de comando: lê e grava data/indicadores.json.
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const arquivo = join(dirname(fileURLToPath(import.meta.url)), "..", "data", "indicadores.json");
+  const anterior = await readFile(arquivo, "utf8").then(JSON.parse, () => ({ series: {} }));
+  const { saida, falhas, total } = await baixarIndicadores(anterior);
+  await writeFile(arquivo, JSON.stringify(saida, null, 2) + "\n", "utf8");
+  console.log(`\nGravado em ${arquivo} (${total - falhas}/${total} séries atualizadas).`);
+  if (falhas === total) process.exit(1);
+}

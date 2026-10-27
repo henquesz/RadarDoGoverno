@@ -8,10 +8,9 @@
 
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
+import { baixarSidra } from "./sidra.mjs";
 import {
-  CONFERENCIAS_IBGE,
-  conferirComIbge,
-  urlSidra,
+  conferirComIbgeTudo,
   verificarConferencias,
   verificarFeitos,
   verificarFontes,
@@ -31,8 +30,6 @@ const ler = async (nome, padrao) => {
     throw erro;
   }
 };
-const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
-
 const [indicadores, promessas, feitos, registro, conferencias] = await Promise.all([
   ler("indicadores.json"),
   ler("promessas.json"),
@@ -60,58 +57,11 @@ relatar();
 
 // ---------------------------------------------------------------- IBGE
 
-async function baixarSidra(url) {
-  let ultimoErro;
-  for (let tentativa = 1; tentativa <= 3; tentativa++) {
-    try {
-      const res = await fetch(url, { headers: { Accept: "application/json" }, signal: AbortSignal.timeout(60_000) });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const [cabecalho, ...linhas] = await res.json();
-      // As dimensões vêm na ordem da URL; a do período é a que o cabeçalho chama de mês, trimestre ou ano.
-      const dim = Object.keys(cabecalho).find((k) => /^D\dN$/.test(k) && /^(Mês|Trimestre|Trimestre Móvel|Ano)$/.test(cabecalho[k]));
-      if (!dim) throw new Error("resposta do Sidra sem dimensão de período");
-      const codigo = dim.replace(/N$/, "C");
-      // "..." e "-" são dado inexistente.
-      return new Map(linhas.map((l) => [l[codigo], /^-?\d/.test(l.V) ? Number(l.V) : null]));
-    } catch (erro) {
-      ultimoErro = erro;
-      await esperar(2000 * tentativa);
-    }
-  }
-  throw ultimoErro;
-}
-
 async function conferirIbge() {
-  const saida = { series: { ...conferencias.series } };
-  const achados = [];
-  for (const c of CONFERENCIAS_IBGE) {
-    const s = indicadores.series[c.serie];
-    if (!s) continue;
-    try {
-      const r = conferirComIbge(c, s, await baixarSidra(urlSidra(c, s)));
-      achados.push(...r.problemas);
-      const ok = !r.problemas.some((p) => p.nivel === "erro") && r.conferidos === s.dados.length;
-      // Só registra conferência completa e sem divergência; senão fica a anterior, com a data dela.
-      if (ok) {
-        saida.series[c.serie] = {
-          conferido_em: new Date().toISOString(),
-          fonte: `IBGE, tabela ${c.tabela} do Sidra`,
-          url: `https://sidra.ibge.gov.br/tabela/${c.tabela}`,
-          pontos: r.conferidos,
-        };
-      }
-      console.log(`${ok ? "ok " : "ERRO"} ${c.serie.padEnd(18)} ${r.conferidos}/${s.dados.length} pontos conferidos com a tabela ${c.tabela}`);
-    } catch (erro) {
-      achados.push({
-        nivel: "aviso",
-        regra: "conferencia-ibge",
-        onde: `série ${c.serie}`,
-        mensagem: `não foi possível consultar o IBGE (${erro.message}).`,
-      });
-    }
-  }
-  await writeFile(caminho("conferencia.json"), JSON.stringify(saida, null, 2) + "\n", "utf8");
-  return achados;
+  const r = await conferirComIbgeTudo(indicadores, conferencias, baixarSidra);
+  for (const linha of r.linhas) console.log(linha);
+  await writeFile(caminho("conferencia.json"), JSON.stringify(r.conferencias, null, 2) + "\n", "utf8");
+  return r.problemas;
 }
 
 // ---------------------------------------------------------------- links

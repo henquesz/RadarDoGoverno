@@ -5,8 +5,11 @@ export const VERSAO_TERMOS = "2026-10-26";
 const CHAVE = "radar:termos";
 const EVENTO = "radar:termos";
 
-/** Rotas que precisam abrir sem o aceite, para quem quer ler os termos antes de decidir. */
-export const ROTAS_LIVRES = ["/termos", "/termos/recusados"];
+/**
+ * Rotas que precisam abrir sem o aceite: os termos, para quem quer ler antes de decidir, e a
+ * confirmação da newsletter, que chega por e-mail e muitas vezes abre em outro aparelho.
+ */
+export const ROTAS_LIVRES = ["/termos", "/termos/recusados", "/newsletter/confirmar"];
 
 export type Aceite = { versao: string; aceito_em: string };
 

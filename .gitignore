@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# painel de admin: fila e histórico no modo local
+/.admin/
+!.env.example
