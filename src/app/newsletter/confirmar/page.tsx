@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
+import { EmBreve } from "@/components/EmBreve";
 import { ConfirmarInscricao } from "@/components/newsletter/Inscricao";
+import { EM_BREVE } from "@/lib/em-breve";
 
 export const metadata: Metadata = {
   title: "Confirmar inscrição",
@@ -9,6 +11,9 @@ export const metadata: Metadata = {
 };
 
 export default function Confirmar({ searchParams }: PageProps<"/newsletter/confirmar">) {
+  if (EM_BREVE.newsletter) {
+    return <EmBreve titulo="Newsletter" texto="As inscrições na newsletter abrem em breve." />;
+  }
   return (
     <div className="mx-auto max-w-xl px-5 pt-14 md:pt-24">
       <h1 className="text-[40px] leading-none font-medium tracking-[-0.04em] text-ink md:text-[56px]">

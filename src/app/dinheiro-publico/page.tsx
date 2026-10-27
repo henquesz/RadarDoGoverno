@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { PainelDinheiro } from "@/components/dinheiro/PainelDinheiro";
+import { EmBreve } from "@/components/EmBreve";
+import { EM_BREVE } from "@/lib/em-breve";
 import { ListaFontes } from "@/components/ListaFontes";
 import { Secao } from "@/components/Secao";
 import { transparencia } from "@/lib/dinheiro";
@@ -29,6 +31,14 @@ const FONTES = [
 ];
 
 export default function DinheiroPublico() {
+  if (EM_BREVE.dinheiroPublico) {
+    return (
+      <EmBreve
+        titulo="Dinheiro público"
+        texto="Quanto a União arrecada, onde gasta, quanto repassa a cada estado e prefeitura e para onde vão as emendas parlamentares, com dados do Portal da Transparência e do Tesouro Nacional. A seção está em revisão e entra no ar em breve."
+      />
+    );
+  }
   return (
     <>
       <header className="mx-auto max-w-6xl px-5 pt-12 md:pt-16">

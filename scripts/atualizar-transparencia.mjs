@@ -340,13 +340,17 @@ async function tesouroMensal(cache, pasta) {
         continue;
       }
       const meses = {};
+      // Há arquivos com os valores em centavos, sem separador decimal (ex.: set/2024).
+      let temDecimal = false;
       await lerCsv({ arquivo }, ";", (f, c) => {
         const uf = f[c["UF"]];
         const mes = `${f[c["ANO"]]}-${String(f[c["Mês"]]).padStart(2, "0")}`;
         if (!SIGLAS.has(uf) || mes < `${PRIMEIRO_ANO}-01`) return;
         const transferencia = f[c["Transferência"]] ?? "";
         const item = f[c["Item transferência"]] ?? "";
-        const valor = pontoDecimal(f[c["1º Decêndio"]]) + pontoDecimal(f[c["2º Decêndio"]]) + pontoDecimal(f[c["3º Decêndio"]]);
+        const decendios = [f[c["1º Decêndio"]], f[c["2º Decêndio"]], f[c["3º Decêndio"]]];
+        if (decendios.some((d) => d?.includes("."))) temDecimal = true;
+        const valor = decendios.reduce((a, d) => a + pontoDecimal(d), 0);
         const grupo = grupoDoTesouro(transferencia, item);
         if (!grupo) {
           const k = `${transferencia} / ${item}`;
@@ -357,6 +361,7 @@ async function tesouroMensal(cache, pasta) {
         const u = (m[uf] ??= {});
         u[grupo] = (u[grupo] ?? 0) + valor;
       });
+      if (!temDecimal) for (const ufs of Object.values(meses)) for (const u of Object.values(ufs)) for (const g of Object.keys(u)) u[g] /= 100;
       // Um mês pode aparecer em mais de um arquivo (republicações): vale o último processado.
       for (const [mes, ufs] of Object.entries(meses)) {
         (cache.tesouro.meses[mes] ??= {})[esfera] = arredondarTudo(ufs);
@@ -398,7 +403,8 @@ async function portalMensal(cache, pasta) {
   for (let a = PRIMEIRO_ANO; a <= ANO_ATUAL; a++)
     for (let m = 1; m <= 12; m++) {
       const chave = `${a}-${String(m).padStart(2, "0")}`;
-      if (new Date(Date.UTC(a, m - 1, 1)) < hoje) meses.push(chave);
+      // Só meses encerrados: o arquivo do mês corrente é parcial.
+      if (new Date(Date.UTC(a, m, 1)) <= hoje) meses.push(chave);
     }
   const jaTem = Object.keys(cache.portal.meses).sort();
   // Refaz os dois últimos meses já baixados, que ainda recebem correções.

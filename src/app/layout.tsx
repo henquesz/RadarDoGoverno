@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Abas } from "@/components/Abas";
 import { Marca } from "@/components/Marca";
 import { ChamadaNewsletter } from "@/components/newsletter/Inscricao";
+import { EM_BREVE } from "@/lib/em-breve";
 import { PortaoTermos } from "@/components/termos/PortaoTermos";
 import { indicadores } from "@/lib/dados";
 import { dataCurta } from "@/lib/formato";
@@ -64,7 +65,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <main className="flex-1">{children}</main>
 
           <footer className="mt-24 border-t border-linha">
-            <ChamadaNewsletter />
+            {!EM_BREVE.newsletter && <ChamadaNewsletter />}
             <div className="mx-auto grid max-w-6xl gap-6 px-5 py-10 text-sm text-ink-2 md:grid-cols-[1fr_auto]">
               <div className="max-w-xl space-y-2">
                 <p className="flex items-center gap-2 font-semibold text-ink">
@@ -82,9 +83,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                   <span className="tabular font-mono text-[13px] text-ink">{dataCurta(indicadores.atualizado_em)}</span>
                 </p>
                 <p className="flex gap-5 md:justify-end">
-                  <Link href="/newsletter" className="link-fino text-ink">
-                    Newsletter
-                  </Link>
+                  {!EM_BREVE.newsletter && (
+                    <Link href="/newsletter" className="link-fino text-ink">
+                      Newsletter
+                    </Link>
+                  )}
                   <Link href="/metodologia" className="link-fino text-ink">
                     Metodologia e fontes
                   </Link>

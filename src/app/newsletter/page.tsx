@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { EmBreve } from "@/components/EmBreve";
 import { FormularioNewsletter } from "@/components/newsletter/Inscricao";
 import { MolduraEmail } from "@/components/newsletter/MolduraEmail";
 import { Secao } from "@/components/Secao";
 import { dataDaPrevia, edicoes } from "@/lib/edicoes";
+import { EM_BREVE } from "@/lib/em-breve";
 import { dataCurta, dataLonga } from "@/lib/formato";
 
 export const metadata: Metadata = {
@@ -13,6 +15,14 @@ export const metadata: Metadata = {
 };
 
 export default function Newsletter() {
+  if (EM_BREVE.newsletter) {
+    return (
+      <EmBreve
+        titulo="Newsletter"
+        texto="Toda semana, por e-mail: o que o governo fez, como votaram a Câmara e o Senado e os números novos da economia, com a fonte de cada informação. As inscrições abrem em breve."
+      />
+    );
+  }
   const ultima = edicoes.at(-1);
   const anteriores = edicoes.slice(0, -1).reverse();
 

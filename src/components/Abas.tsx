@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { EM_BREVE } from "@/lib/em-breve";
 import { caminhoMandato } from "@/lib/mandatos";
 
 const ABAS = [
@@ -9,7 +10,7 @@ const ABAS = [
   { href: caminhoMandato("2023-2026"), rotulo: "Mandato 2023–2026" },
   { href: caminhoMandato("2027-2030"), rotulo: "2027–2030" },
   { href: "/votacoes", rotulo: "Votações" },
-  { href: "/dinheiro-publico", rotulo: "Dinheiro público" },
+  { href: "/dinheiro-publico", rotulo: "Dinheiro público", emBreve: EM_BREVE.dinheiroPublico },
   { href: "/metodologia", rotulo: "Metodologia" },
 ];
 
@@ -31,6 +32,7 @@ export function Abas() {
                 }`}
               >
                 {aba.rotulo}
+                {"emBreve" in aba && aba.emBreve && <span className="ml-1.5 text-[12px] text-muted">em breve</span>}
                 {/* Dentro da caixa do link: fora dela, o menu (que rola na horizontal) ganharia rolagem vertical. */}
                 {ativa && <span aria-hidden className="absolute inset-x-0 bottom-0 h-px bg-ink" />}
               </Link>

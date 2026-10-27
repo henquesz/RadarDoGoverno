@@ -1,5 +1,6 @@
 "use server";
 
+import { EM_BREVE } from "@/lib/em-breve";
 import { VALIDADE_LINK, enderecoDoSite, gerarToken, normalizarEmail, tokenValido } from "@/lib/inscricao";
 import { htmlConfirmacao } from "@/lib/newsletter";
 import { enviarEmail, inscrever, resendConfigurado } from "@/lib/resend";
@@ -14,7 +15,7 @@ export async function pedirInscricao(_: Estado, form: FormData): Promise<Estado>
   // Campo escondido: pessoas não o veem, robôs preenchem. Respondemos como se tivesse dado certo.
   if (form.get("site")) return { ok: true, mensagem: "Enviamos o link de confirmação." };
   if (!email) return { ok: false, mensagem: "Confira o endereço de e-mail." };
-  if (!resendConfigurado()) return { ok: false, mensagem: FORA_DO_AR };
+  if (EM_BREVE.newsletter || !resendConfigurado()) return { ok: false, mensagem: FORA_DO_AR };
 
   try {
     const link = `${enderecoDoSite()}/newsletter/confirmar?email=${encodeURIComponent(email)}&token=${gerarToken(email)}`;
@@ -33,7 +34,7 @@ export async function pedirInscricao(_: Estado, form: FormData): Promise<Estado>
 export async function confirmarInscricao(_: Estado, form: FormData): Promise<Estado> {
   const email = normalizarEmail(form.get("email"));
   const token = String(form.get("token") ?? "");
-  if (!resendConfigurado()) return { ok: false, mensagem: FORA_DO_AR };
+  if (EM_BREVE.newsletter || !resendConfigurado()) return { ok: false, mensagem: FORA_DO_AR };
 
   try {
     if (!email || !tokenValido(email, token)) {

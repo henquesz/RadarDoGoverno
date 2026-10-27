@@ -14,9 +14,16 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { LINK_CANCELAR, htmlDaEdicao, montarEdicao } from "../src/lib/newsletter.ts";
 import { enviarEmail, transmitir } from "../src/lib/resend.ts";
+import { EM_BREVE } from "../src/lib/em-breve.ts";
 
 const args = process.argv.slice(2);
 const enviar = args.includes("--enviar");
+// Newsletter ainda fora do ar: o envio semanal termina sem erro e sem mandar nada.
+// A prévia e o --teste continuam funcionando, para preparar a estreia.
+if (enviar && EM_BREVE.newsletter) {
+  console.log("Newsletter marcada como em breve (src/lib/em-breve.ts): nada foi enviado.");
+  process.exit(0);
+}
 const teste = args.includes("--teste") ? args[args.indexOf("--teste") + 1] : undefined;
 if (args.includes("--teste") && !teste?.includes("@")) sair("Informe o e-mail depois de --teste.");
 
