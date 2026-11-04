@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-01T17:05:25.536Z",
+  "atualizado_em": "2026-11-04T18:32:06.339Z",
   "anos": [
     2023,
     2024,
@@ -8,7 +8,7 @@
   ],
   "orcamento": {
     "2023": {
-      "dados_ate": "2026-10-30",
+      "dados_ate": "2026-11-04",
       "areas": {
         "Legislativa": {
           "inicial": 0,
@@ -193,7 +193,7 @@
       }
     },
     "2024": {
-      "dados_ate": "2026-10-30",
+      "dados_ate": "2026-11-04",
       "areas": {
         "Judiciária": {
           "inicial": 0,
@@ -378,7 +378,7 @@
       }
     },
     "2025": {
-      "dados_ate": "2026-10-30",
+      "dados_ate": "2026-11-04",
       "areas": {
         "Judiciária": {
           "inicial": 100000000,
@@ -392,6 +392,12 @@
           "empenhado": 34324132286.73,
           "pago": 29321594912.62
         },
+        "Previdência social": {
+          "inicial": 1068114104168,
+          "autorizado": 1085115588473,
+          "empenhado": 1084567125134.38,
+          "pago": 1015714968774.63
+        },
         "Outros encargos especiais": {
           "inicial": 377925512451,
           "autorizado": 448049968786,
@@ -403,12 +409,6 @@
           "autorizado": 18502316494,
           "empenhado": 18103225580.01,
           "pago": 14411294473.71
-        },
-        "Previdência social": {
-          "inicial": 1068114104168,
-          "autorizado": 1085115588473,
-          "empenhado": 1084567125134.38,
-          "pago": 1015714968774.63
         },
         "Gestão ambiental": {
           "inicial": 29131364730,
@@ -563,7 +563,7 @@
       }
     },
     "2026": {
-      "dados_ate": "2026-10-30",
+      "dados_ate": "2026-11-04",
       "areas": {
         "Legislativa": {
           "inicial": 0,
@@ -619,6 +619,12 @@
           "empenhado": 20290368122.15,
           "pago": 15970154800.99
         },
+        "Repasses obrigatórios a estados e municípios": {
+          "inicial": 640875716305,
+          "autorizado": 662424433398,
+          "empenhado": 627703797484.08,
+          "pago": 474944816416.6
+        },
         "Assistência social": {
           "inicial": 294080976728,
           "autorizado": 302205220684,
@@ -636,12 +642,6 @@
           "autorizado": 1066780690697,
           "empenhado": 834027851541.99,
           "pago": 827411407023.94
-        },
-        "Repasses obrigatórios a estados e municípios": {
-          "inicial": 640875716305,
-          "autorizado": 662424433398,
-          "empenhado": 627703797484.08,
-          "pago": 474944816416.6
         },
         "Urbanismo": {
           "inicial": 11864331700,
@@ -756,7 +756,7 @@
   },
   "receitas": {
     "2023": {
-      "dados_ate": "2026-10-30",
+      "dados_ate": "2026-11-04",
       "grupos": {
         "Outras receitas": {
           "previsto": 338835592720.8,
@@ -819,7 +819,7 @@
       }
     },
     "2024": {
-      "dados_ate": "2026-10-30",
+      "dados_ate": "2026-11-04",
       "grupos": {
         "Outras receitas": {
           "previsto": 304611599973.12,
@@ -882,7 +882,7 @@
       }
     },
     "2025": {
-      "dados_ate": "2026-10-30",
+      "dados_ate": "2026-11-04",
       "grupos": {
         "Outras receitas": {
           "previsto": 335932396784.38,
@@ -945,45 +945,41 @@
       }
     },
     "2026": {
-      "dados_ate": "2026-10-30",
+      "dados_ate": "2026-11-04",
       "grupos": {
         "Outras receitas": {
           "previsto": 368602697647.66,
-          "arrecadado": 334163236854.96
+          "arrecadado": 342805440090.12
         },
         "Petróleo, dividendos e concessões": {
           "previsto": 224088320577.17,
-          "arrecadado": 176660601445.88
+          "arrecadado": 177445972546.27
         },
         "Contribuições sociais e previdenciárias": {
           "previsto": 1647259167860,
-          "arrecadado": 1256694513238.55
+          "arrecadado": 1257240931780.83
         },
         "Impostos e taxas": {
           "previsto": 1259451279239,
-          "arrecadado": 995298082418.67
+          "arrecadado": 995340053919.54
         },
         "Empréstimos (venda de títulos da dívida)": {
           "previsto": 2818171584351,
-          "arrecadado": 2141273457812.45
+          "arrecadado": 2142783933010.62
         }
       },
       "tributos": {
         "Outros impostos e contribuições": {
           "previsto": 111522871288,
-          "arrecadado": 101877046786.87
+          "arrecadado": 102490182473.47
         },
         "Contribuições à Previdência": {
           "previsto": 812093293118,
-          "arrecadado": 620630265781.81
+          "arrecadado": 620605520138.36
         },
-        "IOF": {
-          "previsto": 103463308009,
-          "arrecadado": 81552374479.07
-        },
-        "Cofins": {
-          "previsto": 423045105780,
-          "arrecadado": 322274880672.39
+        "IPI": {
+          "previsto": 99964835516,
+          "arrecadado": 77269149872.93
         },
         "PIS/Pasep": {
           "previsto": 118588174872,
@@ -993,13 +989,17 @@
           "previsto": 924907477898,
           "arrecadado": 725011345426.43
         },
-        "IPI": {
-          "previsto": 99964835516,
-          "arrecadado": 77269149872.93
-        },
         "CSLL": {
           "previsto": 195585239918,
           "arrecadado": 152727023647.77
+        },
+        "Cofins": {
+          "previsto": 423045105780,
+          "arrecadado": 322274880672.39
+        },
+        "IOF": {
+          "previsto": 103463308009,
+          "arrecadado": 81552374479.07
         },
         "Imposto de Importação": {
           "previsto": 117540140700,
