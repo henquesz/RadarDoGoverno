@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-04T18:32:06.339Z",
+  "atualizado_em": "2026-11-05T18:36:01.000Z",
   "anos": [
     2023,
     2024,
@@ -756,7 +756,7 @@
   },
   "receitas": {
     "2023": {
-      "dados_ate": "2026-11-04",
+      "dados_ate": "2026-11-05",
       "grupos": {
         "Outras receitas": {
           "previsto": 338835592720.8,
@@ -819,7 +819,7 @@
       }
     },
     "2024": {
-      "dados_ate": "2026-11-04",
+      "dados_ate": "2026-11-05",
       "grupos": {
         "Outras receitas": {
           "previsto": 304611599973.12,
@@ -882,7 +882,7 @@
       }
     },
     "2025": {
-      "dados_ate": "2026-11-04",
+      "dados_ate": "2026-11-05",
       "grupos": {
         "Outras receitas": {
           "previsto": 335932396784.38,
@@ -945,57 +945,53 @@
       }
     },
     "2026": {
-      "dados_ate": "2026-11-04",
+      "dados_ate": "2026-11-05",
       "grupos": {
         "Outras receitas": {
           "previsto": 368602697647.66,
-          "arrecadado": 342805440090.12
+          "arrecadado": 343726035238.46
         },
         "Petróleo, dividendos e concessões": {
           "previsto": 224088320577.17,
-          "arrecadado": 177445972546.27
+          "arrecadado": 177878807197.36
         },
         "Contribuições sociais e previdenciárias": {
           "previsto": 1647259167860,
-          "arrecadado": 1257240931780.83
+          "arrecadado": 1257764338129.48
         },
         "Impostos e taxas": {
           "previsto": 1259451279239,
-          "arrecadado": 995340053919.54
+          "arrecadado": 995375562721.59
         },
         "Empréstimos (venda de títulos da dívida)": {
           "previsto": 2818171584351,
-          "arrecadado": 2142783933010.62
+          "arrecadado": 2148660275785.19
         }
       },
       "tributos": {
         "Outros impostos e contribuições": {
           "previsto": 111522871288,
-          "arrecadado": 102490182473.47
+          "arrecadado": 102649519653.75
         },
         "Contribuições à Previdência": {
           "previsto": 812093293118,
-          "arrecadado": 620605520138.36
+          "arrecadado": 621005098108.78
+        },
+        "Cofins": {
+          "previsto": 423045105780,
+          "arrecadado": 322274880672.39
         },
         "IPI": {
           "previsto": 99964835516,
           "arrecadado": 77269149872.93
         },
-        "PIS/Pasep": {
-          "previsto": 118588174872,
-          "arrecadado": 84336170614.19
-        },
-        "Imposto de Renda": {
-          "previsto": 924907477898,
-          "arrecadado": 725011345426.43
-        },
         "CSLL": {
           "previsto": 195585239918,
           "arrecadado": 152727023647.77
         },
-        "Cofins": {
-          "previsto": 423045105780,
-          "arrecadado": 322274880672.39
+        "PIS/Pasep": {
+          "previsto": 118588174872,
+          "arrecadado": 84336170614.19
         },
         "IOF": {
           "previsto": 103463308009,
@@ -1004,6 +1000,10 @@
         "Imposto de Importação": {
           "previsto": 117540140700,
           "arrecadado": 86314338375.75
+        },
+        "Imposto de Renda": {
+          "previsto": 924907477898,
+          "arrecadado": 725011345426.43
         }
       }
     }
