@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-06T17:53:03.411Z",
+  "atualizado_em": "2026-11-07T16:47:34.789Z",
   "anos": [
     2023,
     2024,
@@ -8,7 +8,7 @@
   ],
   "orcamento": {
     "2023": {
-      "dados_ate": "2026-11-04",
+      "dados_ate": "2026-11-07",
       "areas": {
         "Legislativa": {
           "inicial": 0,
@@ -193,7 +193,7 @@
       }
     },
     "2024": {
-      "dados_ate": "2026-11-04",
+      "dados_ate": "2026-11-07",
       "areas": {
         "Judiciária": {
           "inicial": 0,
@@ -378,7 +378,7 @@
       }
     },
     "2025": {
-      "dados_ate": "2026-11-04",
+      "dados_ate": "2026-11-07",
       "areas": {
         "Judiciária": {
           "inicial": 100000000,
@@ -392,12 +392,6 @@
           "empenhado": 34324132286.73,
           "pago": 29321594912.62
         },
-        "Previdência social": {
-          "inicial": 1068114104168,
-          "autorizado": 1085115588473,
-          "empenhado": 1084567125134.38,
-          "pago": 1015714968774.63
-        },
         "Outros encargos especiais": {
           "inicial": 377925512451,
           "autorizado": 448049968786,
@@ -409,6 +403,12 @@
           "autorizado": 18502316494,
           "empenhado": 18103225580.01,
           "pago": 14411294473.71
+        },
+        "Previdência social": {
+          "inicial": 1068114104168,
+          "autorizado": 1085115588473,
+          "empenhado": 1084567125134.38,
+          "pago": 1015714968774.63
         },
         "Gestão ambiental": {
           "inicial": 29131364730,
@@ -563,193 +563,193 @@
       }
     },
     "2026": {
-      "dados_ate": "2026-11-04",
+      "dados_ate": "2026-11-07",
       "areas": {
         "Legislativa": {
           "inicial": 0,
           "autorizado": 0,
           "empenhado": 815934.68,
-          "pago": 485939.24
+          "pago": 493773.47
         },
         "Judiciária": {
           "inicial": 26000,
           "autorizado": 100000000,
-          "empenhado": 122178188.81,
-          "pago": 44925488.8
+          "empenhado": 115305503.82,
+          "pago": 69759030.96
         },
         "Administração": {
           "inicial": 38447583459,
           "autorizado": 38969821958,
-          "empenhado": 33498364862.06,
-          "pago": 23414720540.21
+          "empenhado": 33554787322.18,
+          "pago": 25530143288.55
         },
         "Outros encargos especiais": {
           "inicial": 323061325776,
           "autorizado": 458774427757,
-          "empenhado": 255959102497.18,
-          "pago": 208623203384.81
+          "empenhado": 257824496214.4,
+          "pago": 212823133983.05
         },
         "Segurança pública": {
           "inicial": 19760970902,
           "autorizado": 21800102682,
-          "empenhado": 18939150638.52,
-          "pago": 11851204485.27
+          "empenhado": 19098061977.08,
+          "pago": 12603621800.43
         },
         "Direitos da cidadania": {
           "inicial": 2906685547,
           "autorizado": 3122414211,
-          "empenhado": 2201104142.95,
-          "pago": 1298175143.02
+          "empenhado": 2260184844.03,
+          "pago": 1361294262.36
         },
         "Previdência social": {
           "inicial": 1175978933351,
           "autorizado": 1172752754420,
-          "empenhado": 1017291613296.91,
-          "pago": 900980219789.06
+          "empenhado": 1016442620328.54,
+          "pago": 963748807607.41
         },
         "Agricultura": {
           "inicial": 36408680136,
           "autorizado": 38086918799,
-          "empenhado": 35269607180.61,
-          "pago": 24973474031.58
+          "empenhado": 35291581767.88,
+          "pago": 25417713667.5
         },
         "Ciência e Tecnologia": {
           "inicial": 21876743924,
           "autorizado": 31248745071,
-          "empenhado": 20290368122.15,
-          "pago": 15970154800.99
-        },
-        "Repasses obrigatórios a estados e municípios": {
-          "inicial": 640875716305,
-          "autorizado": 662424433398,
-          "empenhado": 627703797484.08,
-          "pago": 474944816416.6
+          "empenhado": 21199044110.63,
+          "pago": 17627763699.93
         },
         "Assistência social": {
           "inicial": 294080976728,
           "autorizado": 302205220684,
-          "empenhado": 257908800317.53,
-          "pago": 244473847907.94
+          "empenhado": 258205103606.66,
+          "pago": 250060045462.42
         },
         "Rolagem da dívida": {
           "inicial": 1770172522774,
           "autorizado": 1760326522774,
           "empenhado": 1533443070267.63,
-          "pago": 1500204605650.26
+          "pago": 1504103552288.37
         },
         "Juros e amortização da dívida": {
           "inicial": 1056934690697,
           "autorizado": 1066780690697,
-          "empenhado": 834027851541.99,
-          "pago": 827411407023.94
+          "empenhado": 834047147936.92,
+          "pago": 827937759941.49
+        },
+        "Repasses obrigatórios a estados e municípios": {
+          "inicial": 640875716305,
+          "autorizado": 662424433398,
+          "empenhado": 628293555035.25,
+          "pago": 476779142122.39
         },
         "Urbanismo": {
           "inicial": 11864331700,
           "autorizado": 10410872060,
-          "empenhado": 7391406826.63,
-          "pago": 1989197101.62
+          "empenhado": 7437189711.9,
+          "pago": 2080003190.61
         },
         "Comércio e serviços": {
           "inicial": 7285313189,
           "autorizado": 6899630021,
-          "empenhado": 4020466811.87,
-          "pago": 1576842872.2
+          "empenhado": 4670658346.53,
+          "pago": 1587595511.85
         },
         "Educação": {
           "inicial": 212394584519,
           "autorizado": 218139464187,
-          "empenhado": 204494928519,
-          "pago": 143389871210.14
+          "empenhado": 204992208764.56,
+          "pago": 155485068880.35
         },
         "Indústria": {
           "inicial": 2815787726,
           "autorizado": 3297858473,
-          "empenhado": 2569523934.07,
-          "pago": 2127779331.92
+          "empenhado": 2612105554.64,
+          "pago": 2279305580.09
         },
         "Energia": {
           "inicial": 1878722458,
           "autorizado": 1900911302,
-          "empenhado": 1656264671.95,
-          "pago": 1174900068.64
+          "empenhado": 1664079126.96,
+          "pago": 1260918267.51
         },
         "Gestão ambiental": {
           "inicial": 48765562670,
           "autorizado": 49562625836,
-          "empenhado": 41738777200.96,
-          "pago": 33750326325.76
+          "empenhado": 48228641462.97,
+          "pago": 33968024172.97
         },
         "Relações exteriores": {
           "inicial": 5007050754,
           "autorizado": 4772756113,
-          "empenhado": 3771734545.3,
-          "pago": 3437287325.21
+          "empenhado": 3989382268.7,
+          "pago": 3698492704.85
         },
         "Saúde": {
           "inicial": 251843504995,
           "autorizado": 256280649747,
-          "empenhado": 221023427113.91,
-          "pago": 189368872102.22
+          "empenhado": 226046571488.14,
+          "pago": 194246830338.03
         },
         "Transporte": {
           "inicial": 18458377491,
           "autorizado": 18926214871,
-          "empenhado": 16497827396.26,
-          "pago": 10357122552.08
+          "empenhado": 16553567201.71,
+          "pago": 11114055751.29
         },
         "Trabalho": {
           "inicial": 122917597784,
           "autorizado": 128992135802,
-          "empenhado": 107623940163.07,
-          "pago": 106967017672.22
+          "empenhado": 109425623386.87,
+          "pago": 108848164610.36
         },
         "Comunicações": {
           "inicial": 3665665256,
           "autorizado": 3939233377,
-          "empenhado": 2470300320.98,
-          "pago": 836479835.98
+          "empenhado": 2475260001.25,
+          "pago": 888445015.13
         },
         "Cultura": {
           "inicial": 3383720413,
           "autorizado": 3743659671,
-          "empenhado": 3153237933.69,
-          "pago": 2080244323.76
+          "empenhado": 3183499770.21,
+          "pago": 2130359193.92
         },
         "Defesa nacional": {
           "inicial": 103797575398,
           "autorizado": 107214852173,
-          "empenhado": 95353310556.34,
-          "pago": 68782142524.15
+          "empenhado": 95751072325.62,
+          "pago": 74385346635.04
         },
         "Organização agrária": {
           "inicial": 5554581438,
           "autorizado": 6300364192,
-          "empenhado": 5664706982.86,
-          "pago": 4187934200.59
+          "empenhado": 5683474714.29,
+          "pago": 4326573626.44
         },
         "Desporto e lazer": {
           "inicial": 1930271566,
           "autorizado": 1986155040,
-          "empenhado": 1654997029.93,
-          "pago": 488309766.81
+          "empenhado": 1665960110.86,
+          "pago": 507331597.9
         },
         "Saneamento": {
           "inicial": 1311665630,
           "autorizado": 1415235558,
-          "empenhado": 987665329.97,
-          "pago": 381486318.5
+          "empenhado": 1017156900.62,
+          "pago": 427738803.57
         },
         "Habitação": {
           "inicial": 907185012,
           "autorizado": 3793023798,
-          "empenhado": 2318250132.54,
-          "pago": 1764990997.74
+          "empenhado": 2318641627.97,
+          "pago": 1769787325.99
         },
         "Essencial à justiça": {
           "inicial": 4009989047,
           "autorizado": 4144611596,
-          "empenhado": 4012969906.42,
-          "pago": 2822252503.65
+          "empenhado": 4014756997.81,
+          "pago": 3062940530.19
         }
       }
     }
