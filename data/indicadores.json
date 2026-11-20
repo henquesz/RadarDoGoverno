@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-19T19:24:24.227Z",
+  "atualizado_em": "2026-11-20T18:59:38.219Z",
   "series": {
     "pib_crescimento": {
       "id": "pib_crescimento",
@@ -9,7 +9,7 @@
       "periodicidade": "anual",
       "fonte": "IBGE, Contas Nacionais (série 7326 do SGS/Banco Central)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.7326/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-11-19T19:24:24.227Z",
+      "baixado_em": "2026-11-20T18:59:38.219Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -37,7 +37,7 @@
       "periodicidade": "mensal",
       "fonte": "Banco Central (série 24364 do SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-11-19T19:24:24.227Z",
+      "baixado_em": "2026-11-20T18:59:38.219Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -277,7 +277,7 @@
       "periodicidade": "mensal",
       "fonte": "Banco Central (série 4382 do SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-11-19T19:24:24.227Z",
+      "baixado_em": "2026-11-20T18:59:38.219Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -521,7 +521,7 @@
       "periodicidade": "mensal",
       "fonte": "IBGE (série 13522 do SGS/Banco Central)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-11-19T19:24:24.227Z",
+      "baixado_em": "2026-11-20T18:59:38.219Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -765,7 +765,7 @@
       "periodicidade": "mensal",
       "fonte": "IBGE (série 433 do SGS/Banco Central)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-11-19T19:24:24.227Z",
+      "baixado_em": "2026-11-20T18:59:38.219Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -1009,7 +1009,7 @@
       "periodicidade": "mensal",
       "fonte": "IBGE, PNAD Contínua (série 24369 do SGS/Banco Central)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-11-19T19:24:24.227Z",
+      "baixado_em": "2026-11-20T18:59:38.219Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -1249,7 +1249,7 @@
       "periodicidade": "mensal",
       "fonte": "Banco Central, Estatísticas fiscais (série 13762 do SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-11-19T19:24:24.227Z",
+      "baixado_em": "2026-11-20T18:59:38.219Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -1489,7 +1489,7 @@
       "periodicidade": "mensal",
       "fonte": "Banco Central, Estatísticas fiscais (série 4513 do SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-11-19T19:24:24.227Z",
+      "baixado_em": "2026-11-20T18:59:38.219Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -1729,7 +1729,7 @@
       "periodicidade": "mensal",
       "fonte": "Banco Central, Estatísticas fiscais (série 5793 do SGS, sinal invertido)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-11-19T19:24:24.227Z",
+      "baixado_em": "2026-11-20T18:59:38.219Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -1969,7 +1969,7 @@
       "periodicidade": "mensal",
       "fonte": "Banco Central (série 4189 do SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4189/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-11-19T19:24:24.227Z",
+      "baixado_em": "2026-11-20T18:59:38.219Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -2213,7 +2213,7 @@
       "periodicidade": "mensal",
       "fonte": "Banco Central (série 3698 do SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3698/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-11-19T19:24:24.227Z",
+      "baixado_em": "2026-11-20T18:59:38.219Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -2457,7 +2457,7 @@
       "periodicidade": "mensal",
       "fonte": "Banco Central (série 1619 do SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1619/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-11-19T19:24:24.227Z",
+      "baixado_em": "2026-11-20T18:59:38.219Z",
       "dados": [
         {
           "data": "2022-01-01",
