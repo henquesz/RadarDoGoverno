@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-20T19:00:13.895Z",
+  "atualizado_em": "2026-11-23T22:29:53.117Z",
   "proposicoes": [
     {
       "id": "reforma-tributaria",
@@ -35410,8 +35410,8 @@
                 { "lideranca": "Governo", "voto": "Não" },
                 { "lideranca": "PT", "voto": "Não" },
                 { "lideranca": "PSB", "voto": "Não" },
-                { "lideranca": "PP", "voto": "Liberado" },
                 { "lideranca": "PL", "voto": "Sim" },
+                { "lideranca": "PP", "voto": "Liberado" },
                 { "lideranca": "Republica", "voto": "Sim" },
                 { "lideranca": "MDB", "voto": "Não" }
               ],

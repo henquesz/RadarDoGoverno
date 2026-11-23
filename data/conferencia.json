@@ -1,25 +1,25 @@
 {
   "series": {
     "ipca_12m": {
-      "conferido_em": "2026-11-20T19:02:00.522Z",
+      "conferido_em": "2026-11-23T22:33:19.363Z",
       "fonte": "IBGE, tabela 1737 do Sidra",
       "url": "https://sidra.ibge.gov.br/tabela/1737",
       "pontos": 58
     },
     "ipca_mensal": {
-      "conferido_em": "2026-11-20T19:02:00.769Z",
+      "conferido_em": "2026-11-23T22:33:19.603Z",
       "fonte": "IBGE, tabela 1737 do Sidra",
       "url": "https://sidra.ibge.gov.br/tabela/1737",
       "pontos": 58
     },
     "desemprego": {
-      "conferido_em": "2026-11-20T19:02:01.001Z",
+      "conferido_em": "2026-11-23T22:33:20.006Z",
       "fonte": "IBGE, tabela 6381 do Sidra",
       "url": "https://sidra.ibge.gov.br/tabela/6381",
       "pontos": 57
     },
     "pib_crescimento": {
-      "conferido_em": "2026-11-20T19:02:01.454Z",
+      "conferido_em": "2026-11-23T22:33:20.295Z",
       "fonte": "IBGE, tabela 5932 do Sidra",
       "url": "https://sidra.ibge.gov.br/tabela/5932",
       "pontos": 4
