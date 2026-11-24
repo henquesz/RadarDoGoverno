@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-23T22:30:47.648Z",
+  "atualizado_em": "2026-11-24T21:03:06.370Z",
   "anos": [
     2023,
     2024,
@@ -8,7 +8,7 @@
   ],
   "orcamento": {
     "2023": {
-      "dados_ate": "2026-11-20",
+      "dados_ate": "2026-11-24",
       "areas": {
         "Legislativa": {
           "inicial": 0,
@@ -70,17 +70,17 @@
           "empenhado": 504087919811.94,
           "pago": 476491327599.21
         },
-        "Juros e amortização da dívida": {
-          "inicial": 559998921046,
-          "autorizado": 693837166574,
-          "empenhado": 427784047336.43,
-          "pago": 427778127547
-        },
         "Comércio e serviços": {
           "inicial": 4690650282,
           "autorizado": 4507352358,
           "empenhado": 4180789425.74,
           "pago": 2081911519.93
+        },
+        "Juros e amortização da dívida": {
+          "inicial": 559998921046,
+          "autorizado": 693837166574,
+          "empenhado": 427784047336.43,
+          "pago": 427778127547
         },
         "Indústria": {
           "inicial": 2111703037,
@@ -193,7 +193,7 @@
       }
     },
     "2024": {
-      "dados_ate": "2026-11-20",
+      "dados_ate": "2026-11-24",
       "areas": {
         "Judiciária": {
           "inicial": 0,
@@ -378,7 +378,7 @@
       }
     },
     "2025": {
-      "dados_ate": "2026-11-20",
+      "dados_ate": "2026-11-24",
       "areas": {
         "Judiciária": {
           "inicial": 100000000,
@@ -563,7 +563,7 @@
       }
     },
     "2026": {
-      "dados_ate": "2026-11-20",
+      "dados_ate": "2026-11-24",
       "areas": {
         "Legislativa": {
           "inicial": 0,
@@ -579,25 +579,25 @@
         },
         "Administração": {
           "inicial": 38447583459,
-          "autorizado": 38969821958,
+          "autorizado": 38683086103,
           "empenhado": 33981940674.33,
           "pago": 26183297216.89
         },
         "Outros encargos especiais": {
           "inicial": 323061325776,
-          "autorizado": 458774426898,
+          "autorizado": 460038588684,
           "empenhado": 267865658003.82,
           "pago": 221815511596.53
         },
         "Segurança pública": {
           "inicial": 19760970902,
-          "autorizado": 21800102682,
+          "autorizado": 21943031955,
           "empenhado": 19214062566.14,
           "pago": 13194439014.22
         },
         "Direitos da cidadania": {
           "inicial": 2906685547,
-          "autorizado": 3122414211,
+          "autorizado": 3114038826,
           "empenhado": 2351624245.49,
           "pago": 1457020392.43
         },
@@ -609,21 +609,15 @@
         },
         "Agricultura": {
           "inicial": 36408680136,
-          "autorizado": 38086918799,
+          "autorizado": 38088488307,
           "empenhado": 35391054993.52,
           "pago": 26927717265.19
         },
         "Ciência e Tecnologia": {
           "inicial": 21876743924,
-          "autorizado": 31248745071,
+          "autorizado": 31261931202,
           "empenhado": 29537714073.93,
           "pago": 18102859625.58
-        },
-        "Assistência social": {
-          "inicial": 294080976728,
-          "autorizado": 302205220684,
-          "empenhado": 293727450800.68,
-          "pago": 266850957118.53
         },
         "Repasses obrigatórios a estados e municípios": {
           "inicial": 640875716305,
@@ -631,9 +625,15 @@
           "empenhado": 633231378973.87,
           "pago": 526698826994.68
         },
+        "Assistência social": {
+          "inicial": 294080976728,
+          "autorizado": 302205220684,
+          "empenhado": 293727450800.68,
+          "pago": 266850957118.53
+        },
         "Urbanismo": {
           "inicial": 11864331700,
-          "autorizado": 10410872060,
+          "autorizado": 10396258918,
           "empenhado": 7622131651.46,
           "pago": 2216426886.79
         },
@@ -651,31 +651,31 @@
         },
         "Comércio e serviços": {
           "inicial": 7285313189,
-          "autorizado": 6899630021,
+          "autorizado": 7035474480,
           "empenhado": 4683996599.54,
           "pago": 1610188575.81
         },
         "Educação": {
           "inicial": 212394584519,
-          "autorizado": 218239464187,
+          "autorizado": 218112278209,
           "empenhado": 206596085784.99,
           "pago": 158896660371.17
         },
         "Indústria": {
           "inicial": 2815787726,
-          "autorizado": 3297858473,
+          "autorizado": 3298638473,
           "empenhado": 2668825787.47,
           "pago": 2356101093.35
         },
         "Energia": {
           "inicial": 1878722458,
-          "autorizado": 1900912161,
+          "autorizado": 1905117683,
           "empenhado": 1672212290.17,
           "pago": 1307654441.94
         },
         "Gestão ambiental": {
           "inicial": 48765562670,
-          "autorizado": 49562625836,
+          "autorizado": 49565883339,
           "empenhado": 48262998087.87,
           "pago": 34962635077
         },
@@ -687,13 +687,13 @@
         },
         "Saúde": {
           "inicial": 251843504995,
-          "autorizado": 256180649747,
+          "autorizado": 256134849747,
           "empenhado": 228848733962.18,
           "pago": 205713108871.67
         },
         "Transporte": {
           "inicial": 18458377491,
-          "autorizado": 18926214871,
+          "autorizado": 18913134871,
           "empenhado": 16677702297.02,
           "pago": 11526733627.4
         },
@@ -711,7 +711,7 @@
         },
         "Cultura": {
           "inicial": 3383720413,
-          "autorizado": 3743659671,
+          "autorizado": 3743028038,
           "empenhado": 3287573562.48,
           "pago": 2177734130.82
         },
@@ -756,7 +756,7 @@
   },
   "receitas": {
     "2023": {
-      "dados_ate": "2026-11-20",
+      "dados_ate": "2026-11-24",
       "grupos": {
         "Outras receitas": {
           "previsto": 338835592720.8,
@@ -819,7 +819,7 @@
       }
     },
     "2024": {
-      "dados_ate": "2026-11-20",
+      "dados_ate": "2026-11-24",
       "grupos": {
         "Outras receitas": {
           "previsto": 304611599973.12,
@@ -882,7 +882,7 @@
       }
     },
     "2025": {
-      "dados_ate": "2026-11-20",
+      "dados_ate": "2026-11-24",
       "grupos": {
         "Outras receitas": {
           "previsto": 335932396784.38,
@@ -945,41 +945,37 @@
       }
     },
     "2026": {
-      "dados_ate": "2026-11-20",
+      "dados_ate": "2026-11-24",
       "grupos": {
         "Outras receitas": {
           "previsto": 368602697647.66,
-          "arrecadado": 362621661963.93
+          "arrecadado": 367332518759.77
         },
         "Petróleo, dividendos e concessões": {
           "previsto": 224088320577.17,
-          "arrecadado": 200570312144.02
+          "arrecadado": 200602337303.01
         },
         "Contribuições sociais e previdenciárias": {
           "previsto": 1647259167860,
-          "arrecadado": 1320317559056.7
+          "arrecadado": 1320315643772.44
         },
         "Impostos e taxas": {
           "previsto": 1259451279239,
-          "arrecadado": 1084650624197.57
+          "arrecadado": 1084728173288.79
         },
         "Empréstimos (venda de títulos da dívida)": {
           "previsto": 2818171584351,
-          "arrecadado": 2208997368702.18
+          "arrecadado": 2209813546513.66
         }
       },
       "tributos": {
         "Outros impostos e contribuições": {
           "previsto": 111522871288,
-          "arrecadado": 108222272961.97
+          "arrecadado": 108301356430.95
         },
         "Contribuições à Previdência": {
           "previsto": 812093293118,
-          "arrecadado": 630411926481.34
-        },
-        "PIS/Pasep": {
-          "previsto": 118588174872,
-          "arrecadado": 91041152319.71
+          "arrecadado": 630408476819.32
         },
         "Imposto de Renda": {
           "previsto": 924907477898,
@@ -992,6 +988,10 @@
         "Cofins": {
           "previsto": 423045105780,
           "arrecadado": 342686057404.23
+        },
+        "PIS/Pasep": {
+          "previsto": 118588174872,
+          "arrecadado": 91041152319.71
         },
         "IPI": {
           "previsto": 99964835516,
