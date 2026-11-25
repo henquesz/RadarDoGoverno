@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-24T21:03:06.370Z",
+  "atualizado_em": "2026-11-25T20:25:52.934Z",
   "anos": [
     2023,
     2024,
@@ -756,7 +756,7 @@
   },
   "receitas": {
     "2023": {
-      "dados_ate": "2026-11-24",
+      "dados_ate": "2026-11-25",
       "grupos": {
         "Outras receitas": {
           "previsto": 338835592720.8,
@@ -819,7 +819,7 @@
       }
     },
     "2024": {
-      "dados_ate": "2026-11-24",
+      "dados_ate": "2026-11-25",
       "grupos": {
         "Outras receitas": {
           "previsto": 304611599973.12,
@@ -882,7 +882,7 @@
       }
     },
     "2025": {
-      "dados_ate": "2026-11-24",
+      "dados_ate": "2026-11-25",
       "grupos": {
         "Outras receitas": {
           "previsto": 335932396784.38,
@@ -945,41 +945,37 @@
       }
     },
     "2026": {
-      "dados_ate": "2026-11-24",
+      "dados_ate": "2026-11-25",
       "grupos": {
         "Outras receitas": {
           "previsto": 368602697647.66,
-          "arrecadado": 367332518759.77
+          "arrecadado": 367411736443.97
         },
         "Petróleo, dividendos e concessões": {
           "previsto": 224088320577.17,
-          "arrecadado": 200602337303.01
+          "arrecadado": 203126436715.19
         },
         "Contribuições sociais e previdenciárias": {
           "previsto": 1647259167860,
-          "arrecadado": 1320315643772.44
+          "arrecadado": 1320313317698.75
         },
         "Impostos e taxas": {
           "previsto": 1259451279239,
-          "arrecadado": 1084728173288.79
+          "arrecadado": 1084728232713.44
         },
         "Empréstimos (venda de títulos da dívida)": {
           "previsto": 2818171584351,
-          "arrecadado": 2209813546513.66
+          "arrecadado": 2226379386860.07
         }
       },
       "tributos": {
         "Outros impostos e contribuições": {
           "previsto": 111522871288,
-          "arrecadado": 108301356430.95
+          "arrecadado": 108301500528.14
         },
         "Contribuições à Previdência": {
           "previsto": 812093293118,
-          "arrecadado": 630408476819.32
-        },
-        "Imposto de Renda": {
-          "previsto": 924907477898,
-          "arrecadado": 789348078321.53
+          "arrecadado": 630406066073.09
         },
         "CSLL": {
           "previsto": 195585239918,
@@ -989,13 +985,17 @@
           "previsto": 423045105780,
           "arrecadado": 342686057404.23
         },
+        "IPI": {
+          "previsto": 99964835516,
+          "arrecadado": 86785840125.68
+        },
         "PIS/Pasep": {
           "previsto": 118588174872,
           "arrecadado": 91041152319.71
         },
-        "IPI": {
-          "previsto": 99964835516,
-          "arrecadado": 86785840125.68
+        "Imposto de Renda": {
+          "previsto": 924907477898,
+          "arrecadado": 789348078321.53
         },
         "Imposto de Importação": {
           "previsto": 117540140700,
@@ -1009,17 +1009,17 @@
     }
   },
   "emendas": {
-    "dados_ate": "2026-11-23",
+    "dados_ate": "2026-11-24",
     "por_ano": {
       "2023": {
         "total": {
           "destinado": 35378587143.84,
-          "entregue": 30699790469.14
+          "entregue": 30707803577.07
         },
         "tipos": {
           "Individual: com finalidade definida": {
             "destinado": 13808367089.24,
-            "entregue": 13068236724.29
+            "entregue": 13072916940.1
           },
           "Individual: transferência especial (“emenda Pix”)": {
             "destinado": 7078911815,
@@ -1027,17 +1027,17 @@
           },
           "De bancada estadual": {
             "destinado": 7620003818.37,
-            "entregue": 6518208302.85
+            "entregue": 6519026339.44
           },
           "De comissão": {
             "destinado": 6871304421.23,
-            "entregue": 4034433627
+            "entregue": 4036948482.53
           }
         },
         "areas": {
           "Saúde": {
             "destinado": 14717685042.19,
-            "entregue": 14050262853.09
+            "entregue": 14053144461.34
           },
           "Encargos especiais": {
             "destinado": 7220023396,
@@ -1061,7 +1061,7 @@
           },
           "Educação": {
             "destinado": 1445121326.82,
-            "entregue": 1217531692.55
+            "entregue": 1217604528.12
           },
           "Cultura": {
             "destinado": 204032590.65,
@@ -1069,7 +1069,7 @@
           },
           "Agricultura": {
             "destinado": 3613683325.46,
-            "entregue": 2492363133.72
+            "entregue": 2494301353.83
           },
           "Urbanismo": {
             "destinado": 3428704268.31,
@@ -1081,7 +1081,7 @@
           },
           "Defesa nacional": {
             "destinado": 711826500.03,
-            "entregue": 459932728.29
+            "entregue": 463053172.29
           },
           "Gestão ambiental": {
             "destinado": 80042124.38,
@@ -1135,7 +1135,7 @@
         "ufs": {
           "BA": {
             "destinado": 1683430029.54,
-            "entregue": 1635506512.83
+            "entregue": 1635508630.83
           },
           "SP": {
             "destinado": 2614086308.17,
@@ -1147,15 +1147,15 @@
           },
           "RO": {
             "destinado": 582076220.81,
-            "entregue": 482580157.22
+            "entregue": 482587073.22
           },
           "PR": {
             "destinado": 1304259702.75,
-            "entregue": 1213420930.21
+            "entregue": 1216200242.16
           },
           "nacional": {
             "destinado": 7958741537.25,
-            "entregue": 5110018822.59
+            "entregue": 5112558420.41
           },
           "GO": {
             "destinado": 936216104.62,
@@ -1167,11 +1167,11 @@
           },
           "RS": {
             "destinado": 1300424190.98,
-            "entregue": 1233699297.14
+            "entregue": 1233758633.59
           },
           "PB": {
             "destinado": 844859363.43,
-            "entregue": 818541497.54
+            "entregue": 819352618.07
           },
           "PA": {
             "destinado": 967657450.5,
@@ -1183,11 +1183,11 @@
           },
           "AC": {
             "destinado": 622103959.41,
-            "entregue": 483867121.34
+            "entregue": 485587565.34
           },
           "RJ": {
             "destinado": 1784480565.28,
-            "entregue": 1673889020.64
+            "entregue": 1673895603.76
           },
           "SE": {
             "destinado": 660358670.39,
@@ -1207,7 +1207,7 @@
           },
           "SC": {
             "destinado": 936478607.03,
-            "entregue": 906866732.11
+            "entregue": 906866732.17
           },
           "AL": {
             "destinado": 705012746.69,
@@ -1243,19 +1243,19 @@
           },
           "RN": {
             "destinado": 694011844.66,
-            "entregue": 661215056.67
+            "entregue": 661302736.67
           }
         }
       },
       "2024": {
         "total": {
           "destinado": 44814360915.47,
-          "entregue": 40330877303.75
+          "entregue": 40357518766.22
         },
         "tipos": {
           "Individual: com finalidade definida": {
             "destinado": 16994412388.94,
-            "entregue": 16029951540.3
+            "entregue": 16034620842.97
           },
           "Individual: transferência especial (“emenda Pix”)": {
             "destinado": 7682452727,
@@ -1263,17 +1263,17 @@
           },
           "De bancada estadual": {
             "destinado": 8403275861.04,
-            "entregue": 6763190063.47
+            "entregue": 6763565007.27
           },
           "De comissão": {
             "destinado": 11734219938.49,
-            "entregue": 9855282972.98
+            "entregue": 9876880188.98
           }
         },
         "areas": {
           "Saúde": {
             "destinado": 23918372913.01,
-            "entregue": 23409111439.52
+            "entregue": 23413502448.14
           },
           "Encargos especiais": {
             "destinado": 7850555130,
@@ -1281,7 +1281,7 @@
           },
           "Educação": {
             "destinado": 1483927663.93,
-            "entregue": 1203371904
+            "entregue": 1203622607.47
           },
           "Assistência social": {
             "destinado": 911590161.46,
@@ -1305,7 +1305,7 @@
           },
           "Urbanismo": {
             "destinado": 1708756159.03,
-            "entregue": 1157007736.44
+            "entregue": 1157304591.33
           },
           "Ciência e Tecnologia": {
             "destinado": 67286817.03,
@@ -1317,7 +1317,7 @@
           },
           "Organização agrária": {
             "destinado": 201773061.91,
-            "entregue": 155583796.39
+            "entregue": 155725450.19
           },
           "Previdência social": {
             "destinado": 11705230,
@@ -1349,7 +1349,7 @@
           },
           "Múltiplo": {
             "destinado": 2767968600.85,
-            "entregue": 2071430835.77
+            "entregue": 2092992077.46
           },
           "Indústria": {
             "destinado": 37699458,
@@ -1383,7 +1383,7 @@
           },
           "nacional": {
             "destinado": 13607079630.35,
-            "entregue": 11445112381.47
+            "entregue": 11467717385.5
           },
           "AM": {
             "destinado": 824498010.88,
@@ -1391,11 +1391,11 @@
           },
           "SP": {
             "destinado": 3053988157.87,
-            "entregue": 2900649298.53
+            "entregue": 2900724575.53
           },
           "BA": {
             "destinado": 1966093181.77,
-            "entregue": 1888695582.61
+            "entregue": 1888701045.68
           },
           "GO": {
             "destinado": 1152357446.78,
@@ -1403,11 +1403,11 @@
           },
           "MG": {
             "destinado": 2312022836.78,
-            "entregue": 2228436775.43
+            "entregue": 2228437660.32
           },
           "RS": {
             "destinado": 1638820327.75,
-            "entregue": 1560765569.61
+            "entregue": 1560925654.88
           },
           "PB": {
             "destinado": 888862829.99,
@@ -1415,11 +1415,11 @@
           },
           "PA": {
             "destinado": 1165837659.93,
-            "entregue": 1151776453.86
+            "entregue": 1151842282
           },
           "CE": {
             "destinado": 1292945125.3,
-            "entregue": 1261746641.56
+            "entregue": 1263549665.49
           },
           "AC": {
             "destinado": 797099244.78,
@@ -1435,7 +1435,7 @@
           },
           "SE": {
             "destinado": 677958409.54,
-            "entregue": 604211410.9
+            "entregue": 604214195.78
           },
           "TO": {
             "destinado": 759157952.25,
@@ -1447,11 +1447,11 @@
           },
           "PR": {
             "destinado": 1426950383.95,
-            "entregue": 1384989575.89
+            "entregue": 1385516400.98
           },
           "RJ": {
             "destinado": 1938068668.03,
-            "entregue": 1768490297.25
+            "entregue": 1768921976.52
           },
           "MA": {
             "destinado": 1199584642.53,
@@ -1459,11 +1459,11 @@
           },
           "ES": {
             "destinado": 869940101.63,
-            "entregue": 791559017.36
+            "entregue": 791814590.58
           },
           "SC": {
             "destinado": 1016152041.33,
-            "entregue": 944632405.49
+            "entregue": 945273816.33
           },
           "PE": {
             "destinado": 1408601755.16,
@@ -1475,7 +1475,7 @@
           },
           "RO": {
             "destinado": 716498941.32,
-            "entregue": 603710985.3
+            "entregue": 603765032.34
           },
           "MS": {
             "destinado": 731279648.21,
@@ -1483,45 +1483,45 @@
           },
           "RN": {
             "destinado": 809878906.8,
-            "entregue": 748349781.15
+            "entregue": 748363356.95
           }
         }
       },
       "2025": {
         "total": {
           "destinado": 47076757626.89,
-          "entregue": 38046981653.96
+          "entregue": 38080189035.4
         },
         "tipos": {
           "Individual: transferência especial (“emenda Pix”)": {
             "destinado": 6965791192.24,
-            "entregue": 6930010613.11
+            "entregue": 6930018668.71
           },
           "Individual: com finalidade definida": {
             "destinado": 17309511236.85,
-            "entregue": 15757955735.29
+            "entregue": 15766215485.28
           },
           "De bancada estadual": {
             "destinado": 11553471969.45,
-            "entregue": 8370000241.01
+            "entregue": 8374021655.63
           },
           "De comissão": {
             "destinado": 11247983228.35,
-            "entregue": 6989015064.55
+            "entregue": 7009933225.78
           }
         },
         "areas": {
           "Encargos especiais": {
             "destinado": 7203133685.24,
-            "entregue": 7166674873.11
+            "entregue": 7166682928.71
           },
           "Saúde": {
             "destinado": 25647222980.37,
-            "entregue": 24782131487.93
+            "entregue": 24784694025.68
           },
           "Direitos da cidadania": {
             "destinado": 264917355.04,
-            "entregue": 198781103.01
+            "entregue": 198800703.01
           },
           "Desporto e lazer": {
             "destinado": 1645258464.82,
@@ -1529,19 +1529,19 @@
           },
           "Assistência social": {
             "destinado": 825883129.69,
-            "entregue": 787463351.67
+            "entregue": 787506180.44
           },
           "Defesa nacional": {
             "destinado": 214390362.77,
-            "entregue": 156498745.69
+            "entregue": 156504809.12
           },
           "Urbanismo": {
             "destinado": 4735351950.92,
-            "entregue": 1236639382.75
+            "entregue": 1262808113.76
           },
           "Segurança pública": {
             "destinado": 639539417.16,
-            "entregue": 229497917.73
+            "entregue": 231700572.62
           },
           "Cultura": {
             "destinado": 306317473.31,
@@ -1553,11 +1553,11 @@
           },
           "Educação": {
             "destinado": 1602255410.95,
-            "entregue": 998927966.35
+            "entregue": 1000007453.75
           },
           "Agricultura": {
             "destinado": 1842816079.15,
-            "entregue": 774918056.03
+            "entregue": 775625478.62
           },
           "Trabalho": {
             "destinado": 66637863.15,
@@ -1581,7 +1581,7 @@
           },
           "Comércio e serviços": {
             "destinado": 1534575260.3,
-            "entregue": 292246445.94
+            "entregue": 292656445.94
           },
           "Comunicações": {
             "destinado": 22539589,
@@ -1623,35 +1623,35 @@
           },
           "SP": {
             "destinado": 3130257854.17,
-            "entregue": 2740304190.03
+            "entregue": 2740812435.07
           },
           "nacional": {
             "destinado": 12390809466.54,
-            "entregue": 7961944957.55
+            "entregue": 7984425677.02
           },
           "BA": {
             "destinado": 2060142165.82,
-            "entregue": 1812916999.98
+            "entregue": 1817015105.88
           },
           "GO": {
             "destinado": 1292923360.62,
-            "entregue": 1129611723.24
+            "entregue": 1129621229.07
           },
           "MG": {
             "destinado": 2531570102.05,
-            "entregue": 2333482507.32
+            "entregue": 2334880871.88
           },
           "RS": {
             "destinado": 1724574271.28,
-            "entregue": 1543438038.18
+            "entregue": 1543911310.42
           },
           "PB": {
             "destinado": 1065030111.51,
-            "entregue": 923927107.53
+            "entregue": 923948157.53
           },
           "PA": {
             "destinado": 1259682634.58,
-            "entregue": 1241189151.73
+            "entregue": 1242333900.5
           },
           "CE": {
             "destinado": 1431918818.24,
@@ -1663,7 +1663,7 @@
           },
           "DF": {
             "destinado": 673739267.19,
-            "entregue": 492043658.23
+            "entregue": 492065873.81
           },
           "RR": {
             "destinado": 899203975.05,
@@ -1679,23 +1679,23 @@
           },
           "AL": {
             "destinado": 905544826.65,
-            "entregue": 784423475.07
+            "entregue": 784430953.56
           },
           "PR": {
             "destinado": 1664513275.25,
-            "entregue": 1156046855.01
+            "entregue": 1156288881.89
           },
           "RJ": {
             "destinado": 1994166892.38,
-            "entregue": 1750656709.05
+            "entregue": 1750698887.6
           },
           "MA": {
             "destinado": 1290170212.72,
-            "entregue": 1231297859.32
+            "entregue": 1231790385.63
           },
           "ES": {
             "destinado": 981404531.44,
-            "entregue": 860910893.71
+            "entregue": 860934873.06
           },
           "SC": {
             "destinado": 1140757168.83,
@@ -1703,15 +1703,15 @@
           },
           "PE": {
             "destinado": 1532481882.21,
-            "entregue": 1433956656.58
+            "entregue": 1435349754.53
           },
           "PI": {
             "destinado": 994010380.14,
-            "entregue": 972902407.28
+            "entregue": 973731196.38
           },
           "RO": {
             "destinado": 843845786.2,
-            "entregue": 776351336.46
+            "entregue": 776365664.2
           },
           "MT": {
             "destinado": 922421775.81,
@@ -1719,101 +1719,101 @@
           },
           "MS": {
             "destinado": 926275917.83,
-            "entregue": 622405150.1
+            "entregue": 622411213.53
           },
           "RN": {
             "destinado": 908215310.28,
-            "entregue": 786804015.25
+            "entregue": 786804701.5
           }
         }
       },
       "2026": {
         "total": {
-          "destinado": 41799642312.24,
-          "entregue": 28379605074.19
+          "destinado": 41944042626.78,
+          "entregue": 28422490777.73
         },
         "tipos": {
           "Individual: com finalidade definida": {
-            "destinado": 17929990273.98,
-            "entregue": 11943582545.89
+            "destinado": 17993315456.63,
+            "entregue": 11962925104.76
           },
           "Individual: transferência especial (“emenda Pix”)": {
             "destinado": 6114609298.73,
-            "entregue": 6114211298.73
+            "entregue": 6114609298.73
           },
           "De bancada estadual": {
-            "destinado": 7678193583.38,
-            "entregue": 4933196017.33
+            "destinado": 7735857777.04,
+            "entregue": 4939523325.74
           },
           "De comissão": {
-            "destinado": 10076849156.15,
-            "entregue": 5388615212.24
+            "destinado": 10100260094.38,
+            "entregue": 5405433048.5
           }
         },
         "areas": {
           "Saúde": {
-            "destinado": 26009713167.63,
-            "entregue": 19918882387.78
+            "destinado": 26117954031.88,
+            "entregue": 19929399843.78
           },
           "Encargos especiais": {
             "destinado": 6226555694.71,
-            "entregue": 6226157694.71
+            "entregue": 6226555694.71
           },
           "Direitos da cidadania": {
-            "destinado": 197480638.34,
-            "entregue": 75275099.38
+            "destinado": 200440638.34,
+            "entregue": 75575099.38
           },
           "Assistência social": {
-            "destinado": 1111465345.47,
-            "entregue": 946459500.68
+            "destinado": 1111614761.88,
+            "entregue": 946810548.88
           },
           "Cultura": {
-            "destinado": 465254887.94,
-            "entregue": 224225594.55
+            "destinado": 466927522.51,
+            "entregue": 226825594.55
           },
           "Urbanismo": {
-            "destinado": 3748102597.82,
-            "entregue": 188232788.86
+            "destinado": 3750667993.8,
+            "entregue": 189654205.59
           },
           "Defesa nacional": {
-            "destinado": 164297463.35,
-            "entregue": 55752795.48
+            "destinado": 164635988.19,
+            "entregue": 55842798.62
           },
           "Comércio e serviços": {
-            "destinado": 820963663.11,
-            "entregue": 74957021.54
+            "destinado": 836849276.11,
+            "entregue": 88067762.52
           },
           "Desporto e lazer": {
-            "destinado": 1158732891.62,
+            "destinado": 1160153891.62,
             "entregue": 205465399.22
           },
           "Trabalho": {
-            "destinado": 55271718,
-            "entregue": 17911500
+            "destinado": 55619018,
+            "entregue": 18811500
           },
           "Segurança pública": {
-            "destinado": 405532658.13,
-            "entregue": 28094929.45
+            "destinado": 405602658.13,
+            "entregue": 31285366.2
           },
           "Agricultura": {
-            "destinado": 744154891.83,
-            "entregue": 165084942.6
+            "destinado": 746533756.03,
+            "entregue": 166612014.72
           },
           "Educação": {
-            "destinado": 460287618.78,
-            "entregue": 176643663.43
+            "destinado": 463885571.86,
+            "entregue": 183137530.84
           },
           "Organização agrária": {
-            "destinado": 80017166.54,
-            "entregue": 42100554.84
+            "destinado": 84413163.02,
+            "entregue": 42794519.15
           },
           "Administração": {
-            "destinado": 1096837.64,
+            "destinado": 1568941.64,
             "entregue": 255952.81
           },
           "Gestão ambiental": {
-            "destinado": 67884534.65,
-            "entregue": 6618836.96
+            "destinado": 67884909.26,
+            "entregue": 6818836.96
           },
           "Comunicações": {
             "destinado": 20610000,
@@ -1824,11 +1824,11 @@
             "entregue": 0
           },
           "Ciência e Tecnologia": {
-            "destinado": 48817099.11,
-            "entregue": 13586828.39
+            "destinado": 48670099.53,
+            "entregue": 14586828.39
           },
           "Relações exteriores": {
-            "destinado": 2137660.53,
+            "destinado": 2188933.23,
             "entregue": 1899336.86
           },
           "Indústria": {
@@ -1845,121 +1845,121 @@
           },
           "Transporte": {
             "destinado": 1499897.15,
-            "entregue": 400246.65
+            "entregue": 491944.55
           }
         },
         "ufs": {
           "AP": {
-            "destinado": 747039951.42,
-            "entregue": 636601796.82
+            "destinado": 767147495.42,
+            "entregue": 636639230.82
           },
           "nacional": {
-            "destinado": 10892606403.65,
-            "entregue": 5696902994.38
+            "destinado": 10920633792.74,
+            "entregue": 5720482775.19
           },
           "AM": {
-            "destinado": 900862452.32,
+            "destinado": 901362452.32,
             "entregue": 789996548.97
           },
           "BA": {
-            "destinado": 1797839399.23,
-            "entregue": 1456061870.24
+            "destinado": 1803038807,
+            "entregue": 1456696871.11
           },
           "SP": {
-            "destinado": 3010275717.54,
-            "entregue": 1806616375.5
+            "destinado": 3019297679.53,
+            "entregue": 1808459987.15
           },
           "GO": {
-            "destinado": 1126427433.05,
-            "entregue": 749413759.33
+            "destinado": 1127202220.05,
+            "entregue": 749573959.53
           },
           "MG": {
-            "destinado": 2446203967.94,
-            "entregue": 1886111822.03
+            "destinado": 2448082067.17,
+            "entregue": 1887380372.54
           },
           "RS": {
-            "destinado": 1600288928.89,
-            "entregue": 1015775100.91
+            "destinado": 1602192419.18,
+            "entregue": 1016453861.77
           },
           "PB": {
-            "destinado": 849719285.16,
-            "entregue": 636540017.85
+            "destinado": 854430210.04,
+            "entregue": 636585804.58
           },
           "PA": {
-            "destinado": 1266110047.72,
-            "entregue": 1040378435.19
+            "destinado": 1266587547.72,
+            "entregue": 1040808843.7
           },
           "CE": {
-            "destinado": 1419862366.43,
-            "entregue": 1223373665.56
+            "destinado": 1430455999.43,
+            "entregue": 1228260148.46
           },
           "AC": {
-            "destinado": 649824988.09,
+            "destinado": 651787697.39,
             "entregue": 386906522.84
           },
           "RR": {
-            "destinado": 779898639.2,
-            "entregue": 382307666.33
+            "destinado": 780575791.71,
+            "entregue": 382348846.34
           },
           "SE": {
-            "destinado": 724015538.96,
-            "entregue": 518266001.94
+            "destinado": 737002322.96,
+            "entregue": 518466001.94
           },
           "TO": {
-            "destinado": 634916567.66,
+            "destinado": 654236598.66,
             "entregue": 480062246.19
           },
           "AL": {
-            "destinado": 858873682.5,
-            "entregue": 757890726.66
+            "destinado": 858873874.5,
+            "entregue": 757898242.78
           },
           "PR": {
-            "destinado": 1506661925.05,
-            "entregue": 1046396675.96
+            "destinado": 1514600730.89,
+            "entregue": 1047893828.38
           },
           "RJ": {
-            "destinado": 1911323366.37,
-            "entregue": 1410299178.18
+            "destinado": 1913729285.53,
+            "entregue": 1415175090.6
           },
           "MA": {
-            "destinado": 1246448158.39,
-            "entregue": 1042389330.22
+            "destinado": 1246487315.91,
+            "entregue": 1042578864.37
           },
           "ES": {
-            "destinado": 778994173.83,
-            "entregue": 541172771.62
+            "destinado": 781720173.83,
+            "entregue": 541472771.62
           },
           "SC": {
-            "destinado": 1036914884.81,
-            "entregue": 693036995.72
+            "destinado": 1039207971.81,
+            "entregue": 693136995.72
           },
           "PE": {
-            "destinado": 1441711556.96,
-            "entregue": 1144019284.59
+            "destinado": 1443760293.22,
+            "entregue": 1145346632.55
           },
           "PI": {
-            "destinado": 942199323.85,
-            "entregue": 882833808.61
+            "destinado": 945199033.21,
+            "entregue": 883257221.45
           },
           "RO": {
-            "destinado": 656842325.09,
-            "entregue": 439562944.77
+            "destinado": 658018351.79,
+            "entregue": 439654743.12
           },
           "DF": {
-            "destinado": 262263150.75,
-            "entregue": 112744600.83
+            "destinado": 263136517.75,
+            "entregue": 112992416.03
           },
           "MT": {
-            "destinado": 790736595.03,
+            "destinado": 790733569.4,
             "entregue": 507380956.76
           },
           "MS": {
-            "destinado": 768701542.17,
-            "entregue": 511627778.39
+            "destinado": 768721105.99,
+            "entregue": 511627945.89
           },
           "RN": {
-            "destinado": 752079940.18,
-            "entregue": 584935197.8
+            "destinado": 755821301.63,
+            "entregue": 584953047.33
           }
         }
       }
