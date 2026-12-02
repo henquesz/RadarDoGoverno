@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-30T23:58:46.349Z",
+  "atualizado_em": "2026-12-02T08:36:03.159Z",
   "anos": [
     2023,
     2024,
@@ -3569,18 +3569,18 @@
             "outros_constitucionais": 1676574.63,
             "royalties": 41384210.21,
             "fundeb": 7044714.75,
-            "outros": 160214212.35,
-            "saude": 350359891.92,
-            "educacao": 38070424.08
+            "outros": 174070300.3,
+            "saude": 385099831.63,
+            "educacao": 38262685.39
           },
           "municipios": {
             "outros_constitucionais": 1663972.75,
             "fundos": 850749483.52,
             "royalties": 21179650.44,
             "fundeb": 128315988.96,
-            "outros": 280053677.5,
-            "saude": 488623095.77,
-            "educacao": 42469151.6
+            "outros": 347488011.82,
+            "saude": 526902574.62,
+            "educacao": 49852824.6
           }
         },
         "AL": {
@@ -3589,18 +3589,18 @@
             "outros_constitucionais": 5145672.74,
             "royalties": 92654195.4,
             "fundeb": 314117970.31,
-            "outros": 207192240.63,
-            "saude": 624543970.85,
-            "educacao": 28347317.98
+            "outros": 217996528.98,
+            "saude": 651670742.92,
+            "educacao": 28356917.98
           },
           "municipios": {
             "outros_constitucionais": 5728898.84,
             "fundos": 3513938163.55,
             "royalties": 367423623.78,
             "fundeb": 2016761642.62,
-            "outros": 647653723.22,
-            "saude": 2805874297.65,
-            "educacao": 170960906.69
+            "outros": 736908247.24,
+            "saude": 2984238339.9,
+            "educacao": 176605561.59
           }
         },
         "AM": {
@@ -3609,8 +3609,8 @@
             "outros_constitucionais": 24939931.41,
             "royalties": 296706957.52,
             "fundeb": 705210165.37,
-            "outros": 283481397.9,
-            "saude": 827179012.78,
+            "outros": 319241124.54,
+            "saude": 900311857.81,
             "educacao": 76109407.54
           },
           "municipios": {
@@ -3618,9 +3618,9 @@
             "fundos": 2849612141.96,
             "royalties": 229841429.87,
             "fundeb": 1887667801.08,
-            "outros": 810253140.53,
-            "saude": 2740793797.44,
-            "educacao": 215914507.97
+            "outros": 982310839.27,
+            "saude": 2886111655.82,
+            "educacao": 222972724.6
           }
         },
         "AP": {
@@ -3629,18 +3629,18 @@
             "outros_constitucionais": 1202577.92,
             "royalties": 40153772.25,
             "fundeb": -2099984.3,
-            "outros": 199531350.71,
-            "saude": 732052654.05,
-            "educacao": 23791411.03
+            "outros": 238854615.78,
+            "saude": 779529531.56,
+            "educacao": 23987471.24
           },
           "municipios": {
             "outros_constitucionais": 1173857.67,
             "fundos": 572509265.73,
             "royalties": 33856913.14,
             "fundeb": 54574001.23,
-            "outros": 340206763.91,
-            "saude": 683554017.47,
-            "educacao": 27437458.45
+            "outros": 421742966.32,
+            "saude": 733670094.67,
+            "educacao": 29689687.34
           }
         },
         "BA": {
@@ -3649,18 +3649,18 @@
             "outros_constitucionais": 193127059.25,
             "royalties": 292471165.55,
             "fundeb": 1455110641,
-            "outros": 926623882.6,
-            "saude": 2846027140.62,
-            "educacao": 129427996.1
+            "outros": 1058443859.09,
+            "saude": 3155688494.51,
+            "educacao": 131974201.55
           },
           "municipios": {
             "outros_constitucionais": 23622773.33,
             "fundos": 14434696164.98,
             "royalties": 1248010557.48,
             "fundeb": 8440633675.39,
-            "outros": 2285961163.04,
-            "saude": 7922406952.09,
-            "educacao": 810197269.43
+            "outros": 2613111466.59,
+            "saude": 8590118551.6,
+            "educacao": 835439448.74
           }
         },
         "CE": {
@@ -3669,18 +3669,18 @@
             "outros_constitucionais": 36232730.88,
             "royalties": 70533013.72,
             "fundeb": 1236835010.37,
-            "outros": 466792635.25,
-            "saude": 1351949277.18,
-            "educacao": 161925313.33
+            "outros": 534361691.96,
+            "saude": 1466065670.45,
+            "educacao": 163525870.71
           },
           "municipios": {
             "outros_constitucionais": 7722033.66,
             "fundos": 7830768469.81,
             "royalties": 268999123.1,
             "fundeb": 6720781558.56,
-            "outros": 1433484222.85,
-            "saude": 6240696609.98,
-            "educacao": 615038203.28
+            "outros": 1653743989.13,
+            "saude": 6746943221.49,
+            "educacao": 638183607.1
           }
         },
         "DF": {
@@ -3689,9 +3689,9 @@
             "outros_constitucionais": 7319281.37,
             "royalties": 879702.07,
             "fundeb": 21877955.06,
-            "outros": 256112746.55,
-            "saude": 1277696101.61,
-            "educacao": 77288563.01
+            "outros": 288228517.83,
+            "saude": 1371852647.77,
+            "educacao": 78640511.73
           },
           "municipios": {
             "fundos": 273254067.91,
@@ -3706,18 +3706,18 @@
             "outros_constitucionais": 172146870.78,
             "royalties": 1952527114.89,
             "fundeb": -3641747.17,
-            "outros": 236863969.25,
-            "saude": 1034055088.05,
-            "educacao": 41957398.24
+            "outros": 254888077.72,
+            "saude": 1123561153.34,
+            "educacao": 42099757.22
           },
           "municipios": {
             "outros_constitucionais": 6860561.91,
             "fundos": 2802943279.1,
             "royalties": 1244388068.53,
             "fundeb": 363191256.55,
-            "outros": 535581266.64,
-            "saude": 1659429980.96,
-            "educacao": 153112441.16
+            "outros": 630554193.45,
+            "saude": 1772250859.77,
+            "educacao": 158878523.67
           }
         },
         "GO": {
@@ -3726,18 +3726,18 @@
             "fundos": 3727236742,
             "outros_constitucionais": 145644497.17,
             "fundeb": 272449737.74,
-            "outros": 315450274.02,
-            "saude": 657441858.61,
-            "educacao": 85693347
+            "outros": 348420717.36,
+            "saude": 691643705.36,
+            "educacao": 86140689.25
           },
           "municipios": {
             "outros_constitucionais": 93356078.66,
             "fundos": 5913308003.44,
             "royalties": 377473359.99,
             "fundeb": 391458250.56,
-            "saude": 3901677608.62,
-            "outros": 896352834.67,
-            "educacao": 217824022.62
+            "saude": 4232169236.55,
+            "outros": 1020650885.06,
+            "educacao": 226191922.4
           }
         },
         "MA": {
@@ -3746,18 +3746,18 @@
             "fundos": 9174381464.69,
             "outros_constitucionais": 79067768.36,
             "fundeb": 1385957454.43,
-            "outros": 351418767.9,
-            "saude": 907695470.81,
-            "educacao": 113821289.64
+            "outros": 371616171.8,
+            "saude": 986938094.01,
+            "educacao": 114047707.54
           },
           "municipios": {
             "outros_constitucionais": 12754707.49,
             "fundos": 6595112816.03,
             "royalties": 370666311.91,
             "fundeb": 6832263185.75,
-            "outros": 1633043962.89,
-            "saude": 4673470629.75,
-            "educacao": 622496773.81
+            "outros": 1849007342.53,
+            "saude": 5031497174.31,
+            "educacao": 644835914.48
           }
         },
         "MG": {
@@ -3765,18 +3765,18 @@
             "fundos": 6138057949.35,
             "outros_constitucionais": 712988232.14,
             "royalties": 520194828.67,
-            "outros": 883355107.96,
-            "saude": 404466148.14,
-            "educacao": 241462040.94
+            "outros": 993005078.5,
+            "saude": 424171332.9,
+            "educacao": 244562028.64
           },
           "municipios": {
             "outros_constitucionais": 84425633.15,
             "fundos": 20732004656.56,
             "royalties": 2619368797.6,
             "fundeb": 541737954.69,
-            "outros": 2554156652.72,
-            "saude": 14667528449.3,
-            "educacao": 583103686.47
+            "outros": 2925174221.33,
+            "saude": 16033238034.32,
+            "educacao": 598015218.95
           }
         },
         "MS": {
@@ -3784,8 +3784,8 @@
             "fundos": 1898448881.86,
             "outros_constitucionais": 167852469.83,
             "royalties": 38970804.51,
-            "outros": 203007416.31,
-            "educacao": 39438842.34,
+            "outros": 236172092.68,
+            "educacao": 39607001.94,
             "saude": 3281751.53
           },
           "municipios": {
@@ -3793,9 +3793,9 @@
             "fundos": 2308803335.19,
             "royalties": 135672828.7,
             "fundeb": 44159514.91,
-            "outros": 518698327.26,
-            "saude": 1649875294.21,
-            "educacao": 111928683.3
+            "outros": 589599171.56,
+            "saude": 1774836463.57,
+            "educacao": 116714316
           }
         },
         "MT": {
@@ -3804,8 +3804,8 @@
             "fundos": 2680908970.41,
             "outros_constitucionais": 125753809.58,
             "fundeb": 17200877.3,
-            "outros": 273843699.86,
-            "saude": 530767558.31,
+            "outros": 310871531.77,
+            "saude": 546205736,
             "educacao": 49968272.98
           },
           "municipios": {
@@ -3813,9 +3813,9 @@
             "fundos": 2841249150.77,
             "royalties": 248765289.75,
             "fundeb": 115899678.48,
-            "outros": 498415503.99,
-            "saude": 1817156678.47,
-            "educacao": 141683013.29
+            "outros": 568748523.97,
+            "saude": 1952272586.36,
+            "educacao": 147686987.46
           }
         },
         "PA": {
@@ -3824,18 +3824,18 @@
             "fundos": 8165873222.18,
             "outros_constitucionais": 400521209.17,
             "fundeb": 1355031170.28,
-            "outros": 377916134.61,
-            "saude": 1271601821.14,
-            "educacao": 37556180.6
+            "outros": 415548213.53,
+            "saude": 1385626326.92,
+            "educacao": 38151786.16
           },
           "municipios": {
             "outros_constitucionais": 18274217.5,
             "fundos": 5558122129.25,
             "royalties": 1778676366.99,
             "fundeb": 6420291601.61,
-            "outros": 1502584901.36,
-            "saude": 4447218768.76,
-            "educacao": 562803156.75
+            "outros": 1753582539.17,
+            "saude": 4845464101.63,
+            "educacao": 574748919.06
           }
         },
         "PB": {
@@ -3844,18 +3844,18 @@
             "outros_constitucionais": 1931686.41,
             "royalties": 45235279.89,
             "fundeb": 109915228.07,
-            "outros": 233996256.37,
-            "saude": 730848209.72,
-            "educacao": 48818348.73
+            "outros": 280756410.4,
+            "saude": 766443144.78,
+            "educacao": 48932731.23
           },
           "municipios": {
             "outros_constitucionais": 4162439.46,
             "fundos": 5170628890.26,
             "royalties": 206692795.71,
             "fundeb": 1278173026.95,
-            "outros": 793664066.4,
-            "saude": 3359151760.38,
-            "educacao": 204722887.19
+            "outros": 910095604.66,
+            "saude": 3582922111.1,
+            "educacao": 212303253.86
           }
         },
         "PE": {
@@ -3864,18 +3864,18 @@
             "outros_constitucionais": 63132778.71,
             "royalties": 68833062.38,
             "fundeb": 703365890.88,
-            "outros": 480400622.54,
-            "saude": 2303670236.82,
-            "educacao": 132471658.55
+            "outros": 525858910.42,
+            "saude": 2556372897.73,
+            "educacao": 132862264.7
           },
           "municipios": {
             "outros_constitucionais": 7286118.89,
             "fundos": 7821180753.06,
             "royalties": 286296368.55,
             "fundeb": 2475153951.51,
-            "outros": 1254174138.72,
-            "saude": 4828444316.73,
-            "educacao": 349677540.55
+            "outros": 1425004842.04,
+            "saude": 5243945966.89,
+            "educacao": 364670007.44
           }
         },
         "PI": {
@@ -3884,18 +3884,18 @@
             "outros_constitucionais": 1777986.24,
             "royalties": 43534252.31,
             "fundeb": 1037864195.55,
-            "outros": 629658741.07,
-            "saude": 664536036.24,
-            "educacao": 57353895.72
+            "outros": 847037040.91,
+            "saude": 721124722.94,
+            "educacao": 59740609.31
           },
           "municipios": {
             "outros_constitucionais": 12728090.36,
             "fundos": 4182491330.29,
             "royalties": 109395909.98,
             "fundeb": 2481683139.24,
-            "outros": 910550137.58,
-            "saude": 3060281364.02,
-            "educacao": 279888004.16
+            "outros": 1037845992.84,
+            "saude": 3254662520.15,
+            "educacao": 297377176.67
           }
         },
         "PR": {
@@ -3904,8 +3904,8 @@
             "outros_constitucionais": 516140480.42,
             "royalties": 340944831.54,
             "fundeb": 430867185.02,
-            "outros": 505364365.66,
-            "saude": 1905086514.02,
+            "outros": 556929619.52,
+            "saude": 2082160038.02,
             "educacao": 151967357.83
           },
           "municipios": {
@@ -3913,9 +3913,9 @@
             "fundos": 10735052686.93,
             "royalties": 1030325503.82,
             "fundeb": 314498060.99,
-            "outros": 1271373146.46,
-            "saude": 5223384060.3,
-            "educacao": 351167546.95
+            "outros": 1448667246.79,
+            "saude": 5671080924.14,
+            "educacao": 366518204.71
           }
         },
         "RJ": {
@@ -3924,18 +3924,18 @@
             "outros_constitucionais": 1172388676.25,
             "royalties": 22623401229.34,
             "fundeb": -43997016.14,
-            "outros": 367662134.48,
-            "saude": 858504887.22,
-            "educacao": 84646659.77
+            "outros": 415125084.96,
+            "saude": 929187751.24,
+            "educacao": 90895378.76
           },
           "municipios": {
             "outros_constitucionais": 10561099.77,
             "fundos": 4645747720.7,
             "royalties": 17478616521.67,
             "fundeb": 25881248.59,
-            "outros": 1361704292.67,
-            "saude": 9897693704.77,
-            "educacao": 365990248.58
+            "outros": 1503471820.54,
+            "saude": 10703062759.65,
+            "educacao": 369583906.45
           }
         },
         "RN": {
@@ -3944,18 +3944,18 @@
             "outros_constitucionais": 25907445.17,
             "royalties": 199335153.14,
             "fundeb": -3357326.4,
-            "outros": 261692704.08,
-            "saude": 837738813.87,
-            "educacao": 42188047.12
+            "outros": 281936304.29,
+            "saude": 899396704.44,
+            "educacao": 42463397.12
           },
           "municipios": {
             "outros_constitucionais": 3657077.06,
             "fundos": 3903767199.75,
             "royalties": 430276126.08,
             "fundeb": 494598953.23,
-            "outros": 555804580.44,
-            "saude": 2392399938.94,
-            "educacao": 160757334.85
+            "outros": 631671263.56,
+            "saude": 2560816467.53,
+            "educacao": 165810059.57
           }
         },
         "RO": {
@@ -3964,8 +3964,8 @@
             "fundos": 3735326883.49,
             "outros_constitucionais": 29779317.39,
             "fundeb": -466187.65,
-            "outros": 264116803.05,
-            "saude": 350725062.81,
+            "outros": 273849403.52,
+            "saude": 385160445.84,
             "educacao": 33454464
           },
           "municipios": {
@@ -3973,9 +3973,9 @@
             "fundos": 1346449019.24,
             "royalties": 196141664.26,
             "fundeb": 30384256.52,
-            "outros": 321070554.37,
-            "saude": 1073543491.91,
-            "educacao": 67719232.17
+            "outros": 397688588.96,
+            "saude": 1135374043.51,
+            "educacao": 70180578.45
           }
         },
         "RR": {
@@ -3983,18 +3983,18 @@
             "fundos": 3911520206.82,
             "outros_constitucionais": 4282618.75,
             "royalties": 37577110.04,
-            "outros": 143792304.14,
-            "saude": 241547037.85,
-            "educacao": 23973709.82
+            "outros": 156639576.47,
+            "saude": 277004627.37,
+            "educacao": 24296038.51
           },
           "municipios": {
             "outros_constitucionais": 1901404.92,
             "fundos": 799263394.69,
             "royalties": 20214977.6,
             "fundeb": 30803323.12,
-            "outros": 302492761.27,
-            "saude": 468739917.78,
-            "educacao": 21258901.92
+            "outros": 387677359.26,
+            "saude": 504883428.34,
+            "educacao": 24099204.2
           }
         },
         "RS": {
@@ -4003,18 +4003,18 @@
             "outros_constitucionais": 417911543.5,
             "royalties": 34012291.96,
             "fundeb": -14998355.6,
-            "outros": 467657237.08,
-            "saude": 1620390587.47,
-            "educacao": 98838754.31
+            "outros": 510866785.25,
+            "saude": 1734823690.64,
+            "educacao": 102972027.16
           },
           "municipios": {
             "outros_constitucionais": 56997726.47,
             "fundos": 10586785840.84,
             "royalties": 428708837.81,
             "fundeb": 139253391.97,
-            "outros": 1679393786.28,
-            "saude": 4980039566.85,
-            "educacao": 327791267.85
+            "outros": 2000929000.55,
+            "saude": 5457987935.05,
+            "educacao": 339983983.28
           }
         },
         "SC": {
@@ -4022,18 +4022,18 @@
             "fundos": 1635674300.34,
             "outros_constitucionais": 352483931.42,
             "royalties": 31973981.63,
-            "outros": 300976085.67,
-            "saude": 1497591926.3,
-            "educacao": 75516680.74
+            "outros": 330445338.95,
+            "saude": 1649918340.33,
+            "educacao": 76292064.72
           },
           "municipios": {
             "outros_constitucionais": 16694477.58,
             "fundos": 6175992698.36,
             "royalties": 383712845.75,
             "fundeb": 152543636.56,
-            "outros": 918574549.17,
-            "saude": 3147327878.29,
-            "educacao": 253196865.13
+            "outros": 1057293422.43,
+            "saude": 3454268532.11,
+            "educacao": 261248753.34
           }
         },
         "SE": {
@@ -4042,8 +4042,8 @@
             "outros_constitucionais": 9695771.85,
             "royalties": 120791346.87,
             "fundeb": 65667381.26,
-            "saude": 521226682.82,
-            "outros": 161950012.96,
+            "saude": 568689317.31,
+            "outros": 187701983.8,
             "educacao": 30700100.63
           },
           "municipios": {
@@ -4051,9 +4051,9 @@
             "fundos": 2418633318.31,
             "royalties": 328440815.55,
             "fundeb": 370238676.65,
-            "outros": 391061116.11,
-            "saude": 1436767799.2,
-            "educacao": 98182392.49
+            "outros": 463171009.39,
+            "saude": 1521942769.09,
+            "educacao": 103436106.37
           }
         },
         "SP": {
@@ -4062,18 +4062,18 @@
             "fundos": 1562277448.25,
             "outros_constitucionais": 1172388676.25,
             "fundeb": 169399880.1,
-            "outros": 1917803673.11,
-            "saude": 6260374665.52,
-            "educacao": 452413455.21
+            "outros": 2120786434.27,
+            "saude": 6833271324.05,
+            "educacao": 454919783.96
           },
           "municipios": {
             "outros_constitucionais": 112820877.61,
             "fundos": 20947908988.47,
             "royalties": 2102029270.81,
             "fundeb": 297745389.46,
-            "outros": 3525164244.33,
-            "saude": 14214113938.25,
-            "educacao": 1118169832.58
+            "outros": 3907063833.55,
+            "saude": 15554033045.62,
+            "educacao": 1140088377.55
           }
         },
         "TO": {
@@ -4082,18 +4082,18 @@
             "outros_constitucionais": 20503788.52,
             "royalties": 41560181.81,
             "fundeb": 6880842.66,
-            "outros": 107984047.55,
-            "saude": 421365182.25,
-            "educacao": 37651957.63
+            "outros": 116238284.8,
+            "saude": 462241117.22,
+            "educacao": 37787341.14
           },
           "municipios": {
             "outros_constitucionais": 22194110.42,
             "fundos": 2129879965.27,
             "royalties": 101087769.91,
             "fundeb": 71817633.33,
-            "outros": 457654333.66,
-            "saude": 1353741358.99,
-            "educacao": 112597200.97
+            "outros": 533283752.56,
+            "saude": 1446098807.15,
+            "educacao": 120193368.97
           }
         }
       }
@@ -4113,7 +4113,7 @@
       },
       "2026": {
         "tesouro": "2026-09",
-        "portal": "2026-10"
+        "portal": "2026-11"
       }
     },
     "lacunas": {
