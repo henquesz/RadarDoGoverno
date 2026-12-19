@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02T08:34:38.702Z",
+  "atualizado_em": "2026-12-19T15:44:12.459Z",
   "series": {
     "pib_crescimento": {
       "id": "pib_crescimento",
@@ -9,7 +9,7 @@
       "periodicidade": "anual",
       "fonte": "IBGE, Contas Nacionais (série 7326 do SGS/Banco Central)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.7326/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-12-02T08:34:38.702Z",
+      "baixado_em": "2026-12-19T15:44:12.459Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -37,235 +37,239 @@
       "periodicidade": "mensal",
       "fonte": "Banco Central (série 24364 do SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-12-02T08:34:38.702Z",
+      "baixado_em": "2026-12-19T15:44:12.459Z",
       "dados": [
         {
           "data": "2022-01-01",
-          "valor": 97.42884
+          "valor": 97.42991
         },
         {
           "data": "2022-02-01",
-          "valor": 98.49278
+          "valor": 98.48797
         },
         {
           "data": "2022-03-01",
-          "valor": 99.55715
+          "valor": 99.55356
         },
         {
           "data": "2022-04-01",
-          "valor": 99.44551
+          "valor": 99.44019
         },
         {
           "data": "2022-05-01",
-          "valor": 99.63437
+          "valor": 99.63353
         },
         {
           "data": "2022-06-01",
-          "valor": 99.48202
+          "valor": 99.47301
         },
         {
           "data": "2022-07-01",
-          "valor": 101.4127
+          "valor": 101.40867
         },
         {
           "data": "2022-08-01",
-          "valor": 101.10594
+          "valor": 101.10543
         },
         {
           "data": "2022-09-01",
-          "valor": 101.16683
+          "valor": 101.17106
         },
         {
           "data": "2022-10-01",
-          "valor": 101.44691
+          "valor": 101.45968
         },
         {
           "data": "2022-11-01",
-          "valor": 100.72925
+          "valor": 100.74487
         },
         {
           "data": "2022-12-01",
-          "valor": 100.59418
+          "valor": 100.61046
         },
         {
           "data": "2023-01-01",
-          "valor": 100.11405
+          "valor": 100.12226
         },
         {
           "data": "2023-02-01",
-          "valor": 103.0897
+          "valor": 103.08619
         },
         {
           "data": "2023-03-01",
-          "valor": 103.0899
+          "valor": 103.08061
         },
         {
           "data": "2023-04-01",
-          "valor": 103.92041
+          "valor": 103.9137
         },
         {
           "data": "2023-05-01",
-          "valor": 102.42255
+          "valor": 102.367
         },
         {
           "data": "2023-06-01",
-          "valor": 102.35188
+          "valor": 102.34793
         },
         {
           "data": "2023-07-01",
-          "valor": 102.86639
+          "valor": 102.86709
         },
         {
           "data": "2023-08-01",
-          "valor": 102.49372
+          "valor": 102.4977
         },
         {
           "data": "2023-09-01",
-          "valor": 102.55912
+          "valor": 102.56887
         },
         {
           "data": "2023-10-01",
-          "valor": 102.88067
+          "valor": 102.90612
         },
         {
           "data": "2023-11-01",
-          "valor": 103.63572
+          "valor": 103.66432
         },
         {
           "data": "2023-12-01",
-          "valor": 104.92651
+          "valor": 104.95908
         },
         {
           "data": "2024-01-01",
-          "valor": 104.46565
+          "valor": 104.48547
         },
         {
           "data": "2024-02-01",
-          "valor": 104.64558
+          "valor": 104.64147
         },
         {
           "data": "2024-03-01",
-          "valor": 104.65885
+          "valor": 104.64237
         },
         {
           "data": "2024-04-01",
-          "valor": 104.56964
+          "valor": 104.55145
         },
         {
           "data": "2024-05-01",
-          "valor": 105.56018
+          "valor": 105.44152
         },
         {
           "data": "2024-06-01",
-          "valor": 106.4975
+          "valor": 106.49502
         },
         {
           "data": "2024-07-01",
-          "valor": 106.99461
+          "valor": 106.99748
         },
         {
           "data": "2024-08-01",
-          "valor": 107.16064
+          "valor": 107.16962
         },
         {
           "data": "2024-09-01",
-          "valor": 108.11385
+          "valor": 108.13086
         },
         {
           "data": "2024-10-01",
-          "valor": 108.31094
+          "valor": 108.36382
         },
         {
           "data": "2024-11-01",
-          "valor": 108.0559
+          "valor": 108.10252
         },
         {
           "data": "2024-12-01",
-          "valor": 107.39754
+          "valor": 107.45389
         },
         {
           "data": "2025-01-01",
-          "valor": 108.05569
+          "valor": 108.13993
         },
         {
           "data": "2025-02-01",
-          "valor": 108.549
+          "valor": 108.59892
         },
         {
           "data": "2025-03-01",
-          "valor": 109.98458
+          "valor": 110.00371
         },
         {
           "data": "2025-04-01",
-          "valor": 109.47447
+          "valor": 109.48155
         },
         {
           "data": "2025-05-01",
-          "valor": 108.84792
+          "valor": 108.68634
         },
         {
           "data": "2025-06-01",
-          "valor": 108.73331
+          "valor": 108.74225
         },
         {
           "data": "2025-07-01",
-          "valor": 108.50375
+          "valor": 108.48781
         },
         {
           "data": "2025-08-01",
-          "valor": 108.79715
+          "valor": 108.77448
         },
         {
           "data": "2025-09-01",
-          "valor": 108.83935
+          "valor": 108.81996
         },
         {
           "data": "2025-10-01",
-          "valor": 108.80648
+          "valor": 108.85515
         },
         {
           "data": "2025-11-01",
-          "valor": 109.30706
+          "valor": 109.31507
         },
         {
           "data": "2025-12-01",
-          "valor": 109.5148
+          "valor": 109.52957
         },
         {
           "data": "2026-01-01",
-          "valor": 110.205
+          "valor": 110.21046
         },
         {
           "data": "2026-02-01",
-          "valor": 110.85559
+          "valor": 110.90222
         },
         {
           "data": "2026-03-01",
-          "valor": 110.64977
+          "valor": 110.70262
         },
         {
           "data": "2026-04-01",
-          "valor": 111.01392
+          "valor": 111.03679
         },
         {
           "data": "2026-05-01",
-          "valor": 111.27562
+          "valor": 111.02828
         },
         {
           "data": "2026-06-01",
-          "valor": 110.31795
+          "valor": 110.31674
         },
         {
           "data": "2026-07-01",
-          "valor": 109.91887
+          "valor": 109.95302
         },
         {
           "data": "2026-08-01",
-          "valor": 110.04903
+          "valor": 110.09121
         },
         {
           "data": "2026-09-01",
-          "valor": 109.77734
+          "valor": 109.81718
+        },
+        {
+          "data": "2026-10-01",
+          "valor": 109.94936
         }
       ]
     },
@@ -277,15 +281,15 @@
       "periodicidade": "mensal",
       "fonte": "Banco Central (série 4382 do SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-12-02T08:34:38.702Z",
+      "baixado_em": "2026-12-19T15:44:12.459Z",
       "dados": [
         {
           "data": "2022-01-01",
-          "valor": 9055698.6
+          "valor": 9055892.6
         },
         {
           "data": "2022-02-01",
-          "valor": 9102190
+          "valor": 9102308.2
         },
         {
           "data": "2022-03-01",
@@ -293,11 +297,11 @@
         },
         {
           "data": "2022-04-01",
-          "valor": 9269215.3
+          "valor": 9269155.8
         },
         {
           "data": "2022-05-01",
-          "valor": 9380046.6
+          "valor": 9380081.9
         },
         {
           "data": "2022-06-01",
@@ -305,11 +309,11 @@
         },
         {
           "data": "2022-07-01",
-          "valor": 9592075.5
+          "valor": 9592089.7
         },
         {
           "data": "2022-08-01",
-          "valor": 9698405.1
+          "valor": 9698383.6
         },
         {
           "data": "2022-09-01",
@@ -317,11 +321,11 @@
         },
         {
           "data": "2022-10-01",
-          "valor": 9901646.5
+          "valor": 9901566.8
         },
         {
           "data": "2022-11-01",
-          "valor": 9994988
+          "valor": 9994894.7
         },
         {
           "data": "2022-12-01",
@@ -329,11 +333,11 @@
         },
         {
           "data": "2023-01-01",
-          "valor": 10167458
+          "valor": 10167359.1
         },
         {
           "data": "2023-02-01",
-          "valor": 10244009.5
+          "valor": 10243949.9
         },
         {
           "data": "2023-03-01",
@@ -341,11 +345,11 @@
         },
         {
           "data": "2023-04-01",
-          "valor": 10418969.5
+          "valor": 10419010.8
         },
         {
           "data": "2023-05-01",
-          "valor": 10489133
+          "valor": 10489140.6
         },
         {
           "data": "2023-06-01",
@@ -353,11 +357,11 @@
         },
         {
           "data": "2023-07-01",
-          "valor": 10603584.3
+          "valor": 10603611.1
         },
         {
           "data": "2023-08-01",
-          "valor": 10662320
+          "valor": 10662333
         },
         {
           "data": "2023-09-01",
@@ -365,11 +369,11 @@
         },
         {
           "data": "2023-10-01",
-          "valor": 10792682
+          "valor": 10792664.1
         },
         {
           "data": "2023-11-01",
-          "valor": 10873139
+          "valor": 10873112.4
         },
         {
           "data": "2023-12-01",
@@ -377,11 +381,11 @@
         },
         {
           "data": "2024-01-01",
-          "valor": 11025011.7
+          "valor": 11025000.1
         },
         {
           "data": "2024-02-01",
-          "valor": 11097339.1
+          "valor": 11097353.3
         },
         {
           "data": "2024-03-01",
@@ -389,11 +393,11 @@
         },
         {
           "data": "2024-04-01",
-          "valor": 11209236.6
+          "valor": 11209193.1
         },
         {
           "data": "2024-05-01",
-          "valor": 11263489.2
+          "valor": 11263414.9
         },
         {
           "data": "2024-06-01",
@@ -401,11 +405,11 @@
         },
         {
           "data": "2024-07-01",
-          "valor": 11431287.5
+          "valor": 11431650.3
         },
         {
           "data": "2024-08-01",
-          "valor": 11502796.6
+          "valor": 11503283.6
         },
         {
           "data": "2024-09-01",
@@ -413,11 +417,11 @@
         },
         {
           "data": "2024-10-01",
-          "valor": 11672611.3
+          "valor": 11671129.7
         },
         {
           "data": "2024-11-01",
-          "valor": 11730297.1
+          "valor": 11728240.5
         },
         {
           "data": "2024-12-01",
@@ -425,91 +429,95 @@
         },
         {
           "data": "2025-01-01",
-          "valor": 11844482.9
+          "valor": 11851298.8
         },
         {
           "data": "2025-02-01",
-          "valor": 11936226.4
+          "valor": 11951861.6
         },
         {
           "data": "2025-03-01",
-          "valor": 12039140.8
+          "valor": 12062941.5
         },
         {
           "data": "2025-04-01",
-          "valor": 12134024.5
+          "valor": 12161293.7
         },
         {
           "data": "2025-05-01",
-          "valor": 12230427.5
+          "valor": 12259279.3
         },
         {
           "data": "2025-06-01",
-          "valor": 12304727.1
+          "valor": 12336117.6
         },
         {
           "data": "2025-07-01",
-          "valor": 12381386.1
+          "valor": 12419025.4
         },
         {
           "data": "2025-08-01",
-          "valor": 12442958.2
+          "valor": 12488955.5
         },
         {
           "data": "2025-09-01",
-          "valor": 12524498.7
+          "valor": 12580024.9
         },
         {
           "data": "2025-10-01",
-          "valor": 12589034.3
+          "valor": 12654285
         },
         {
           "data": "2025-11-01",
-          "valor": 12653950
+          "valor": 12727234.4
         },
         {
           "data": "2025-12-01",
-          "valor": 12738565.6
+          "valor": 12817533
         },
         {
           "data": "2026-01-01",
-          "valor": 12808947.3
+          "valor": 12890035.2
         },
         {
           "data": "2026-02-01",
-          "valor": 12864433.1
+          "valor": 12946600.3
         },
         {
           "data": "2026-03-01",
-          "valor": 12964821.6
+          "valor": 13048883.6
         },
         {
           "data": "2026-04-01",
-          "valor": 13037889.7
+          "valor": 13125521.3
         },
         {
           "data": "2026-05-01",
-          "valor": 13106790.3
+          "valor": 13197744.9
         },
         {
           "data": "2026-06-01",
-          "valor": 13190204.2
+          "valor": 13283490.6
         },
         {
           "data": "2026-07-01",
-          "valor": 13260956
+          "valor": 13354035.9
         },
         {
           "data": "2026-08-01",
-          "valor": 13329958.8
+          "valor": 13418474.6
         },
         {
           "data": "2026-09-01",
-          "valor": 13398451
+          "valor": 13477380.9
         },
         {
           "data": "2026-10-01",
-          "valor": 13462356.1
+          "valor": 13531323.6
+        },
+        {
+          "data": "2026-11-01",
+          "valor": 13609695
         }
       ]
     },
@@ -521,7 +529,7 @@
       "periodicidade": "mensal",
       "fonte": "IBGE (série 13522 do SGS/Banco Central)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-12-02T08:34:38.702Z",
+      "baixado_em": "2026-12-19T15:44:12.459Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -754,6 +762,10 @@
         {
           "data": "2026-10-01",
           "valor": 4.63
+        },
+        {
+          "data": "2026-11-01",
+          "valor": 4.82
         }
       ]
     },
@@ -765,7 +777,7 @@
       "periodicidade": "mensal",
       "fonte": "IBGE (série 433 do SGS/Banco Central)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-12-02T08:34:38.702Z",
+      "baixado_em": "2026-12-19T15:44:12.459Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -998,6 +1010,10 @@
         {
           "data": "2026-10-01",
           "valor": 0.14
+        },
+        {
+          "data": "2026-11-01",
+          "valor": 0.36
         }
       ]
     },
@@ -1009,7 +1025,7 @@
       "periodicidade": "mensal",
       "fonte": "IBGE, PNAD Contínua (série 24369 do SGS/Banco Central)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-12-02T08:34:38.702Z",
+      "baixado_em": "2026-12-19T15:44:12.459Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -1253,7 +1269,7 @@
       "periodicidade": "mensal",
       "fonte": "Banco Central, Estatísticas fiscais (série 13762 do SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-12-02T08:34:38.702Z",
+      "baixado_em": "2026-12-19T15:44:12.459Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -1381,7 +1397,7 @@
         },
         {
           "data": "2024-08-01",
-          "valor": 77.36
+          "valor": 77.35
         },
         {
           "data": "2024-09-01",
@@ -1389,11 +1405,11 @@
         },
         {
           "data": "2024-10-01",
-          "valor": 77.38
+          "valor": 77.39
         },
         {
           "data": "2024-11-01",
-          "valor": 77.5
+          "valor": 77.51
         },
         {
           "data": "2024-12-01",
@@ -1401,91 +1417,91 @@
         },
         {
           "data": "2025-01-01",
-          "valor": 75.48
+          "valor": 75.43
         },
         {
           "data": "2025-02-01",
-          "valor": 75.78
+          "valor": 75.68
         },
         {
           "data": "2025-03-01",
-          "valor": 75.55
+          "valor": 75.4
         },
         {
           "data": "2025-04-01",
-          "valor": 75.62
+          "valor": 75.46
         },
         {
           "data": "2025-05-01",
-          "valor": 75.75
+          "valor": 75.57
         },
         {
           "data": "2025-06-01",
-          "valor": 76.3
+          "valor": 76.11
         },
         {
           "data": "2025-07-01",
-          "valor": 77.17
+          "valor": 76.94
         },
         {
           "data": "2025-08-01",
-          "valor": 77.31
+          "valor": 77.03
         },
         {
           "data": "2025-09-01",
-          "valor": 77.84
+          "valor": 77.49
         },
         {
           "data": "2025-10-01",
-          "valor": 78.29
+          "valor": 77.89
         },
         {
           "data": "2025-11-01",
-          "valor": 78.95
+          "valor": 78.5
         },
         {
           "data": "2025-12-01",
-          "valor": 78.64
+          "valor": 78.16
         },
         {
           "data": "2026-01-01",
-          "valor": 78.69
+          "valor": 78.2
         },
         {
           "data": "2026-02-01",
-          "valor": 79.12
+          "valor": 78.62
         },
         {
           "data": "2026-03-01",
-          "valor": 79.88
+          "valor": 79.36
         },
         {
           "data": "2026-04-01",
-          "valor": 80.1
+          "valor": 79.56
         },
         {
           "data": "2026-05-01",
-          "valor": 81.04
+          "valor": 80.49
         },
         {
           "data": "2026-06-01",
-          "valor": 81.95
+          "valor": 81.38
         },
         {
           "data": "2026-07-01",
-          "valor": 82.55
+          "valor": 81.97
         },
         {
           "data": "2026-08-01",
-          "valor": 82.93
+          "valor": 82.39
         },
         {
           "data": "2026-09-01",
-          "valor": 82.95
+          "valor": 82.46
         },
         {
           "data": "2026-10-01",
-          "valor": 83.7
+          "valor": 83.28
         }
       ]
     },
@@ -1497,7 +1513,7 @@
       "periodicidade": "mensal",
       "fonte": "Banco Central, Estatísticas fiscais (série 4513 do SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-12-02T08:34:38.702Z",
+      "baixado_em": "2026-12-19T15:44:12.459Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -1637,7 +1653,7 @@
         },
         {
           "data": "2024-11-01",
-          "valor": 60.99
+          "valor": 61
         },
         {
           "data": "2024-12-01",
@@ -1645,91 +1661,91 @@
         },
         {
           "data": "2025-01-01",
-          "valor": 60.96
+          "valor": 60.93
         },
         {
           "data": "2025-02-01",
-          "valor": 61.13
+          "valor": 61.05
         },
         {
           "data": "2025-03-01",
-          "valor": 61.3
+          "valor": 61.18
         },
         {
           "data": "2025-04-01",
-          "valor": 61.25
+          "valor": 61.12
         },
         {
           "data": "2025-05-01",
-          "valor": 61.71
+          "valor": 61.57
         },
         {
           "data": "2025-06-01",
-          "valor": 62.6
+          "valor": 62.44
         },
         {
           "data": "2025-07-01",
-          "valor": 63.41
+          "valor": 63.22
         },
         {
           "data": "2025-08-01",
-          "valor": 64.05
+          "valor": 63.81
         },
         {
           "data": "2025-09-01",
-          "valor": 64.57
+          "valor": 64.28
         },
         {
           "data": "2025-10-01",
-          "valor": 64.69
+          "valor": 64.35
         },
         {
           "data": "2025-11-01",
-          "valor": 65.18
+          "valor": 64.81
         },
         {
           "data": "2025-12-01",
-          "valor": 65.24
+          "valor": 64.84
         },
         {
           "data": "2026-01-01",
-          "valor": 64.94
+          "valor": 64.53
         },
         {
           "data": "2026-02-01",
-          "valor": 65.46
+          "valor": 65.04
         },
         {
           "data": "2026-03-01",
-          "valor": 66.67
+          "valor": 66.24
         },
         {
           "data": "2026-04-01",
-          "valor": 67.13
+          "valor": 66.68
         },
         {
           "data": "2026-05-01",
-          "valor": 67.89
+          "valor": 67.42
         },
         {
           "data": "2026-06-01",
-          "valor": 68.49
+          "valor": 68.01
         },
         {
           "data": "2026-07-01",
-          "valor": 69.11
+          "valor": 68.63
         },
         {
           "data": "2026-08-01",
-          "valor": 69.32
+          "valor": 68.87
         },
         {
           "data": "2026-09-01",
-          "valor": 70
+          "valor": 69.59
         },
         {
           "data": "2026-10-01",
-          "valor": 69.7
+          "valor": 69.34
         }
       ]
     },
@@ -1741,7 +1757,7 @@
       "periodicidade": "mensal",
       "fonte": "Banco Central, Estatísticas fiscais (série 5793 do SGS, sinal invertido)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-12-02T08:34:38.702Z",
+      "baixado_em": "2026-12-19T15:44:12.459Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -1877,7 +1893,7 @@
         },
         {
           "data": "2024-10-01",
-          "valor": -1.91
+          "valor": -1.92
         },
         {
           "data": "2024-11-01",
@@ -1889,7 +1905,7 @@
         },
         {
           "data": "2025-01-01",
-          "valor": -0.39
+          "valor": -0.38
         },
         {
           "data": "2025-02-01",
@@ -1921,7 +1937,7 @@
         },
         {
           "data": "2025-09-01",
-          "valor": -0.27
+          "valor": -0.26
         },
         {
           "data": "2025-10-01",
@@ -1945,19 +1961,19 @@
         },
         {
           "data": "2026-03-01",
-          "valor": -1.06
+          "valor": -1.05
         },
         {
           "data": "2026-04-01",
-          "valor": -0.97
+          "valor": -0.96
         },
         {
           "data": "2026-05-01",
-          "valor": -1.14
+          "valor": -1.13
         },
         {
           "data": "2026-06-01",
-          "valor": -1.19
+          "valor": -1.18
         },
         {
           "data": "2026-07-01",
@@ -1965,7 +1981,7 @@
         },
         {
           "data": "2026-08-01",
-          "valor": -0.62
+          "valor": -0.61
         },
         {
           "data": "2026-09-01",
@@ -1985,7 +2001,7 @@
       "periodicidade": "mensal",
       "fonte": "Banco Central (série 4189 do SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4189/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-12-02T08:34:38.702Z",
+      "baixado_em": "2026-12-19T15:44:12.459Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -2233,7 +2249,7 @@
       "periodicidade": "mensal",
       "fonte": "Banco Central (série 3698 do SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3698/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-12-02T08:34:38.702Z",
+      "baixado_em": "2026-12-19T15:44:12.459Z",
       "dados": [
         {
           "data": "2022-01-01",
@@ -2466,6 +2482,10 @@
         {
           "data": "2026-10-01",
           "valor": 5.1294
+        },
+        {
+          "data": "2026-11-01",
+          "valor": 5.6645
         }
       ]
     },
@@ -2477,7 +2497,7 @@
       "periodicidade": "mensal",
       "fonte": "Banco Central (série 1619 do SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1619/dados?formato=json&dataInicial=01/01/2022",
-      "baixado_em": "2026-12-02T08:34:38.702Z",
+      "baixado_em": "2026-12-19T15:44:12.459Z",
       "dados": [
         {
           "data": "2022-01-01",
